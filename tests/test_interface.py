@@ -57,3 +57,12 @@ def test_rescale_relative_proportions_and_total_bound():
     for p in ([[1.0, 0.0, 0.0]], [[0.3, -0.1, 0.8]], [[1.0, 1.0, 0.0]]):
         with pytest.raises(ValueError):
             composition(p, [[0.5, 0.3, 0.2]])
+
+
+def test_integer_edges_match_floating_point_edges():
+    circuit = json.loads(EXAMPLE.read_text())
+    reference = run(circuit)
+    for group in ("signaling", "transcription"):
+        for edge in circuit[group]:
+            edge[2] = int(edge[2])
+    assert run(circuit) == reference

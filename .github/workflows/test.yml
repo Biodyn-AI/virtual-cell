@@ -17,3 +17,4 @@ jobs:
       - run: python benchmarks/check.py
       - run: vhcell examples/circuit.json --mode zero
       - run: python examples/paired_controls.py
+      - run: python benchmarks/catalog.py && git diff --exit-code -- benchmarks/catalog.tsv

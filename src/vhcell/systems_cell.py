@@ -37,7 +37,7 @@ def _matrix(edges, targets, sources):
     cols = {name:i for i,name in enumerate(sources)}
     matrix = csr_matrix((list(edges.values()), ([rows[b] for a,b in edges],
                                                  [cols[a] for a,b in edges])),
-                        shape=(len(rows), len(cols)))
+                        shape=(len(rows), len(cols)), dtype=float)
     norm = np.sqrt(np.asarray(matrix.multiply(matrix).sum(axis=1)).ravel())
     matrix.data /= np.repeat(norm, np.diff(matrix.indptr))
     return matrix

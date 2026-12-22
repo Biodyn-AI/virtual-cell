@@ -24,7 +24,11 @@ The test dependency file pins the three main packages. We tested the CPython 3.1
 | Fitness and depletion | Gene and cell-line crosswalks, assay-specific landmark and response matrices, matching held-out rosters and model receipts |
 | 30-minute imaging | Image collections S-BIAD2515 and Zenodo 11282716, features and original prediction archives |
 | Isotope profiles | Metabolomics Workbench ST003968 and ST004356 plus the development programs, acquisition-specific input masks and archived calibrations |
+| Combination growth, study 1129 | PyTorch, pandas and the earlier grid forecasts and combination matrices used by the training scripts |
+| Division, study 1132 | CatBoost and XGBoost, pilot labels and the original trajectory features and group assignments |
 | Historical evidence inventory | The private project history, evaluation documents and result matrices. Git object identifiers in research scripts refer to that separate history. |
+
+The optional `analysis` and `models` dependency groups cover selected parsers and model formats. The study-specific learning libraries above require separate installation. The public checks do not install or validate those environments. Inspect the complete import chain and the study record before choosing library versions. Older scripts can still refer to local mount points and worker aliases. Treat those names as historical run metadata. They are unnecessary for the portable commands, and some callers rely on cluster launchers outside this release.
 
 Start with the accession metadata and check the source terms before acquiring data. Review study-specific loaders, exclusion criteria and normalization. Keep original calibration and evaluation records disjoint. Preserve participant, well, family and acquisition groupings. Confirm every expected axis and digest before interpreting differences. The same study identifier can appear under different tasks and clocks.
 
