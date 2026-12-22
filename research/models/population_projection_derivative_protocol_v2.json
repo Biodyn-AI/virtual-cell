@@ -1,0 +1,246 @@
+{
+  "schema_version": 2,
+  "status": "FROZEN_FOR_INDEPENDENT_REVIEW_NOT_EXECUTED",
+  "registered_utc": "2026-11-17T12:26:57.926961+00:00",
+  "scope": "Native DERIVATIVE-only fixed-concentration normalization controls. N1/2 and source-derived volumes are mathematical controls, not inferred empirical cultures. No fullODE,LP,feedback or rawcandidateXMLfile.",
+  "input_sha256": {
+    "data/sparced/jupyter_notebooks/SPARCEDo4a_v1.xml": "b06c0bf5b36af735607a6841de0bd7cfd7a9767380d0d6fed31f33aa2ef8ef6c",
+    "data/sparced/input_files/Species.txt": "7761c0ba305960908dbf7ff768c95750d177b8de49e915f1ef644af73b9914e8",
+    "data/sparced/input_files/Ratelaws.txt": "51f2ae48efe4b809946fdc3fe6b687b20971869edfb792b671442319c9697adf",
+    "data/sparced/input_files/Compartments.txt": "f4c0bb5931020ffcf6e7a463cec38258301778a74705755d18a39fa265a82ad8",
+    "src/vhcell/environment.py": "330e305247d0b2edfb7e2c77bbda7b6f54b1027a013c50969bebf6f81eca88bd",
+    "src/vhcell/expression_amounts.py": "b6d22752d3faaf66cfcef2baeadf5ce5fcc8bc22c6493c1ce65d5a27b9205847",
+    "src/vhcell/population_projection.py": "5cf94c9802cc9bb0db72cf3286d8501da94459cd4d0267b451c23971435ebf7f",
+    "tests/test_population_projection.py": "37d04179eecae1c4ef20879a8d0100339d239d5b3b17d5a22181ea48eb30aadc",
+    "src/vhcell/__init__.py": "93c4b2327038a02172fa979c295876e569b4768899f899f4a4c99a8db99b8c6e",
+    "scripts/run_python.py": "a312ad7d1c7007674ed77b3566881ad4ece5d87fc52a43ceec45ea78bc037372",
+    "requirements.lock.txt": "094803b638d67ff6f87d61eaf86d5785fd2d35d2582f1fbd7aa300145a355f14",
+    "pyproject.toml": "c82faa5c7e587e803c18b288e0aec27273b04c3598e4fa00a5e4953160412caa",
+    "results/resource_budget_phase_v2.json": "a38b961b281bb385a0068466a349eba325d4b57352c8a166dc0368af71e6ef15",
+    "results/extracellular_population_normalization_v2.json": "a93166d9174cd6677c3b2093ce806a98e9292660b4273c999743fbc90598a380",
+    "models/population_projection_derivative_protocol_v1.json": "6506ef4a53aed309d8173f129d79d217694e37c1704787d7d7a0e91ea3ab3557",
+    "results/population_projection_prelaunch_independent_review_v1.json": "b4086ed07fd2e2b1f5a6419db986f7cfb4cc21e68baaf8d4ca8170cff2cd68d7",
+    "scripts/validate_population_projection.py": "b50a281ad8f16d08bfc360368151585a28b28cbaf3aab6a548c0eeeaca471fa7",
+    "tests/test_population_projection_run.py": "696cd4608402844cc0897c50057483486578a955e087f5d5626415fb196757b8"
+  },
+  "source": "data/sparced/jupyter_notebooks/SPARCEDo4a_v1.xml",
+  "source_audit": "results/extracellular_population_normalization_v2.json",
+  "controls": [
+    {
+      "name": "source_density_N1",
+      "context": {
+        "cells": 1,
+        "medium_volume_litre": 5e-05,
+        "source_extracellular_volume_litre": 5e-05,
+        "effective_extracellular_volume_litre": 5e-05,
+        "source_relative_extracellular_RHS_scale": 1.0,
+        "extracellular_species": [
+          "E",
+          "F",
+          "H",
+          "HGF",
+          "I",
+          "INS",
+          "L",
+          "P"
+        ],
+        "source_sha256": "b06c0bf5b36af735607a6841de0bd7cfd7a9767380d0d6fed31f33aa2ef8ef6c",
+        "candidate_sha256": "b06c0bf5b36af735607a6841de0bd7cfd7a9767380d0d6fed31f33aa2ef8ef6c",
+        "libsbml_version": "5.21.2",
+        "only_extracellular_size_changed": true,
+        "canonical_restoration_verified": true,
+        "native_source_profile": true,
+        "external_amount_ownership": "per-cell allocated share of one shared well",
+        "true_shared_well_amount": "N times allocated external amount = Vmedium*c*1e-9 mol",
+        "fixed_state_intracellular_RHS_and_all_extents_unchanged": true,
+        "culture_match_or_density_inferred": false,
+        "scope": "Fixed identical deterministic cells, one constant homogeneous medium; no growth, dilution, heterogeneous population or new bulk chemistry.",
+        "native_source_audit_sha256": "a93166d9174cd6677c3b2093ce806a98e9292660b4273c999743fbc90598a380",
+        "dormant_removals_preserved": {
+          "k170": 0.0,
+          "k190": 0.0,
+          "k191": 0.0,
+          "k192": 0.0,
+          "k193": 0.0,
+          "k194": 0.0,
+          "k195": 0.0,
+          "k196": 0.0
+        }
+      },
+      "expected_external_RHS_relative_scale": 1,
+      "expected_nonexternal_RHS_relative_scale": 1,
+      "expected_reaction_extent_relative_scale": 1,
+      "expected_allocated_external_amount_relative_scale": 1,
+      "expected_true_well_external_amount_relative_scale": 1
+    },
+    {
+      "name": "equal_density_N2",
+      "context": {
+        "cells": 2,
+        "medium_volume_litre": 0.0001,
+        "source_extracellular_volume_litre": 5e-05,
+        "effective_extracellular_volume_litre": 5e-05,
+        "source_relative_extracellular_RHS_scale": 1.0,
+        "extracellular_species": [
+          "E",
+          "F",
+          "H",
+          "HGF",
+          "I",
+          "INS",
+          "L",
+          "P"
+        ],
+        "source_sha256": "b06c0bf5b36af735607a6841de0bd7cfd7a9767380d0d6fed31f33aa2ef8ef6c",
+        "candidate_sha256": "b06c0bf5b36af735607a6841de0bd7cfd7a9767380d0d6fed31f33aa2ef8ef6c",
+        "libsbml_version": "5.21.2",
+        "only_extracellular_size_changed": true,
+        "canonical_restoration_verified": true,
+        "native_source_profile": true,
+        "external_amount_ownership": "per-cell allocated share of one shared well",
+        "true_shared_well_amount": "N times allocated external amount = Vmedium*c*1e-9 mol",
+        "fixed_state_intracellular_RHS_and_all_extents_unchanged": true,
+        "culture_match_or_density_inferred": false,
+        "scope": "Fixed identical deterministic cells, one constant homogeneous medium; no growth, dilution, heterogeneous population or new bulk chemistry.",
+        "native_source_audit_sha256": "a93166d9174cd6677c3b2093ce806a98e9292660b4273c999743fbc90598a380",
+        "dormant_removals_preserved": {
+          "k170": 0.0,
+          "k190": 0.0,
+          "k191": 0.0,
+          "k192": 0.0,
+          "k193": 0.0,
+          "k194": 0.0,
+          "k195": 0.0,
+          "k196": 0.0
+        }
+      },
+      "expected_external_RHS_relative_scale": 1,
+      "expected_nonexternal_RHS_relative_scale": 1,
+      "expected_reaction_extent_relative_scale": 1,
+      "expected_allocated_external_amount_relative_scale": 1,
+      "expected_true_well_external_amount_relative_scale": 2
+    },
+    {
+      "name": "double_density_N2",
+      "context": {
+        "cells": 2,
+        "medium_volume_litre": 5e-05,
+        "source_extracellular_volume_litre": 5e-05,
+        "effective_extracellular_volume_litre": 2.5e-05,
+        "source_relative_extracellular_RHS_scale": 2.0,
+        "extracellular_species": [
+          "E",
+          "F",
+          "H",
+          "HGF",
+          "I",
+          "INS",
+          "L",
+          "P"
+        ],
+        "source_sha256": "b06c0bf5b36af735607a6841de0bd7cfd7a9767380d0d6fed31f33aa2ef8ef6c",
+        "candidate_sha256": "d87653572573e136fcb2c734028b501e3173d11c5b6b3c0ffbbdfba6e1bfda60",
+        "libsbml_version": "5.21.2",
+        "only_extracellular_size_changed": true,
+        "canonical_restoration_verified": true,
+        "native_source_profile": true,
+        "external_amount_ownership": "per-cell allocated share of one shared well",
+        "true_shared_well_amount": "N times allocated external amount = Vmedium*c*1e-9 mol",
+        "fixed_state_intracellular_RHS_and_all_extents_unchanged": true,
+        "culture_match_or_density_inferred": false,
+        "scope": "Fixed identical deterministic cells, one constant homogeneous medium; no growth, dilution, heterogeneous population or new bulk chemistry.",
+        "native_source_audit_sha256": "a93166d9174cd6677c3b2093ce806a98e9292660b4273c999743fbc90598a380",
+        "dormant_removals_preserved": {
+          "k170": 0.0,
+          "k190": 0.0,
+          "k191": 0.0,
+          "k192": 0.0,
+          "k193": 0.0,
+          "k194": 0.0,
+          "k195": 0.0,
+          "k196": 0.0
+        }
+      },
+      "expected_external_RHS_relative_scale": 2,
+      "expected_nonexternal_RHS_relative_scale": 1,
+      "expected_reaction_extent_relative_scale": 1,
+      "expected_allocated_external_amount_relative_scale": 0.5,
+      "expected_true_well_external_amount_relative_scale": 1
+    }
+  ],
+  "fixed_concentration_input": {
+    "source": "All1196 native initial concentrations, identical by speciesID across all controls, with only the listed synthetic RTK ligand initial overrides.",
+    "time_seconds": 0,
+    "ligand_initial_override_nM": {
+      "E": 1,
+      "H": 0,
+      "HGF": 0,
+      "P": 0,
+      "F": 0,
+      "I": 0,
+      "INS": 0
+    },
+    "L_initial_override": null,
+    "TRAIL_L_policy": "Retain exact native L initial concentration; all8external states are included.",
+    "experimental_context_claim": false
+  },
+  "native_dimensions": {
+    "reaction_extents": 2998,
+    "all_species": 1196,
+    "nonexternal_concentration_derivative_rows": 1188,
+    "external_concentration_derivative_rows": 8
+  },
+  "required_checks": [
+    "Reauthenticate every input before andafter; require exactnative factory and its8constantzero removalparameters.",
+    "RebuildcandidateXML onlyinmemory fromsource+context; requireexactpinnedcandidateSHA andcanonicalrestoration.",
+    "Use actualRoadRunner floating/reactionIDs andset all1196 concentrationsidentically, then time0. No trajectoryintegration method maybecalled.",
+    "Record fullvectors bitwiseequality flags. Requireall2998 per-cell extents and1188 nonexternalconcentrationderivatives to matchsource withinpredeclared floatingcriterion;8externalrows scale1/1/2.",
+    "Source-densityN1andequal-densityN2 share sourceXMLbytes; their per-cellRHS/extentsmustbe bitwiseidentical.",
+    "Reconstruct8externalSrowsfromactualsourceconstantstoichiometry. Check Veff*dcext=Sext*J and Vmedium*dcext=N*Sext*J, converting nmol/s tomol/s with1e-9 exactlyonce.",
+    "Checkmodel externalamounts are per-cellallocated shares: actualengineexternalamounts*1e-9 matchVeff*c*1e-9, andN*share equalsVmedium*c*1e-9. Sameintensiveconcentration; truewellrelativeamount1/2/1, sharerelativeamount1/1/.5.",
+    "Alloutputvaluesfinite; no clipping, reinitialization fit, changedkinetics, intracellularvolumes or cellcountdynamics.",
+    "Retaincompactmetadata/maxerrors/arrayhashes only; no rawcandidateXML, nativeODEtrace, oroutcomedataset."
+  ],
+  "floating_acceptance": {
+    "percell_extent_or_derivative_error": "1e-40 in native nmol/s or nM/s plus1e-12 relative, samephysicalquantity onbothsides. Record bitwisestatus separately.",
+    "external_balance_error_mol_s": "1e-40mol/s +1e-12*max(sum(abs(weighted_extentreactionterms_mol_s)),abs(local_or_well_amountderivative_mol_s)); cancellationscaled byterms.",
+    "share_and_well_amount_mapping": "1e-13 relative,0absolute; zero inputconcentration givesliteralzero amount."
+  },
+  "helper_tests": {
+    "passed": 33,
+    "test_first_history": "Initialmissingmodule failed;31 tests passed firstimplementation. rateOf(E) anddelay(E,1) guardregressions thenfailed beforeexplicittemporalAST rejection; all33pass afterguard.",
+    "command": ".venv/bin/python scripts/run_python.py -m pytest -q tests/test_population_projection.py",
+    "generic_toy_engine_derivative_evaluation": true,
+    "native_RR_JIT_or_ODE_in_tests": false
+  },
+  "resources": {
+    "maximum_output_bytes": 1048576,
+    "maximum_project_path_visible_bytes": 1073741824,
+    "minimum_filesystem_free_bytes": 1073741824,
+    "current_phase_reserved_future_bytes": 4194304,
+    "phase_receipt": "results/resource_budget_phase_v2.json",
+    "preparation_project_path_visible_bytes": 1057988578,
+    "preparation_free_disk_bytes": 1872543744,
+    "CPU_affinity_count": 1,
+    "external_timeout_seconds": 120
+  },
+  "no_native_RR_or_JIT_called_during_preparation": true,
+  "candidate_XML_files_retained": false,
+  "new_ODE_integrations": 0,
+  "new_LP_optimizations": 0,
+  "experimental_or_physiological_validation": false,
+  "fixed_source_files_changed": false,
+  "execution_gate": "Rootandindependent review ofthis exactprotocol andhelper/tests before anynativeRR/JIT validation job.",
+  "driver_registration": {
+    "driver": "scripts/validate_population_projection.py",
+    "tests": "tests/test_population_projection_run.py",
+    "parent_protocol": "models/population_projection_derivative_protocol_v1.json",
+    "preparation_resources": {
+      "project_path_visible_bytes": 1058397570,
+      "filesystem_free_bytes": 1871921152
+    },
+    "test_command": ".venv/bin/python scripts/run_python.py -m pytest -q tests/test_population_projection.py tests/test_population_projection_run.py",
+    "test_first_history": "Missing-driver collection failure preceded implementation; toy derivative fixtures only.",
+    "execution_gate": "Root authorization after independent driver and protocol review; no native engine was constructed during preparation."
+  }
+}

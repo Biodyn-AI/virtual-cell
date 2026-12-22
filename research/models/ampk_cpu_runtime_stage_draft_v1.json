@@ -1,0 +1,79 @@
+{
+  "schema": "ampk_cpu_runtime_stage_draft_v1",
+  "status": "METADATA_ONLY_NOT_EXECUTABLE_OR_AUTHORIZED",
+  "prepared_utc": "2026-11-17T16:43:38.701540+00:00",
+  "candidate_environment_not_historical": true,
+  "first_model_profile_if_separately_authorized": "rev1_19_state_71513c063dee2e985c024099f44586be403dfc7d",
+  "source_contract": "unchanged RHS class and solve_traj_timeDepCaMKK AST; ordered27nominal/18CK dictionaries and scalar-list states; no full utils/inference imports",
+  "wheel_inventory_rule": "base metadata_v2 packages overridden only by solver_overlay_v1 overrides; exactly10new/3read-only; all default-extra edges must pass",
+  "selected_versions": {
+    "jax": "0.6.2",
+    "equinox": "0.12.2",
+    "diffrax": "0.7.2",
+    "jaxlib": "0.6.2",
+    "ml-dtypes": "0.5.3",
+    "numpy": "2.4.6",
+    "opt-einsum": "3.4.0",
+    "scipy": "1.17.1",
+    "jaxtyping": "0.3.2",
+    "typing-extensions": "4.16.0",
+    "wadler-lindig": "0.1.7",
+    "lineax": "0.0.8",
+    "optimistix": "0.1.0"
+  },
+  "footprint": {
+    "archive_bytes": 98275747,
+    "expanded_bytes": 367456856,
+    "metadata_reserve_bytes": 8388608,
+    "working_reserve_bytes": 134217728,
+    "peak_new_private_bytes": 608338939,
+    "ceiling_bytes": 805306368
+  },
+  "proposed_stage_limits": {
+    "cpu_affinity_count": 1,
+    "wall_seconds": 300,
+    "kill_after_seconds": 5,
+    "aggregate_own_RSS_bytes": 536870912,
+    "minimum_MemAvailable_bytes": 6442450944,
+    "minimum_filesystem_and_tmpfs_free_bytes": 1073741824,
+    "new_private_ceiling_bytes": 805306368,
+    "exact_payload_body_bytes_if_authorized": 98275747,
+    "durable_phase_ceiling_bytes": 131072
+  },
+  "stage_scope_if_reviewed": [
+    "data-only archives and authenticated extraction in a fresh RAM prefix",
+    "exact publisherSHA256/size before extraction; no retries/substitution",
+    "all files0600/dirs0700, safe regular paths, no symlink/pth/data-install semantics/collision",
+    "full RECORD/notice and actual member-count/expanded-size verification",
+    "reauth source/reused files/code before and after; monitor logical+allocated bytes/inodes/RSS/floors",
+    "no package import/install/model call/GPU/paid service/main-venv change"
+  ],
+  "separate_contract_gate": [
+    "synthetic CPU/x64 assertions only after distinct reviewed activation protocol",
+    "scalar-list/singleton SaveAt continuation and mixed Ca-leaf replacement without reshape",
+    "Kvaerno5/PID0.3,0.4/dt0=1e-10/RecursiveCheckpointAdjoint1000 and complete horizon",
+    "no human-model execution/physical-unit claim implied by a successful stage"
+  ],
+  "remaining_blockers": [
+    "new test-first stage driver and independent/root concrete review",
+    "explicit stage resource reservation",
+    "full payload/notices not acquired or verified",
+    "candidate API/binary behavior and unlisted shared-directory additions not yet validated"
+  ],
+  "input_sha256": {
+    "docs/AMPK_CPU_RUNTIME_PLAN.md": "2042a828e9adcb168a0bbd3baa38700be805929c938989761a83243837b760b9",
+    "scripts/plan_ampk_cpu_runtime.py": "ab8f41209c1316845e095a25bbe10909b68a4167d43b78e27353f4048e60fd52",
+    "scripts/complete_ampk_cpu_metadata.py": "b255157a076145dd3291d313b04cc2b76671dbe288c422aef3989262022b9a1f",
+    "src/vhcell/ampk_runtime_metadata.py": "a350394d7a1e1d8ffd3f81edb7e97167181ea0ecc49ae23ec3af169201f117e4",
+    "tests/test_ampk_runtime_metadata.py": "16cb8523d19212e7ffcc7eb694affcd568b3f2480e76d51b148df05e3e9feba8",
+    "results/ampk_cpu_runtime_metadata_v1.json": "dae36c91092600eff51e3f35c69c63d6ca6c65f000dc5bd9c71dfb14e376d86e",
+    "results/ampk_cpu_runtime_metadata_v2.json": "f33af6b28dff43ad82930053eeed04459180a6ecd7216f9857a2f54ace176e67",
+    "results/ampk_cpu_runtime_solver_overlay_v1.json": "7863f5cbe721811bcbbf10f981acb7f3a2b774cc0f60de52529b75726208ff9c",
+    "scripts/plan_lm_python_wheels.py": "f7e8ea12624fd4487c78205fbca99ea90dc3413ad3bc34c3997c0f5002957274",
+    "results/ampk_rev1_source_acquisition_v1.json": "0e186375c2579d0ec633c7953b4b2381e7dad79d11f66ef4243619f94d29272d",
+    "results/ampk_source_comparison_acquisition_v1.json": "5eed03c0eebc9eb4f891f349adff7ab5723a2a176572c7f3021b1370e34c4247",
+    "results/ampk_source_readiness_acquisition_v1.json": "c97f179216b650288b6c297232d86f11e37ca2cf261f7dc3bafcec51c0df6871",
+    "docs/AMPK_SOURCE_READINESS.md": "22298b1d96a4f649999ad32a7c2e458f7d088d50e450ff115657287d7757764a",
+    "requirements.lock.txt": "094803b638d67ff6f87d61eaf86d5785fd2d35d2582f1fbd7aa300145a355f14"
+  }
+}

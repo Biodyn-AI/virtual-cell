@@ -1,0 +1,71 @@
+<main>
+<header>Human virtual cell · Cross-laboratory evidence · 17 December 2026</header>
+<h1>What improved after adapting to each laboratory?</h1>
+<p class="lead">The adapted protein model beat the earlier field in all six historical cohorts. Only two gains had intervals above zero. New pairs of forecasts took first place at all six sites. The broader two-laboratory goal remains open.</p>
+<p class="note">Positive values favor the designated predictor. Dots show percentage reductions in error and lines show paired 97.5% intervals. Division uses absolute units. Each panel has its own scale. The full comparison reselects competitors in each resample.</p>
+<section>
+<header>Historical cohorts · Study 470</header>
+<h2>Six protein measurements, 64 possible combinations</h2>
+<p>The model used five visible counts to predict which of six other protein levels would exceed a participant’s thresholds. Each method could use 128 fully measured examples per person across one laboratory. The network adapted to those examples before predicting 107,323 cells from 140 people.</p>
+<p><strong>Full</strong> includes all 56,940 alternatives. <strong>Earlier</strong> includes 48,510, before adding the new controls and their combinations. The forecast being tested stays fixed.</p>
+@@paired@@
+<p>Every winning pair included a variant of the adapted network. In Melbourne and CAVA the gains over earlier methods survived every single-participant omission. Neither passed the conservative adjustment for repeated experiments.</p>
+<details>
+<summary>Compare the same forecasts with public and conventional combinations</summary>
+<p>All six intervals favor the adapted predictor in this narrower comparison. Many of the alternatives share components. They represent different predictions and combinations, with unequal training and computing budgets.</p>
+@@restricted@@
+</details>
+</section>
+<section>
+<header>Held acquisitions · Study 333</header>
+<h2>What happened in the independent test?</h2>
+<p>A different, frozen model predicted six protein ranks using six visible proteins and 128 measured examples per person. It was evaluated on 33,024 cells from 43 people. The full field had 112,302 alternatives. The public panel included 2,852 public and conventional combinations.</p>
+@@replication@@
+<p class="note">Both held acquisitions favored the model against the public panel. The full comparison went against it in each. This tests simultaneous measurements in retained cells. It does not show that the model predicts responses to treatment.</p>
+<a href="earlier/index.html">Previous review and original acquisition reports</a>
+</section>
+@@original@@
+<section>
+<header>Historical cohorts · Study 472</header>
+<h2>Six protein ranks from five visible markers</h2>
+<p>A network learned the distribution of each cell’s possible rank. It lost all six full comparisons against 125,137 alternatives. The largest deficit was in CAVA. This experiment used fewer visible proteins than the independent test.</p>
+@@rank@@
+<details>
+<summary>Show the public and conventional comparison for this rank task</summary>
+@@rank_public@@
+<p>Five intervals were above zero. In CAVA the interval included zero.</p>
+</details>
+</section>
+<section>
+<header>Historical cohorts · Study 452</header>
+<h2>Distributions of seven hidden protein counts</h2>
+<p>Learning separate corrections for differences between participants and cells left the model behind at all four sites. The unit for uncertainty is a participant.</p>
+@@distribution@@
+</section>
+<section>
+<header>Historical wells · Study 466</header>
+<h2>Growth under two drugs from single-drug readings</h2>
+<p>The same correction used agreement across cell lines from the other center. Both centers favored a rival on mean absolute growth error in the middle-dose assay. These are the date-based analyses.</p>
+@@growth@@
+</section>
+<section>
+<header>Historical specimens · Study 477</header>
+<h2>Six labeled citrate fractions</h2>
+<p>Adjusting just the first two fractions left the other four fixed. The original prediction was already closer to the leader in kidney. The two Texas series share one research program. Michigan has eight donors and measures a combined citrate and isocitrate peak.</p>
+@@citrate@@
+<p class="note">The competitor can change across resamples. A percentile interval may therefore exclude the original point. Reconstructing an isotope profile does not establish a metabolic flux.</p>
+</section>
+<section>
+<header>Historical recordings · Study 479</header>
+<h2>Which cells will divide in the next two hours?</h2>
+<p>Matching earlier images added little over a single fit. Every full comparison favored a rival. The Clemson 10× panel is a sensitivity in the same laboratory as Clemson 20×.</p>
+@@division@@
+<p class="note">Values are absolute reductions in Brier error in millionths with paired recording intervals. Some Clemson resamples have zero rival error, making percentages undefined.</p>
+</section>
+<details>
+<summary>Inspect the supporting tables</summary>
+<p>The 26 additional studies include unsuccessful comparisons and limits on possible improvements. Each table matches its recovery record. The previous review is included in full. Historical cohorts were used repeatedly for development. The displayed intervals condition on training and do not account for that search.</p>
+<a href="tables/index.csv">Index, row counts and checksums</a>
+<ul>@@tables@@</ul>
+</details>
+</main></body></html>

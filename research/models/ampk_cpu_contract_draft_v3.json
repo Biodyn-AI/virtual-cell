@@ -1,0 +1,212 @@
+{
+  "schema": "ampk_synthetic_cpu_contract_v1",
+  "status": "DRAFT_ROOT_REVIEW_REQUIRED",
+  "action": "synthetic_cpu_api_only",
+  "human_model_calls": false,
+  "input_sha256": {
+    "scripts/run_ampk_cpu_contract.py": "b63335959ec4505d93c0846d74bf52c8db9d3560c9c5e84ffd339dfd59edb02f",
+    "src/vhcell/ampk_cpu_contract.py": "0d83b0c5d18ef141e6b8c4ba86484eb3bfec694aa2ef7268ea11c681f87424fd",
+    "src/vhcell/__init__.py": "93c4b2327038a02172fa979c295876e569b4768899f899f4a4c99a8db99b8c6e",
+    "tests/test_ampk_cpu_contract.py": "a14a9aef9832568a4f73be1fd4f151e1dfd4af82b0976ec5164e538253db3e3d",
+    "scripts/launch_ampk_cpu_contract.py": "55d7ac5513514f2b85be8a2698731a89b05bc946190875c428b04d7fa89be568",
+    "tests/test_ampk_contract_outer.py": "61b17422a24e7ccf104172bfde57c21bb4405e2d349d59e38166835ecc6dd629",
+    "scripts/supervise_lm_payloads.py": "2aea1271da05b53ce41f650bdd119052041448466da5b7238a1488868e96009d",
+    "scripts/stage_ampk_cpu_runtime.py": "bd64b97420beb7b2c6723c3426c08cdd9ab8d738a9d66a79a636f14e5dd2bc6a",
+    "scripts/stage_lm_payloads.py": "706fa8c483107fb6f45d8e0c50b9cd1b325b9ecc072f49d1413b608d60b1805d",
+    "scripts/run_python.py": "a312ad7d1c7007674ed77b3566881ad4ece5d87fc52a43ceec45ea78bc037372",
+    "requirements.lock.txt": "094803b638d67ff6f87d61eaf86d5785fd2d35d2582f1fbd7aa300145a355f14",
+    "models/ampk_cpu_runtime_stage_v1.json": "f1826df51ceb80b7eb725941f2cbea52139a6729deb70c23699be592615d018d",
+    "runs/ampk_cpu_runtime_stage_v1/summary.json": "17cfb0307a9a051cc292df2a965184f18ce591b96e4850769201b39d5c45aba2",
+    "results/ampk_cpu_stage_saved_independent_review_v1.json": "6cfa2cacc96f98d7ed80a3320061692c2fab466ad4df486b5d1b8095671dd4ff",
+    "results/ampk_cpu_runtime_metadata_v2.json": "f33af6b28dff43ad82930053eeed04459180a6ecd7216f9857a2f54ace176e67",
+    "results/ampk_cpu_runtime_solver_overlay_v1.json": "7863f5cbe721811bcbbf10f981acb7f3a2b774cc0f60de52529b75726208ff9c",
+    "results/ampk_source_readiness_acquisition_v1.json": "c97f179216b650288b6c297232d86f11e37ca2cf261f7dc3bafcec51c0df6871",
+    "results/ampk_rev1_static_source_audit_v1.json": "189c3e573e6de2030281069b9357160f70b04918ee542a76028c244d5ce1a64f",
+    "results/resource_budget_phase_v4.json": "ae60cddd74f01eff9e15a57dfd382d2a8f022bece7686d2fcb6264020f2c1e73"
+  },
+  "source_pins": [
+    {
+      "path": "/run/user/1000/vhcell-ampk-source-71513-xzd7y72k/source_readiness_v1/71513c06_utils.py",
+      "sha256": "b615f88f29b8d25e77d66edf1d92443923b978aa1a86099451bfec14aad0d7a3"
+    },
+    {
+      "path": "/run/user/1000/vhcell-ampk-source-71513-xzd7y72k/source_readiness_v1/71513c06_inference_kinase_KO_pymc.py",
+      "sha256": "648a20a8722923dc6ac34d2c71be2757d2a544cbff88bb953e92e93b7b1786ab"
+    }
+  ],
+  "helper_metadata": {
+    "ast_sha256": "7d1b320e5b484781994fc496dbdef644e7a4fa0ab6225a6d7635238ec748d053",
+    "argument_order": [
+      "rhs",
+      "rhs_stress",
+      "y0",
+      "Ca_stress",
+      "Ca_index",
+      "params",
+      "times",
+      "rtol",
+      "atol",
+      "tmax_init",
+      "pcoeff",
+      "icoeff",
+      "dcoeff",
+      "solver",
+      "dt0",
+      "n_chekpoints"
+    ],
+    "defaults": {
+      "rtol": "1e-06",
+      "atol": "1e-06",
+      "tmax_init": "1000.0",
+      "pcoeff": "0",
+      "icoeff": "1",
+      "dcoeff": "0",
+      "solver": "dfrx.Kvaerno5()",
+      "dt0": "1e-10",
+      "n_chekpoints": "1000"
+    },
+    "free_names": [
+      "dfrx",
+      "int",
+      "jnp"
+    ]
+  },
+  "caller_calcium": "jnp.array([args.ca_stress])",
+  "formal_calcium_static_evidence": {
+    "dCa": {
+      "JCa": -1
+    },
+    "dCaCaM": {
+      "JCa": 1
+    },
+    "interpretation": "Formal segmentwise conserved sum only; caller reset creates a jump; not physical stoichiometry."
+  },
+  "staged_roots": [
+    "/run/user/1000/vhcell-ampk-cpu-stage-90xv3x2p/diffrax",
+    "/run/user/1000/vhcell-ampk-cpu-stage-90xv3x2p/equinox",
+    "/run/user/1000/vhcell-ampk-cpu-stage-90xv3x2p/jax",
+    "/run/user/1000/vhcell-ampk-cpu-stage-90xv3x2p/jaxlib",
+    "/run/user/1000/vhcell-ampk-cpu-stage-90xv3x2p/jaxtyping",
+    "/run/user/1000/vhcell-ampk-cpu-stage-90xv3x2p/lineax",
+    "/run/user/1000/vhcell-ampk-cpu-stage-90xv3x2p/ml-dtypes",
+    "/run/user/1000/vhcell-ampk-cpu-stage-90xv3x2p/opt-einsum",
+    "/run/user/1000/vhcell-ampk-cpu-stage-90xv3x2p/optimistix",
+    "/run/user/1000/vhcell-ampk-cpu-stage-90xv3x2p/wadler-lindig"
+  ],
+  "read_only_reuse": {
+    "numpy": {
+      "version": "2.4.6",
+      "mode": "existing_read_only",
+      "archive_bytes": 0,
+      "expanded_bytes": 0,
+      "dist_info": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy-2.4.6.dist-info",
+      "site_root": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages",
+      "metadata_sha256": "b082c52ccbe3b880bae177c35171b52ed6c947f3ad71e3762f2723f60a411de0",
+      "record_sha256": "d2fe8b35911cf50951fb75f2decc58ddf691de07743ddc72e87cad2ef7c357f2",
+      "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "license_classifiers": [],
+      "requires_python": ">=3.11",
+      "active_requires": []
+    },
+    "scipy": {
+      "version": "1.17.1",
+      "mode": "existing_read_only",
+      "archive_bytes": 0,
+      "expanded_bytes": 0,
+      "dist_info": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/scipy-1.17.1.dist-info",
+      "site_root": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages",
+      "metadata_sha256": "7cdd5544eb610b86e000b6f0a21e86f84423faf0aacbb99990f3d41f25e1f314",
+      "record_sha256": "7b3d4ee75e870bd25c76123f62ece04658e23b89623fe4684f4ef4bfa245f7f7",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "requires_python": ">=3.11",
+      "active_requires": [
+        "numpy<2.7,>=1.26.4"
+      ]
+    },
+    "typing_extensions": {
+      "version": "4.16.0",
+      "mode": "existing_read_only",
+      "archive_bytes": 0,
+      "expanded_bytes": 0,
+      "dist_info": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/typing_extensions-4.16.0.dist-info",
+      "site_root": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages",
+      "metadata_sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46",
+      "record_sha256": "9e07fea845cac76293d927afa7157a14ecba39b318bc8af236b8de530b7656c1",
+      "license_expression": "PSF-2.0",
+      "license_classifiers": [],
+      "requires_python": ">=3.9",
+      "active_requires": []
+    }
+  },
+  "versions": {
+    "jax": "0.6.2",
+    "equinox": "0.12.2",
+    "diffrax": "0.7.2",
+    "jaxlib": "0.6.2",
+    "ml-dtypes": "0.5.3",
+    "numpy": "2.4.6",
+    "opt-einsum": "3.4.0",
+    "scipy": "1.17.1",
+    "jaxtyping": "0.3.2",
+    "typing-extensions": "4.16.0",
+    "wadler-lindig": "0.1.7",
+    "lineax": "0.0.8",
+    "optimistix": "0.1.0"
+  },
+  "stdlib_root": "/home/ubuntu/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11",
+  "synthetic": {
+    "initial_scalar_list": [
+      1.0,
+      0.2
+    ],
+    "rates": [
+      0.7,
+      0.3,
+      0.9
+    ],
+    "basal_diagnostic_horizon": 0.2,
+    "stress_times": [
+      0.0,
+      0.05,
+      0.2
+    ],
+    "calcium_index": 1,
+    "calcium_singleton": [
+      0.25
+    ],
+    "rtol": 1e-08,
+    "atol": 1e-11,
+    "pcoeff": 0.3,
+    "icoeff": 0.4,
+    "analytic_abs_scale": 1e-10,
+    "analytic_rel_scale": 1e-07
+  },
+  "bounds": {
+    "CPU": 1,
+    "wall_seconds": 120,
+    "kill_after_seconds": 5,
+    "RSS_bytes": 2147483648,
+    "minimum_MemAvailable": 6442450944,
+    "minimum_root_tmpfs_free": 1073741824,
+    "private_bytes": 16777216,
+    "durable_phase_bytes": 131072,
+    "core_limits": [
+      0,
+      0
+    ]
+  },
+  "environment": {
+    "JAX_PLATFORMS": "cpu",
+    "JAX_ENABLE_X64": "True",
+    "JAX_ENABLE_COMPILATION_CACHE": "False",
+    "CUDA_VISIBLE_DEVICES": "",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "run_directory": "runs/ampk_cpu_contract_v1",
+  "explicit_limits": "No biological RHS/class, parameter/target data, installation or new network; only the unchanged utility AST on analytic synthetic equations."
+}

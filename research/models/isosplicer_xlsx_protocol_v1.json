@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_FOR_REVIEW_NOT_EXECUTED",
+  "registered_utc": "2026-11-17T15:29:22.058236+00:00",
+  "input_sha256": {
+    "artifacts/isosplicer_source_v1/model/isosplicer.py": "b23eb6bf91966e28e660db0955b1bfbea760a5a6c6ba919e7b4bcd33f25774d2",
+    "runs/isosplicer_gtf_stream_v5/gene_rows.json": "d5c25cceff47bee926ed2340aba160f512623623dad2454607f45449efd4e8a5",
+    "runs/isosplicer_topology_v1/topology.json": "a3d7998277aed0a127cdd294a5c97187b5a8212284e93238088e1faef6a813f3",
+    "results/isosplicer_lm_payload_stage_v1.json": "c4ea795702157a38c07fd5e84544e45a2a25e583ff3106924616619a7fcaa00c",
+    "results/resource_budget_phase_v4.json": "ae60cddd74f01eff9e15a57dfd382d2a8f022bece7686d2fcb6264020f2c1e73",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_openpyxl.wheel": "5282c12b107bffeef825f4617dc029afaf41d0ea60823bbb665ef3079dc79de2",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_et-xmlfile.wheel": "7a91720bc756843502c3b7504c77b8fe44217c85c537d85037f0f536151b2caa",
+    "scripts/check_isosplicer_xlsx.py": "043c6b4ce781a777e6b727258d7141d1481a3761637186ff79def9e45340776f",
+    "src/vhcell/isosplicer_xlsx.py": "79c8e42ef20bbeb9eb08852d468c487362d658dde26507228362e25169dac18f",
+    "src/vhcell/isosplicer_topology.py": "d0710b313fcbfb2c046e0895e669b48e50ca39c6927eb0fcdcc7905c48185e04",
+    "tests/test_isosplicer_xlsx.py": "3da08629e403804c806ddca5507089cb9b21b7302cc091d42a0245880d287fff",
+    "tests/test_isosplicer_xlsx_run.py": "a41eca095f9c0796c8c736b8839b7dda53203ec5e3389684a6d22d50768504e6",
+    "scripts/run_python.py": "a312ad7d1c7007674ed77b3566881ad4ece5d87fc52a43ceec45ea78bc037372",
+    "src/vhcell/__init__.py": "93c4b2327038a02172fa979c295876e569b4768899f899f4a4c99a8db99b8c6e",
+    "requirements.lock.txt": "094803b638d67ff6f87d61eaf86d5785fd2d35d2582f1fbd7aa300145a355f14",
+    "pyproject.toml": "c82faa5c7e587e803c18b288e0aec27273b04c3598e4fa00a5e4953160412caa",
+    "results/isosplicer_source_acquisition_v1.json": "128a228b17a37e2fe2d86cffb536da75aeba73777612aa32964049570f2fe140",
+    "results/isosplicer_topology_saved_independent_review_v1.json": "bdc7ba86f138712f871bb4a125680995f1858804947a49a26c9bdec8f3573470",
+    "results/isosplicer_lm_payload_saved_independent_review_v1.json": "de30f078792bd2d95055e56a09141e55617616a50ea18d89c1b063742afdbdfe"
+  },
+  "limits": {
+    "CPU_affinity_count": 1,
+    "CPU_seconds": 30,
+    "external_wall_seconds": 60,
+    "external_kill_after_seconds": 5,
+    "maximum_private_workbook_bytes": 65536,
+    "maximum_durable_job_bytes": 131072,
+    "maximum_project_path_visible_bytes": 1073741824,
+    "minimum_filesystem_free_bytes": 1073741824
+  },
+  "source_sha256": "b23eb6bf91966e28e660db0955b1bfbea760a5a6c6ba919e7b4bcd33f25774d2",
+  "gene_sha256": "d5c25cceff47bee926ed2340aba160f512623623dad2454607f45449efd4e8a5",
+  "topology_sha256": "a3d7998277aed0a127cdd294a5c97187b5a8212284e93238088e1faef6a813f3",
+  "wheel_sha256": {
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_openpyxl.wheel": "5282c12b107bffeef825f4617dc029afaf41d0ea60823bbb665ef3079dc79de2",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_et-xmlfile.wheel": "7a91720bc756843502c3b7504c77b8fe44217c85c537d85037f0f536151b2caa"
+  },
+  "wheel_notice_metadata": [
+    {
+      "archive": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_openpyxl.wheel",
+      "sha256": "5282c12b107bffeef825f4617dc029afaf41d0ea60823bbb665ef3079dc79de2",
+      "notices_sha256": {
+        "openpyxl-3.1.5.dist-info/LICENCE.rst": "0c84bb42f5d367e5ebf9fc2dde35b16141df5ee0fdc189250858bc6c5560f69e"
+      },
+      "binary_members": 0
+    },
+    {
+      "archive": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_et-xmlfile.wheel",
+      "sha256": "7a91720bc756843502c3b7504c77b8fe44217c85c537d85037f0f536151b2caa",
+      "notices_sha256": {
+        "et_xmlfile-2.0.0.dist-info/LICENCE.python": "4ccdaaebc0f44b83720ec0399bb7ab329adce067dd62f73c5535a2dc05628ab2",
+        "et_xmlfile-2.0.0.dist-info/LICENCE.rst": "0c84bb42f5d367e5ebf9fc2dde35b16141df5ee0fdc189250858bc6c5560f69e"
+      },
+      "binary_members": 0
+    }
+  ],
+  "actual_read_excel_calls": 2,
+  "native_engine_authorized": false,
+  "packages": {
+    "pandas": "2.3.3",
+    "numpy": "2.4.6"
+  },
+  "private_engine_versions": {
+    "openpyxl": "3.1.5",
+    "et_xmlfile": "2.0.0"
+  },
+  "resources_before": {
+    "project_path_visible_bytes": 1063477080,
+    "filesystem_free_bytes": 1880784896
+  },
+  "scope": "One new semantic SRSF6.xlsx from accepted14-row table; same five source AST functions and two actual default pandas.read_excel calls; recording species names only.",
+  "writer": "pandas.to_excel(index=False,engine=openpyxl). Whole original-author workbook bytes/environment are not claimed.",
+  "import_contract": "Only the two authenticated existing wheel archives are temporarily prepended to this child process sys.path; no extraction/install/native model or global environment changes.",
+  "checks": [
+    "Exact integer Start/End and literal Feature/Strand/exon transcript identities/order; native gene-row NA\u2192missing conversion recorded explicitly.",
+    "All eight canonical topology fields exactly match accepted topology; multiplicities retained, set-derived report order canonicalized only.",
+    "Source/wheel/accepted-artifact hashes before/after, original DataFrame unchanged, two real source reads and no parameter/rate/LM/SSA call.",
+    "Private workbook<=64KiB mode0600; durable job<=128KiB; oneCPU30CPU/60wall+5kill and phase4 guards."
+  ],
+  "context": "Release109 annotation only; no MCF7/MCF10A expression mixture or kinetic parameter branch assigned.",
+  "licenses": "Model source CC BY4.0/Zane Thornburg/Zenodo20496770; openpyxlMIT; et_xmlfileMIT plus preserved Python licence notice. Complete notices stay in authenticated archives.",
+  "engine_imports_or_Excel_IO_during_preparation": 0,
+  "execution_gate": "Independent/root review before one bounded actual-package/IO conformance run."
+}

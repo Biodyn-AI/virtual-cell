@@ -1,0 +1,68 @@
+<main>
+<header>Human virtual cell · Cross-laboratory evidence · 17 December 2026</header>
+<h1>What can the model predict reliably?</h1>
+<p class="lead">Six protein ranks showed a repeatable advantage against public and conventional predictors. The strongest overall alternatives still had lower error. None of the four original tasks has cleared the two-laboratory test.</p>
+<p class="note">Positive values favor the nominated model. Dots show percentage reductions in prediction error. Lines show 97.5% paired intervals, except for the absolute division results below. Each comparison uses its own scale. The best alternative is reselected within each resample.</p>
+<section>
+<header>Held acquisitions · Study 333</header>
+<h2>Six protein ranks from six visible markers</h2>
+<p>Both predictions were frozen before scoring 33,024 cells from 43 people. The primary contest included 112,302 alternatives. The narrower contest included 2,852 public and conventional combinations. All methods could use the same visible counts and 128 measured examples per person.</p>
+@@replication@@
+<p class="note">This tests simultaneous marker measurements among retained cells. It does not show how a cell would respond to a treatment.</p>
+<a href="earlier/index.html">Previous review and the original acquisition reports</a>
+</section>
+@@original@@
+<section>
+<header>Historical comparisons · Study 423</header>
+<h2>Five visible markers and six missing ranks</h2>
+<p>The new model estimated the distribution of antibody counts, then ranked each cell against all other queries from that person. Its full comparison included 56,940 alternatives. Earlier internal models and new controls won all six comparisons.</p>
+@@rank@@
+<details>
+<summary>Why does the choice of competitor matter?</summary>
+<p>Against the 145 conventional combinations including a kernel regressor, the same count model improved at all six sites. These laboratories were used for development. The public regressions in study 366 will be assessed separately.</p>
+@@kernel@@
+</details>
+</section>
+<section>
+<header>Historical comparisons · Study 421</header>
+<h2>Distributions of seven hidden proteins</h2>
+<p>Neighbors were selected using the 20 visible proteins. Each winning pair retained a model built from raw counts. The proposed correction lost to the full competition in all four cohorts.</p>
+@@distribution@@
+</section>
+<section>
+<header>Historical comparisons · Studies 419, 429 and 434</header>
+<h2>Growth from single-drug readings</h2>
+<p>The normalization model used single-drug responses and calibrated earlier data to forecast growth with two drugs. It missed the strongest comparison in both laboratories.</p>
+@@growth@@
+<details>
+<summary>Can a new combination or a probability warning do better?</summary>
+<p>Even with access to the answers, one fixed average of the 220 growth estimates could not beat the two laboratory winners simultaneously. A separate probabilistic task asked whether growth would be at least ten percentage points below a fixed forecast. The selected warning model also lost at both sites.</p>
+@@warning@@
+<p class="note">This warning is defined relative to a prediction. It does not identify cell death or a fall in the number of cells over time.</p>
+</details>
+</section>
+<section>
+<header>Historical comparisons · Study 414</header>
+<h2>Nine 72-hour viability readings per drug pair</h2>
+<p>A simulation of measurement references missed the strongest alternatives at both laboratories on the disjoint pairs. The inputs and readout differ from the growth experiments.</p>
+@@viability@@
+</section>
+<section>
+<header>Historical comparisons · Study 424</header>
+<h2>Six labeled citrate fractions</h2>
+<p>Adding pyruvate, aspartate and glutamine profiles did not close the gap. Incorporating aspartate alone helped within the paired model in both Texas panels and hurt in Michigan. The Michigan assay combines citrate and isocitrate.</p>
+@@citrate@@
+</section>
+<section>
+<header>Historical pilot · Study 422</header>
+<h2>Recorded division in the next two hours</h2>
+<p>Here the units are millionths of absolute Brier loss with 99.375% paired intervals. Some recording resamples had zero best error, so a percentage would be undefined. Clemson 10× is a sensitivity analysis in the same laboratory. The neighborhood movement model did not qualify for the next time window.</p>
+@@division@@
+</section>
+<details>
+<summary>Open the supporting tables</summary>
+<p>Each table below was checked against its recovery record. The earlier review retains its own original tables. All analyses here use previously released evidence. New experiments are reported separately after assessment.</p>
+<a href="tables/index.csv">Index, row counts and checksums</a>
+<ul>@@tables@@</ul>
+</details>
+</main></body></html>

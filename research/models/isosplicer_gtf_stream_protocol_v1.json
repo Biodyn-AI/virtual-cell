@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_FOR_REVIEW_NOT_EXECUTED",
+  "registered_utc": "2026-11-17T13:09:57.932253+00:00",
+  "input_sha256": {
+    "scripts/reconstruct_isosplicer_gene.py": "6b40e779eae56a554eac463747e3f9921893ad4c08c509352adf9cf2dc59d7d6",
+    "src/vhcell/isosplicer_gtf.py": "570c5b740b103f161215503fe3e1b00efffca767746c53858bde77cbc2c6b585",
+    "tests/test_isosplicer_gtf.py": "36354b0729e7cc4562bb4db3f16ae99a224e283f8855de5d3098a5c2a309cfe8",
+    "tests/test_isosplicer_gtf_run.py": "d4d8cd8f522eaa6b8d2cd72955b5d64397cd24dda6bb043cdff21a73dbd5aa63",
+    "src/vhcell/__init__.py": "93c4b2327038a02172fa979c295876e569b4768899f899f4a4c99a8db99b8c6e",
+    "scripts/run_python.py": "a312ad7d1c7007674ed77b3566881ad4ece5d87fc52a43ceec45ea78bc037372",
+    "requirements.lock.txt": "094803b638d67ff6f87d61eaf86d5785fd2d35d2582f1fbd7aa300145a355f14",
+    "pyproject.toml": "c82faa5c7e587e803c18b288e0aec27273b04c3598e4fa00a5e4953160412caa",
+    "results/resource_budget_phase_v4.json": "ae60cddd74f01eff9e15a57dfd382d2a8f022bece7686d2fcb6264020f2c1e73",
+    "results/isosplicer_chromosome_notebook_source_v1.json": "dca96b89d7800408495f85957f46735a37420292eafde86ca00949b044daae6e",
+    "results/isosplicer_exon_notebook_source_v1.json": "d43e7adb5fdc425e47c827005e07610db2bc69d4cc417f052e267f44b3d31a1e",
+    "results/isosplicer_pyranges_reference_source_v1.json": "a53270cd5f335d64068e8565b45b5db76874c5071a2631a11f95a7e05a5b5485",
+    "results/isosplicer_ncbi_publisher_metadata_v1.json": "d0cfd2f9576234cf6f7ee07a9513933e81d3d387b3ca4d0c189ce3d0080fdf79",
+    "results/isosplicer_ncbi_annotation_metadata_v1.json": "6d1239117afc8ae80c08f47bee994a070c1e2a4c2f039b6d288dafeddf836515"
+  },
+  "source": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.38_GRCh38.p12/GCF_000001405.38_GRCh38.p12_genomic.gtf.gz",
+    "identity": {
+      "compressed_bytes": 40194142,
+      "compressed_MD5": "870d8df5a4e1b5adf58524b9af12099c",
+      "uncompressed_bytes": 1262720784,
+      "uncompressed_MD5": "64fadad58620b8cf0b62b98f07a7e64c",
+      "uncompressed_CRC32": "b13de3ef"
+    },
+    "gene_id": "SRSF6"
+  },
+  "phase_receipt": "results/resource_budget_phase_v4.json",
+  "limits": {
+    "CPU_affinity_count": 1,
+    "CPU_seconds": 240,
+    "external_wall_seconds": 300,
+    "external_kill_after_seconds": 5,
+    "RAM_bytes": 268435456,
+    "maximum_compressed_network_bytes": 40194143,
+    "maximum_expanded_bytes": 1262720784,
+    "compressed_chunk_bytes": 65536,
+    "expanded_chunk_bytes": 65536,
+    "GTF_line_bytes": 65536,
+    "retained_gene_and_metadata_bytes": 131072,
+    "supporting_receipt_and_log_bytes": 32768,
+    "maximum_project_path_visible_bytes": 1073741824,
+    "minimum_filesystem_free_bytes": 1073741824
+  },
+  "preparation_resources": {
+    "project_path_visible_bytes": 1060224915,
+    "filesystem_free_bytes": 1868926976
+  },
+  "python": "3.11.15 (main, May 10 2026, 19:28:18) [Clang 22.1.3 ]",
+  "scope": "One authenticated annotation stream; retain SRSF6 source rows and normalized metadata only. No FASTA, whole GTF, workbook, biological model or outcome work.",
+  "source_filter": "The24 pinned primary chromosomes; exon/gene features; Source contains BestRefSeq; exact gene_id SRSF6; more than2 selected rows.",
+  "coordinate_contract": "GTF1-based inclusive Start\u2192Start\u22121; End unchanged; transcript accessions unchanged; source order and duplicate exon rows retained.",
+  "attribute_contract": "Quoted semicolon-separated supported fields; nonidentity duplicates keep last; conflicting gene_id/transcript_id or reserved core columns fail closed. Empty quoted values map to NA as reference reader.",
+  "supported_gene_guard": "One gene row and one primary chromosome/strand; explicit exon transcript IDs and containment. This is a strict usable-fixture guard, not an assertion that upstream accepts no other input.",
+  "reference_semantics": "PyRanges0.1.7 commit7eba62d32adf96eeb866216345eff9eb394cfda3. Historical preprocessing version is unpinned and not resolved; workbook byte identity is not claimed.",
+  "equivalence_scope": "Model-consumed row membership, coordinates and identities; no claim to reproduce unrelated all-null columns, Excel metadata, or the unavailable author workbook bytes.",
+  "gzip_contract": "One complete member; all compressed/decompressed byte counts, MD5s and expanded CRC must authenticate. No concatenated gzip or trailing payload.64KiB bounded inflation/line buffers.",
+  "required_checks": [
+    "All input and protocol hashes before and after; fixed endpoint/status/Content-Length before any body.",
+    "Full compressed and decompressed source authentication before retaining a passing gene artifact.",
+    "All rows validated under declared supported grammar; no alias/isoform remapping or biological parameter changes.",
+    "No GTF/FASTA/workbook/cache or other gene rows persisted; output<=128KiB, external wrapper receipts/log<=32KiB.",
+    "One CPU and address-space/CPU limits; external300s timeout+5s kill; phase4 path-visible/free guards."
+  ],
+  "test_first_history": "Missing-module and missing-driver failures preceded implementation; only synthetic annotation/gzip/HTTP fixtures were used.",
+  "no_GTF_body_read_during_preparation": true,
+  "notebook_outputs_inspected_or_retained": false,
+  "native_SSA_or_model_calls": 0,
+  "experimental_validation": false,
+  "execution_gate": "Root technical authorization after independent parser/driver/protocol review. No body acquisition is authorized by preparation alone."
+}

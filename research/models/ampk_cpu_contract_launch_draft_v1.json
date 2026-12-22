@@ -1,0 +1,56 @@
+{
+  "schema": "ampk_cpu_contract_launch_draft_v1",
+  "launched": false,
+  "import_activation_closed": true,
+  "pre_shell": [
+    "umask077",
+    "ulimit-c0"
+  ],
+  "command": [
+    ".venv/bin/python",
+    "scripts/run_python.py",
+    "-S",
+    "-B",
+    "scripts/launch_ampk_cpu_contract.py",
+    "--protocol",
+    "/home/ubuntu/virtual-human-cell/models/ampk_cpu_contract_v1.json",
+    "--sha256",
+    "9b26b0a058798eedc752534e7b4b5b7b64057f8a2396ff2429a0534958ad6eee",
+    "--review",
+    "ROOT_APPROVAL_RECEIPT",
+    "--review-sha256",
+    "ROOT_APPROVAL_SHA256",
+    "--durable-manifest",
+    "/home/ubuntu/virtual-human-cell/results/ampk_cpu_contract_durable_manifest_v1.json",
+    "--durable-manifest-sha256",
+    "FINAL_DURABLE_MANIFEST_SHA256"
+  ],
+  "wrapper_sha256": "e730e4864576aae1eee1f7dfc81518fa18fd0001bdad5713050d5e556a6ed2a8",
+  "watchdog_sha256": "2aea1271da05b53ce41f650bdd119052041448466da5b7238a1488868e96009d",
+  "candidate_draft_sha256": "228eecf969e2d05cc520000661c8bb80abc6555a8c1d2427b653d6d814f9ab85",
+  "future_status_only_frozen_sha256": "9b26b0a058798eedc752534e7b4b5b7b64057f8a2396ff2429a0534958ad6eee",
+  "future_status_only_frozen_bytes": 8203,
+  "durable_scope_draft_sha256": "b21d7bf7b3d111c706f8d548efae185a77b1833dc44d518f0a37d7ad9d98669b",
+  "requires_before_launch": [
+    "final root+peer reviews",
+    "final explicit completed-file manifest inclreviewproducers",
+    "actual worst-case durablebudgetPASS",
+    "native gene run finished; serialize imports/JIT"
+  ],
+  "limits": {
+    "CPU": 1,
+    "wall_seconds": 120,
+    "kill_after_seconds": 5,
+    "RSS_bytes": 2147483648,
+    "minimum_MemAvailable": 6442450944,
+    "minimum_root_tmpfs_free": 1073741824,
+    "private_bytes": 16777216,
+    "durable_phase_bytes": 131072,
+    "core_limits": [
+      0,
+      0
+    ]
+  },
+  "child_environment_layers": "supervised explicitcleanPATH/LC_ALL/PYTHONDONTWRITEBYTECODE;run_python basePythonlib+BLAS;runner registeredCPU/privatecacheenv",
+  "no_model_RHS_class_or_targets": true
+}

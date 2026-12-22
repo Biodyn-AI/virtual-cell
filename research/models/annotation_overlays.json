@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "sparced_v1_3_identity_curation_1",
+  "source_commit": "c6aacb7ee7c961e1b6b21853c3360e844cc7b13d",
+  "source_species_git_blob_sha1": "9e4d3f858618f67aaeeee779d4e578d92f85f1ad",
+  "scope": "Integration-annotation overlay only. Native equations, parameters, initial states and original files are unchanged.",
+  "changes": [
+    {
+      "species": ["CytoCm", "Mactive_CytoCm", "CytoCr", "CytoC", "CytoC_Apaf"],
+      "old_ensembl": "ENSG00000179091",
+      "new_ensembl": "ENSG00000172115",
+      "old_symbol": "CYC1",
+      "new_symbol": "CYCS",
+      "evidence": [
+        "https://www.ncbi.nlm.nih.gov/gene/54205",
+        "https://www.ncbi.nlm.nih.gov/gene/1537",
+        "Pinned OmicsData CYCS row and correctly annotated m_CYCS transcript",
+        "Generated native vTL48 uses m_CYCS and EIF4E to produce CytoCm"
+      ],
+      "qualification": "Identity correction supported by native topology; no new enzyme-capacity or cross-model flux relationship is inferred."
+    }
+  ],
+  "unresolved": [
+    "Cdh1a/Cdh1i/m_CDH1 remain quarantined: resolving FZR1 requires expression and parameter provenance beyond relabeling."
+  ]
+}

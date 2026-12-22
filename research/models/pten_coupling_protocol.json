@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "scope": "First conditional signaling-expression-to-metabolism coupling; no fitted physiological energy feedback.",
+  "native_sbml_sha256": "b06c0bf5b36af735607a6841de0bd7cfd7a9767380d0d6fed31f33aa2ef8ef6c",
+  "human2_sha256": "dc0efd8009a8b680bde7040440f2e3592027dd118833445092ebd8d7bc425ddf",
+  "regp_sha256": "308b9acab0fe921be614d65a88aeba3cd15a71e799c45ca36592727ec6e5587b",
+  "isoform_report_sha256": "808d1db8377b1683b386f2e85c1779829d6ab4baa7f98cf5afa418d42251e187",
+  "isoforms": [
+    {
+      "reference_id": "NP_000305.3",
+      "length": 403,
+      "sequence_sha256": "2675a6cc946076d70342977845afe793269c5987a998382100bede64d1e61b42",
+      "amino_acid_counts": {
+        "A": 17,
+        "C": 10,
+        "D": 33,
+        "E": 29,
+        "F": 25,
+        "G": 15,
+        "H": 13,
+        "I": 20,
+        "K": 34,
+        "L": 27,
+        "M": 9,
+        "N": 23,
+        "P": 23,
+        "Q": 13,
+        "R": 20,
+        "S": 22,
+        "T": 21,
+        "V": 24,
+        "W": 2,
+        "Y": 23
+      }
+    },
+    {
+      "reference_id": "NP_001291646.4",
+      "length": 576,
+      "sequence_sha256": "3e5b73b85ff278d44e96c3fcebf5a2040418609061185599b678eed2c15e4101",
+      "amino_acid_counts": {
+        "A": 55,
+        "C": 10,
+        "D": 35,
+        "E": 38,
+        "F": 28,
+        "G": 27,
+        "H": 18,
+        "I": 24,
+        "K": 38,
+        "L": 41,
+        "M": 9,
+        "N": 25,
+        "P": 41,
+        "Q": 22,
+        "R": 38,
+        "S": 47,
+        "T": 24,
+        "V": 29,
+        "W": 2,
+        "Y": 25
+      }
+    },
+    {
+      "reference_id": "P60484-2",
+      "length": 576,
+      "sequence_sha256": "6986fc0299d787e8ec4c19d865c2de16678231814b070ef8ca80fe02f59c7be9",
+      "amino_acid_counts": {
+        "A": 55,
+        "C": 11,
+        "D": 35,
+        "E": 38,
+        "F": 28,
+        "G": 27,
+        "H": 18,
+        "I": 24,
+        "K": 38,
+        "L": 40,
+        "M": 10,
+        "N": 25,
+        "P": 41,
+        "Q": 22,
+        "R": 38,
+        "S": 46,
+        "T": 24,
+        "V": 29,
+        "W": 2,
+        "Y": 25
+      }
+    }
+  ],
+  "duration_seconds": 86400,
+  "recorded_times": 241,
+  "conditions": [
+    {
+      "name": "no_EGF",
+      "egf_nM": 0,
+      "birth_mode": "native",
+      "rtol": 1e-07
+    },
+    {
+      "name": "EGF_1nM",
+      "egf_nM": 1,
+      "birth_mode": "native",
+      "rtol": 1e-07
+    },
+    {
+      "name": "EGF_fixed_birth_gate",
+      "egf_nM": 1,
+      "birth_mode": "fixed_initial_gate",
+      "rtol": 1e-07
+    },
+    {
+      "name": "EGF_birth_off",
+      "egf_nM": 1,
+      "birth_mode": "off",
+      "rtol": 1e-07
+    },
+    {
+      "name": "EGF_1nM_tight",
+      "egf_nM": 1,
+      "birth_mode": "native",
+      "rtol": 1e-09
+    }
+  ],
+  "other_ligands_nM": 0,
+  "dry_mass_scaling_pg": [
+    100,
+    397,
+    1000
+  ],
+  "mass_qualification": "397pg is the REGP conversion reference;100/1000 are declared scaling sensitivities, not matched SPARCED measurements.",
+  "isoform_qualification": "Canonical reference plus two Long sequence-cost branches at the same native birth event rate; source isoform and mixture fractions are not inferred.",
+  "metabolism": "Source native network and exchange constraints; biomass and generic protein-pool formation fixed0. Other tasks remain native. Conditional production capability, not a growing-cell fit.",
+  "energetics": "Native charging pays oneATPtoAMP+PPi per incorporated residue; new task adds2GTP per elongation bond. Endpoint/scanning/processing/recycling costs and credits omitted.",
+  "ownership": "SPARCED owns PTEN birth/protein dynamics; metabolic task extends the SAME event with resource stoichiometry; no second protein-state writer.",
+  "numerical_acceptance": {
+    "all_state_comparison": "0.005relative+1e-6nM absolute",
+    "cumulative_amount_comparison": "1e-5relative+1e-26mol absolute",
+    "endpoint_and_witness_primal": 1e-09,
+    "incremental_balance_per_chain": 1e-06
+  },
+  "mixture_sensitivity_weights": [
+    0.2,
+    0.3,
+    0.5
+  ],
+  "controls": [
+    "Birth-off produces exactly zero newPTEN demand",
+    "Zero protein demand feasible endpoint",
+    "Above-capacity request rejected",
+    "Human2 closeduptakes and lysineuptakeclosure diagnostics",
+    "Common-operator isoform mixture witness"
+  ],
+  "validation_class": "Source/chemical/numerical and model-ablation validation; independent experimental validation is a separate unfulfilled gate."
+}

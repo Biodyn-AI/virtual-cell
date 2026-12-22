@@ -1,0 +1,159 @@
+{
+  "status": "DRAFT_NOT_EXECUTABLE",
+  "purpose": "Review before sealing a NEW four-owner resource protocol. This draft is rejected by the run command. No four-owner LP/ODE was launched.",
+  "script_sha256": "efccdd16514d220e62543d9e6f2d8269f1f5932fb52664d88109e7a178b5dc49",
+  "tests_sha256": "6058150f65fcda9f18e27de887db73e5d353ad7def58fbf5442250d4148eb893",
+  "tests": {
+    "initial_failure": "Missing runner, then missing pool gate, then source-isoform and pin-coverage guards failed before their implementations.",
+    "final_passed": 46,
+    "source_GEM_optimizations_in_tests": 0,
+    "review_regressions": "Before fixes:4nestedpool false/missing/owner-keycases and2artifact-bindingfixtures failed; after fixes all46pass."
+  },
+  "events": [
+    {
+      "name": "PTEN_RNA",
+      "reaction": "vTC102",
+      "product": "m_PTEN"
+    },
+    {
+      "name": "PTEN_protein",
+      "reaction": "vTL102",
+      "product": "PTEN"
+    },
+    {
+      "name": "DUSP6_RNA",
+      "reaction": "vTC92",
+      "product": "m_DUSP6"
+    },
+    {
+      "name": "DUSP6_protein",
+      "reaction": "vTL92",
+      "product": "MKP3"
+    }
+  ],
+  "references": [
+    {
+      "event": "PTEN_RNA",
+      "kind": "RNA",
+      "reference": "NM_000314.8",
+      "length": 8515,
+      "counts": {
+        "A": 2562,
+        "C": 1489,
+        "G": 1638,
+        "U": 2826
+      },
+      "objective_scale": 8515
+    },
+    {
+      "event": "PTEN_protein",
+      "kind": "protein",
+      "reference": "NP_000305.3",
+      "length": 403,
+      "counts": {
+        "A": 17,
+        "C": 10,
+        "D": 33,
+        "E": 29,
+        "F": 25,
+        "G": 15,
+        "H": 13,
+        "I": 20,
+        "K": 34,
+        "L": 27,
+        "M": 9,
+        "N": 23,
+        "P": 23,
+        "Q": 13,
+        "R": 20,
+        "S": 22,
+        "T": 21,
+        "V": 24,
+        "W": 2,
+        "Y": 23
+      },
+      "objective_scale": 1
+    },
+    {
+      "event": "DUSP6_RNA",
+      "kind": "RNA",
+      "reference": "NM_001946.4",
+      "length": 3627,
+      "counts": {
+        "A": 938,
+        "C": 816,
+        "G": 870,
+        "U": 1003
+      },
+      "objective_scale": 3627
+    },
+    {
+      "event": "DUSP6_protein",
+      "kind": "protein",
+      "reference": "NP_001937.2",
+      "length": 381,
+      "counts": {
+        "A": 17,
+        "C": 9,
+        "D": 25,
+        "E": 24,
+        "F": 19,
+        "G": 24,
+        "H": 4,
+        "I": 18,
+        "K": 15,
+        "L": 47,
+        "M": 8,
+        "N": 24,
+        "P": 21,
+        "Q": 15,
+        "R": 18,
+        "S": 43,
+        "T": 17,
+        "V": 20,
+        "W": 3,
+        "Y": 10
+      },
+      "objective_scale": 1
+    }
+  ],
+  "proposed_source_inputs": {
+    "expression_run": "runs/dusp6_expression_v2",
+    "expression_plan": "models/dusp6_expression_protocol_v2.json",
+    "expression_plan_sha256": "1e85dc04c93d2c5b6a660a55123143c17bec6ef8e9479de9343edaed42ba6e43",
+    "expression_summary_sha256": "aeb48c9d39a3c064bbf5bb54a19a786e6c6328ac1519d60c3d0d40aaa1bef717",
+    "pool_review": "results/dusp6_pool_audit_v1.json",
+    "pool_review_sha256": "d849f2efe906324812311dab11a8e53ee1f44bb9ba00fdeaa37634935fde979a"
+  },
+  "source_intake_check": {
+    "successful_expression_and_pool_receipts": true,
+    "all_four_trace_schemas_rates_counters": true,
+    "source_and_pool_input_hashes_verified": true,
+    "GEM_models_loaded": 0,
+    "new_LP_or_ODE_runs": 0
+  },
+  "contexts": [
+    "Human2_Ham_QC",
+    "MCF10A_REGP"
+  ],
+  "dry_mass_pg": 100,
+  "minimum_operation": "Build4eventtasks in exact source order on each unchanged native context;8 public capacity_endpoints calls/16zero+peak LP solves. RNA objectives useL, protein objectives stay1. Same4event commonoperator; firstfeasiblezero baseline, no componentminima.",
+  "checks": [
+    "Pureendpoint source/primal/event/fixedzero/resolution guards from acceptedhelpers",
+    "Fullcommonoperator4owner certificate and all4simultaneous sourceceiling requests",
+    "All4sealedconditions at241times:1928sampled4owner witnesses across2contexts",
+    "Staticzero and4singleowner resource-requestcontrols/context; these are accounting checks, not new expression ablations",
+    "Each RNA/protein grossbirth amount produces only its own NTP/AA/ATP/GTP ledger; no1RNAperprotein or duplicatedalternativecost",
+    "Strictsuccessfulsource+pool gates and allsource/code/manifest/candidate/trace/reference pins checked beforemodels and afterrun",
+    "No physicalfeedback, alterednativebounds, newkinetics, sourceisoform assignment, independentexperimentalprediction or exactglobaloptimum claim"
+  ],
+  "boundaries": "BiomassMAR13082 andgenericproteinMAR10062 fixed0 onlythroughacceptedtaskbuilders. Broadnative/defaultmediumsuppliespreserved, conditionalcapabilityinterpretationretained. NuclearRNA5PPP/bodycost is a declared perfectyield/zerodelay mapping ofnativecytoplasmicavailability events.",
+  "maximum_output_bytes": 5242880,
+  "maximum_project_bytes": 1073741824,
+  "minimum_free_disk_bytes": 1073741824,
+  "external_timeout_seconds": 900,
+  "freeze_gate": "Root reviews script/tests/draft and accepts independent expression/pool reviews. Then prepare command may generate a NEW frozen protocol with completeactualpins; root reviews finalhash before anyjob.",
+  "proposed_prepare_command": ".venv/bin/python scripts/run_pten_dusp6_resources.py prepare --expression-run runs/dusp6_expression_v2 --expression-plan models/dusp6_expression_protocol_v2.json --pool-review results/dusp6_pool_audit_v1.json --output models/pten_dusp6_resource_protocol_v1.json",
+  "retained_artifact_contract": "Exactlymanifest.json plus8endpointNPZ files (4percontext), each SHA256 sealed once before summary intoartifact_sha256. Missing/extra/nested/symlinkentries failclosed. Summaryselfhash belongs to independent replay, avoiding a recursivehash.",
+  "registered_utc": "Added by prepare only after acceptedsource/pool gates; draft itself remainsunregistered."
+}

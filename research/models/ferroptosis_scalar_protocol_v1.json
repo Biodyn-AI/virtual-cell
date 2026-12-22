@@ -1,0 +1,131 @@
+{
+  "schema": "vhcell.ferroptosis_scalar_source_equation_protocol.v1",
+  "registered_date_UTC": "2026-11-17",
+  "source_repository": "https://github.com/imb-lcd/ftw2024",
+  "source_commit": "01cab80eb0e365f975962ea4c49fde4f553cd555",
+  "source_license": "GPL-3.0",
+  "primary_publication": "https://doi.org/10.1038/s41586-024-07623-6",
+  "scope": "Port current source scalar normalized ROS feedback equation; numerical verification only. Human RPE-1-associated phenomenological context, no cell-line-specific molecular parameter certification.",
+  "source_default_parameters": {
+    "basal": 0.1,
+    "decay": 0.26,
+    "positive": 1.2,
+    "negative": 1.5,
+    "K_positive": 1.0,
+    "K_negative": 2.0,
+    "n_positive": 3,
+    "n_negative": 3,
+    "stimulus": 0.0
+  },
+  "positive_feedback_exponents": [
+    3,
+    2,
+    1
+  ],
+  "source_stimulus_grid": "unique(10*d/(3+d), d=[0,.15,.3,.6,1.25,2.5,5,10]; j/20, j=60..198; j/1000, j=3..3000)",
+  "stimulus_count": 3143,
+  "root_case_count": 9429,
+  "root_algorithm": "Positive-denominator cleared degree<=7 polynomial companion candidates, then sign-bracket Brent refinement in original rational RHS. Not an exact root-completeness theorem.",
+  "root_guards": {
+    "candidate_relative_imaginary_tolerance": 1e-08,
+    "unresolved_complex_relative_imaginary_guard": 1e-05,
+    "minimum_candidate_separation_relative_to_one_plus_upper": 1e-07,
+    "Brent_absolute_tolerance": 1e-13,
+    "Brent_relative_tolerance": "8*float64_eps",
+    "scaled_original_RHS_residual_maximum": 1e-10,
+    "minimum_absolute_slope": "1e-8*(1+decay+positive/K_positive+negative)",
+    "root_count_allowed": [
+      1,
+      3
+    ],
+    "phase_line_slope_signs": {
+      "1": [
+        -1
+      ],
+      "3": [
+        -1,
+        1,
+        -1
+      ]
+    }
+  },
+  "source_branch_display": "Source high-low spread<1e-4 labels one branch; mask LSS>1 first, then mask HSS if resulting LSS<1; USS masked for one branch.",
+  "ODE_erastin_doses_source_uM": [
+    0.0,
+    0.6,
+    2.5,
+    10.0
+  ],
+  "ODE_duration_source_units": 300.0,
+  "ODE_points": 301,
+  "ODE_initials": "low-equilibrium/2 and analytic upper=(basal+positive)/decay; expected limits lowest and highest equilibrium respectively",
+  "ODE_solver_checks": {
+    "standard": "RK45 rtol1e-7",
+    "tight": "RK45 rtol1e-9",
+    "independent": "BDF rtol1e-9",
+    "absolute_tolerance": 1e-12,
+    "normalized_standard_tight_and_cross_method": {
+      "absolute": 1e-08,
+      "relative": 1e-05,
+      "maximum": 1.0
+    },
+    "terminal_limit": {
+      "absolute": 1e-06,
+      "relative": 1e-05,
+      "maximum_normalized_error": 1.0
+    },
+    "minimum_retained_state_AU": -1e-10,
+    "state_clipping": false
+  },
+  "independent_analytic_control": {
+    "parameters": {
+      "basal": 0.4,
+      "decay": 0.2,
+      "positive": 0.0,
+      "negative": 0.0
+    },
+    "initial": 0.7,
+    "exact": "2+(.7-2)*exp(-.2*t)",
+    "solvers": [
+      "RK45",
+      "BDF"
+    ],
+    "rtol": 1e-09,
+    "normalized_error_absolute": 1e-08,
+    "normalized_error_relative": 1e-06,
+    "maximum_normalized_error": 1.0
+  },
+  "legacy_fixture_numeric_values_read": false,
+  "legacy_fixture_comparison": false,
+  "legacy_fixture_reason": "805-column MAT lacks source generator, parameter vector and stimulus2era mapping; schema-only inspection is insufficient for native curve reproduction.",
+  "spatial_or_death_model_execution": false,
+  "experimental_validation": false,
+  "MCF10A_parameter_transfer": false,
+  "physical_time_calibration": false,
+  "fitting_or_parameter_retuning": false,
+  "on_failure": "Preserve phase/error/input manifest; do not retune, relax thresholds, clip states or reinterpret legacy fixture.",
+  "new_runtime_dependencies": [],
+  "maximum_output_bytes": 1048576,
+  "reserved_other_outputs_bytes": 15728640,
+  "maximum_project_logical_bytes": 1073741824,
+  "minimum_root_free_bytes": 1073741824,
+  "internal_time_limit_seconds": 120,
+  "external_timeout_seconds": 180,
+  "CPU_count": 1,
+  "output_directory": "runs/ferroptosis_scalar_v1",
+  "input_sha256": {
+    "artifacts/ferroptosis_source_v2/source_manifest.json": "765313d945d39a88dea6cc75edcf5b03a61c6b113c84953a65003f09c46a29e5",
+    "artifacts/ferroptosis_source_v2/EDF10/figS10bc.m": "737945b765023864e550b0f0d4042b0070f7f2475c2c35572b55be439dc5ca7a",
+    "artifacts/ferroptosis_source_v2/Figure4/erastin6/script/sim_trigger_waves.m": "1f3bbc8aaa4201cdd08d5f246a884ed02977c1177ad552604839f3edb4a762e5",
+    "artifacts/ferroptosis_source_v2/Figure4/priming/data/bifurcation_diagram.mat": "fe320d8d8b9429d3cb3f463d4dac86f57c9fc10f0b281044da007bae76f534e9",
+    "artifacts/ferroptosis_source_v2/Figure4/priming/readme.txt": "0a62294cb47f219a4fa285b9a8386cd426462e7e3f0a8faa28e0d67b81d790b9",
+    "artifacts/ferroptosis_source_v2/Figure4/priming/script/bifurcation_diagram.m": "dc000f2b231f52979e3d66d6e2b8893e9e2e88918a842102dedf2e48cfef2f3d",
+    "artifacts/ferroptosis_source_v2/Figure4/priming/script/calculate_steady_states.m": "7eff21735d77cbc031992feabc9894ada667c6cde0cee7ab3a3c59b8dc130998",
+    "artifacts/ferroptosis_source_v2/LICENSE": "605e9047a563c5c8396ffb18232aa4304ec56586aee537c45064c6fb425e44ad",
+    "artifacts/ferroptosis_source_v2/README.md": "08372ac247c73ee36d409a4e0581149b0324923222b6e9d923678a7cb04b56e9",
+    "src/vhcell/ferroptosis_scalar.py": "7572a56b47619e776f8ce68ed530969c9c2a41397a8cdb3d023488601a1c1c6a",
+    "tests/test_ferroptosis_scalar.py": "035e8771207c676d4546cffd095aeaf91cd933bfacf51d916189c204c84fa97f",
+    "scripts/reproduce_ferroptosis_scalar.py": "0b3f10c3d5efb78f35cdff683dc72301b78edeb4865ee4ebd1a988c5b8b0dd24",
+    "requirements.lock.txt": "094803b638d67ff6f87d61eaf86d5785fd2d35d2582f1fbd7aa300145a355f14"
+  }
+}

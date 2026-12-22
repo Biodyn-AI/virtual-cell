@@ -1,0 +1,15 @@
+{
+  "scope": "Magnitude and direction forecast for the labeled DUSP6 exonic cohort per 100 micrograms of input total RNA. DUSP6 and PTEN outcomes and spike presence are already known. No target/spike series has been evaluated.",
+  "native_loss_per_second": 0.001333386,
+  "times_hours": [0, 2, 6],
+  "native_cohort_fractions": [1, 0.00006770305862280795, 3.103307905660534e-13],
+  "genes_receipt_sha256": "b9371eb900cdf902b6c26b11dd8d257d640df1115d79af50928d7a5bbb86d028",
+  "experiments": ["ENCSR444JTC", "ENCSR780VOL", "ENCSR917MFV"],
+  "genome_alignments": ["ENCFF706ATM", "ENCFF905RGN", "ENCFF502BZX", "ENCFF921XFK", "ENCFF729LHN", "ENCFF482KWC"],
+  "standards": ["nMap_IVT_AGP23", "nMap_IVT_OBF5"],
+  "standards_ng_each_by_hour": [1, 1, 0.25],
+  "input_total_RNA_ug_all": 100,
+  "readout": "For each standard separately: DUSP6 exon_sense column-11 fractional mapped read count times that standard's added mass divided by its same-library mapped count. Divide each time's arithmetic mean over the two biological replicates by its own time-zero mean. Also give nominal replicate-matched ratios.",
+  "checks": "Require six matching released paired 151-nt BAMs, linked QC records and exon rows. Validate human N from the target file's displayed count, effective length and rounded RPKM against QC nMapUniq: common factor of 1 or 2 for all six can account for read/pair units, otherwise flag unresolved differences. Do not use a population-wide mapped denominator in the target/spike equation. No additive offsets. Zero input or baseline denominator makes that comparison unscorable.",
+  "assumptions": "Same exonic capture, mapping, fragmentation, metabolic pulse and chase behavior at all times, constant within-standard detection and labeled target RNA per unit input tracks the modeled cohort. Lack of an absolute calibration limits the claim to relative disappearance. No fitting, individual half-life or absolute molecules per cell."
+}

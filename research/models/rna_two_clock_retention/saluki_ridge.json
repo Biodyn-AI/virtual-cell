@@ -1,0 +1,58 @@
+{
+  "measurement": "Fraction of conversion-positive reads one equal interval beyond the earlier labeled samples",
+  "source": "Four historical donor laboratories, disjoint chromosome folds, sequence estimates from the Saluki archive, doi:10.5281/zenodo.6326409",
+  "historical_calibration": "75f3e745fd492ea8b57b5aa2651ea6a69c90783ddc023e00bb3f4499b8ad3eb7",
+  "sequence_input_sha256": "a621228fac9c6c7401369e2ebad948b8c295bf7e7d3782b5f04f4b8f1c94a48a",
+  "exponents": {
+    "0": 1.5,
+    "1": 1.5
+  },
+  "folds": {
+    "0": {
+      "training_rows": 1024,
+      "training_sequence_median": 0.4576171875,
+      "intercept": -0.0012218305026491846,
+      "weights": {
+        "initial": 0.053258977014996475,
+        "recent": -0.17387122244525108,
+        "log_ratio": -0.001868742895368494,
+        "log_ratio_variance": 0.008752416981699637,
+        "reliability": 0.026342634899584168,
+        "shrunk_log_ratio": -0.021777327461683038,
+        "initial_depth": 0.011247052422943882,
+        "recent_depth": -0.010194201503720045,
+        "initial_spread": -0.04225240274497803,
+        "recent_spread": 0.11833240235970084,
+        "median_initial": 0.07915373482468126,
+        "median_recent": -0.08532201422914638,
+        "hours": -0.006705058087931971,
+        "saluki": 0.02618128184668501,
+        "available": -0.0043570548129649245,
+        "recent_times_saluki": 0.04214023831304213
+      }
+    },
+    "1": {
+      "training_rows": 1024,
+      "training_sequence_median": 0.5780029296875,
+      "intercept": -0.0002362314843710675,
+      "weights": {
+        "initial": 0.1045655897950805,
+        "recent": -0.238954490486705,
+        "log_ratio": 0.004852238092774418,
+        "log_ratio_variance": 0.007051472495249824,
+        "reliability": -0.011171031364289676,
+        "shrunk_log_ratio": -0.028292226924355277,
+        "initial_depth": 0.007860939729385135,
+        "recent_depth": -0.0015832227396159158,
+        "initial_spread": 0.05024232610146862,
+        "recent_spread": 0.10893731721493059,
+        "median_initial": 0.06512095915064386,
+        "median_recent": -0.07348936928892762,
+        "hours": -0.008876127606757997,
+        "saluki": 0.01566592740593293,
+        "available": -0.02820431623402972,
+        "recent_times_saluki": 0.09705763898309203
+      }
+    }
+  }
+}

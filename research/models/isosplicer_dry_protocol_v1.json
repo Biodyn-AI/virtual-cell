@@ -1,0 +1,67 @@
+{
+  "schema": "vhcell.isosplicer_dry_construction.v1",
+  "status": "FROZEN_ROOT_REVIEWED",
+  "action": "source_AST_dry_CME_recorder",
+  "dry_source_function_calls_authorized": true,
+  "native_engine_authorized": false,
+  "source_sha256": "b23eb6bf91966e28e660db0955b1bfbea760a5a6c6ba919e7b4bcd33f25774d2",
+  "table_sha256": "d5c25cceff47bee926ed2340aba160f512623623dad2454607f45449efd4e8a5",
+  "facts_sha256": "5b8f792a34aea5a9b071df35158ea7d863b582b87903348ea4c08db462314030",
+  "limits": {
+    "CPU_affinity_count": 1,
+    "CPU_seconds": 15,
+    "external_wall_seconds": 30,
+    "external_kill_seconds": 5,
+    "process_AS_bytes": 1073741824,
+    "maximum_durable_job_bytes": 131072,
+    "maximum_result_bytes": 98304,
+    "minimum_filesystem_free_bytes": 1073741824
+  },
+  "PYTHONHASHSEED": "0",
+  "input_sha256": {
+    "artifacts/isosplicer_source_v1/model/isosplicer.py": "b23eb6bf91966e28e660db0955b1bfbea760a5a6c6ba919e7b4bcd33f25774d2",
+    "runs/isosplicer_gtf_stream_v5/gene_rows.json": "d5c25cceff47bee926ed2340aba160f512623623dad2454607f45449efd4e8a5",
+    "results/isosplicer_gene_readiness_v1.json": "5b8f792a34aea5a9b071df35158ea7d863b582b87903348ea4c08db462314030",
+    "runs/isosplicer_xlsx_v1/summary.json": "6512cddccce68b7327edbcb052922fa41989442f2eb2a9727b66988d5e4ff14d",
+    "results/isosplicer_xlsx_saved_independent_review_v1.json": "14e2b5f0710abb0f3988e96021f97500cdf99c1b1cd8e79c5fb800f54e284d17",
+    "results/isosplicer_gene_readiness_independent_review_v1.json": "6009905411d320b3bb0488caf177683e077cc4b6ab22335b495d09d2c0a9d0a0",
+    "src/vhcell/isosplicer_dry.py": "7ea187f7e8296ac8a1998ece988980dd721451f179743a922184218841347ec7",
+    "tests/test_isosplicer_dry.py": "fcfaae362cfcc9b7eddf4cff95de26827e61a2b8d1f119c95163b48cdc7733c4",
+    "scripts/check_isosplicer_dry.py": "e5504fab4bd7a0c4f100bd3c6c25d0c5414dc6a78b32dca6d4414e55b8197ddd",
+    "scripts/run_isosplicer_dry.sh": "ac0a01dc29315f62ae7c974e5501606436556e8948bbe8a18960d4bcea55de0a",
+    "src/vhcell/__init__.py": "93c4b2327038a02172fa979c295876e569b4768899f899f4a4c99a8db99b8c6e",
+    "scripts/run_python.py": "a312ad7d1c7007674ed77b3566881ad4ece5d87fc52a43ceec45ea78bc037372",
+    "requirements.lock.txt": "094803b638d67ff6f87d61eaf86d5785fd2d35d2582f1fbd7aa300145a355f14",
+    "pyproject.toml": "c82faa5c7e587e803c18b288e0aec27273b04c3598e4fa00a5e4953160412caa",
+    "results/resource_budget_phase_v4.json": "ae60cddd74f01eff9e15a57dfd382d2a8f022bece7686d2fcb6264020f2c1e73",
+    "models/isosplicer_dry_protocol_draft_v1.json": "c0c4e36caac9603ef236292975019e3ba140bb1bdb21e1dcf69d94732aae8f6c",
+    "results/isosplicer_dry_root_prelaunch_review_v1.json": "e4ef00336fd32fc052671f83112bcb93080699d079473c3e55e801a8c1509c5c",
+    "results/isosplicer_dry_independent_prelaunch_review_v1.json": "5b34c6f64553c6c2ab2a8c9d2d872ad14c8e201f541cd708ef0c867d8c46865b"
+  },
+  "selected_source_functions": [
+    "getAllowedSplicePairs",
+    "getGeneData",
+    "getIsoforms",
+    "getSpliceSiteIdx",
+    "index_to_letter",
+    "initSim",
+    "setSimVars",
+    "splicingRxnsUniform",
+    "trscRxns"
+  ],
+  "expected_species": 75,
+  "expected_reactions": 82,
+  "expected_exact_duplicate_reactions": 0,
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  },
+  "resources_before": {
+    "project_path_visible_bytes": 1064825533,
+    "filesystem_free_bytes": 1877983232
+  },
+  "scope": "One metadata-only exact source function route with accepted DataFrame copies and strict CME recorder. No lm/pyLM import, workbook/file writer, native model or SSA.",
+  "rate_contract": "Raw source CME arguments, volume=None, no inferred scaling; exact duplicate triples accounted as in pinned CME.py. No kinetic parameter substitution.",
+  "dataframe_contract": "Exact source setSimVars(None), integer coordinates/annotation rows unchanged, exactly two replaced read_excel calls; no actual workbook IO.",
+  "no_source_function_calls_during_preparation": true
+}

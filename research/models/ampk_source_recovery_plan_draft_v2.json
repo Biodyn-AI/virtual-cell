@@ -1,0 +1,102 @@
+{
+  "schema": "ampk_source_recovery_plan_v1",
+  "status": "DRAFT",
+  "scope": "Exact original source/notice bytes only; no acquired-source import, candidate call, fitting or target access",
+  "cache_root": "/home/ubuntu/.cache/vhcell-ampk-recovery-v1",
+  "cache": "/home/ubuntu/.cache/vhcell-ampk-recovery-v1/source",
+  "sources": [
+    {
+      "role": "model",
+      "commit": "71513c063dee2e985c024099f44586be403dfc7d",
+      "source_path": "src/ampk_models/models/MM_nonessential_diffrax.py",
+      "url": "https://raw.githubusercontent.com/natejlinden/AMPK/71513c063dee2e985c024099f44586be403dfc7d/src/ampk_models/models/MM_nonessential_diffrax.py",
+      "bytes": 7452,
+      "sha256": "10650c457a45027f4f5342d79567ea6293f8f655238bf2e62debdfa110a49ac0",
+      "git_blob_sha1": "b3bf6041048409f71d738b4a4e11e24579be2419",
+      "original_private_path": "/run/user/1000/vhcell-ampk-source-71513-xzd7y72k/MM_nonessential_diffrax.py",
+      "destination_relative": "MM_nonessential_diffrax.py"
+    },
+    {
+      "role": "parameters",
+      "commit": "71513c063dee2e985c024099f44586be403dfc7d",
+      "source_path": "src/ampk_models/models/MM_nonessential.json",
+      "url": "https://raw.githubusercontent.com/natejlinden/AMPK/71513c063dee2e985c024099f44586be403dfc7d/src/ampk_models/models/MM_nonessential.json",
+      "bytes": 6407,
+      "sha256": "8a08d4d0aa2cf43028e7b20c0d5e1f43d5719200bb63aaf0eacce6fa694c02b1",
+      "git_blob_sha1": "41bd06d59c1a1c8161ad80f5b162d05ee133d32a",
+      "original_private_path": "/run/user/1000/vhcell-ampk-source-71513-xzd7y72k/MM_nonessential.json",
+      "destination_relative": "MM_nonessential.json"
+    },
+    {
+      "role": "metabolism",
+      "commit": "71513c063dee2e985c024099f44586be403dfc7d",
+      "source_path": "src/ampk_models/models/metabolism_params_Coccimiglio.json",
+      "url": "https://raw.githubusercontent.com/natejlinden/AMPK/71513c063dee2e985c024099f44586be403dfc7d/src/ampk_models/models/metabolism_params_Coccimiglio.json",
+      "bytes": 853,
+      "sha256": "4fef4963e86d12f0ce49687bde60c4363f3131e51df5492d553ef67263bc0374",
+      "git_blob_sha1": "aa73f794230ef6ef30f7d299a80d205fb49986eb",
+      "original_private_path": "/run/user/1000/vhcell-ampk-source-71513-xzd7y72k/source_comparison_v1/71513c06_metabolism_params_Coccimiglio.json",
+      "destination_relative": "metabolism_params_Coccimiglio.json"
+    },
+    {
+      "role": "utility",
+      "commit": "71513c063dee2e985c024099f44586be403dfc7d",
+      "source_path": "src/ampk_models/utils.py",
+      "url": "https://raw.githubusercontent.com/natejlinden/AMPK/71513c063dee2e985c024099f44586be403dfc7d/src/ampk_models/utils.py",
+      "bytes": 27600,
+      "sha256": "b615f88f29b8d25e77d66edf1d92443923b978aa1a86099451bfec14aad0d7a3",
+      "git_blob_sha1": "0bde844777628b414dbbf0a4d577aba914a70ecb",
+      "original_private_path": "/run/user/1000/vhcell-ampk-source-71513-xzd7y72k/source_readiness_v1/71513c06_utils.py",
+      "destination_relative": "utils.py"
+    },
+    {
+      "role": "caller",
+      "commit": "71513c063dee2e985c024099f44586be403dfc7d",
+      "source_path": "src/ampk_models/param_est/inference_kinase_KO_pymc.py",
+      "url": "https://raw.githubusercontent.com/natejlinden/AMPK/71513c063dee2e985c024099f44586be403dfc7d/src/ampk_models/param_est/inference_kinase_KO_pymc.py",
+      "bytes": 17892,
+      "sha256": "648a20a8722923dc6ac34d2c71be2757d2a544cbff88bb953e92e93b7b1786ab",
+      "git_blob_sha1": "19615216381c23e68b0f739a7faed566191cfaba",
+      "original_private_path": "/run/user/1000/vhcell-ampk-source-71513-xzd7y72k/source_readiness_v1/71513c06_inference_kinase_KO_pymc.py",
+      "destination_relative": "inference_kinase_KO_pymc.py"
+    },
+    {
+      "role": "license",
+      "commit": "71513c063dee2e985c024099f44586be403dfc7d",
+      "source_path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/natejlinden/AMPK/71513c063dee2e985c024099f44586be403dfc7d/LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "git_blob_sha1": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "original_private_path": "/run/user/1000/vhcell-ampk-source-71513-xzd7y72k/LICENSE",
+      "destination_relative": "LICENSE"
+    }
+  ],
+  "input_sha256": {
+    "results/ampk_rev1_source_acquisition_v1.json": "0e186375c2579d0ec633c7953b4b2381e7dad79d11f66ef4243619f94d29272d",
+    "results/ampk_source_comparison_acquisition_v1.json": "5eed03c0eebc9eb4f891f349adff7ab5723a2a176572c7f3021b1370e34c4247",
+    "results/ampk_source_readiness_acquisition_v1.json": "c97f179216b650288b6c297232d86f11e37ca2cf261f7dc3bafcec51c0df6871",
+    "scripts/recover_ampk_source_v1.py": "14afc8054d746ba8f191c47fb99381de9d6cd1615f5a06c130f2f5d77842b2c0",
+    "tests/test_ampk_source_recovery.py": "f44af4a45826afcc0bd594d4fbbf7c4ae29c5fcd41b63091c310f7453aea8b84",
+    "docs/AMPK_SOURCE_RECOVERY.md": "96e2f80fa42bc0207fa489a00e087d3dd06519764ae92b58d666ec2d0665beb0",
+    "scripts/acquire_masspy_rbc_sources.py": "5bf136de607d83fd25245a9608b6444b87211673f8d528b2e05d1d2402428d90",
+    "results/resource_budget_phase_v5.json": "610773e9045781200cb008e771f123b18543a9953630767df91d8478473e3420",
+    "results/runtime_directory_loss_v1.json": "1cb94b84d6c5c1fa529ee806f0b2f8fd500f9bb03bc556d44c13bfcbe55ee076",
+    "code_history/ampk_source_recovery_unexecuted_v1.zip": "9e8ccfa255a2bfdfcc2a021609d50dbb87ed604f3d7d53f076a5e22073b8a015",
+    "models/ampk_source_recovery_plan_draft_v1.json": "5ec5163a0b22ba87d234f0846023a93199b43fd8cfba99e3e80e3d15a2d9cbda"
+  },
+  "maximum_source_network_response_body_bytes": 262144,
+  "planned_source_body_bytes": 95353,
+  "planned_source_body_read_bound_bytes": 95359,
+  "maximum_source_private_bytes": 2097152,
+  "maximum_total_persistent_cache_bytes": 536870912,
+  "maximum_receipt_bytes": 32768,
+  "complete_recovery_phase_durable_cap_bytes": 262144,
+  "external_timeout_seconds": 240,
+  "external_kill_after_seconds": 5,
+  "per_request_timeout_seconds": 30,
+  "one_request_per_source_no_retry": true,
+  "old_receipts_and_old_paths_unchanged": true,
+  "supersedes_unexecuted_draft": "models/ampk_source_recovery_plan_draft_v1.json",
+  "revision_reason": "Enforce complete512MiB remaining-cache+3MiB reserve,6GiB memory/CPU0/no-symlink guards; exact schema and non-draining redirect rejection; all original source identities unchanged."
+}

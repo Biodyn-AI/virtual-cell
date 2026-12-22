@@ -1,0 +1,41 @@
+{
+  "status": "metadata_selection_freeze_only_not_ready_for_numeric_scoring",
+  "created_at_utc": "2026-11-16T20:35:43.032280+00:00",
+  "dataset_doi": "10.6084/m9.figshare.27047617.v1",
+  "metadata_file_sha256": "b7930748c5544bfe3bd8508fb15676d77f761175b4737f7056c1b4ba28cd7eee",
+  "eligible_treatments": [
+    "Imaging Media",
+    "EGF0.01ng/ml",
+    "EGF0.03164ng/ml",
+    "EGF0.1ng/ml",
+    "EGF0.3164ng/ml",
+    "EGF1ng/ml",
+    "EGF3.164ng/ml",
+    "EGF10ng/ml",
+    "EGF31.64ng/ml"
+  ],
+  "excluded_conditions": "All PD/MEKi and delayed EGF labels; all non-MCF10A rows",
+  "development_replicates": [
+    "1"
+  ],
+  "holdout_replicates": [
+    "2",
+    "3"
+  ],
+  "grouping": "Keep all cells and wells of each independent-day replicate together",
+  "target_window_seconds_after_verified_EGF_onset": [
+    0,
+    3600
+  ],
+  "aggregation": "Mean of eligible cells per well, then equal-weight well means within each replicate/condition; report the two holdout days separately",
+  "primary_model_sha256": "b06c0bf5b36af735607a6841de0bd7cfd7a9767380d0d6fed31f33aa2ef8ef6c",
+  "secondary_candidate_sha256": "2f0526df650e90fc58950e87759f4287ec16a171cf793980ca50ee308ad685df",
+  "biological_parameter_fitting": "None",
+  "gates_before_target_access": [
+    "Verify standard EGF onset and target time-axis convention from schedule metadata",
+    "Verify EGF molecular weight/product for mass-to-molar conversion",
+    "Specify culture/preconditioning projection without using holdout outcomes",
+    "Freeze an EKAR observation model, scored metrics and measurement-preprocessing independence"
+  ],
+  "exposure": "Retrospective hold-out: public article results/correlations and README demonstration statistic were exposed; no raw EKAR/ETG targets were inspected"
+}

@@ -1,0 +1,654 @@
+{
+  "schema_version": 2,
+  "models": [
+    {
+      "id": "human2_v2_1_1",
+      "repository": "SysBioChalmers/Human-GEM",
+      "commit": "6812be2a5c1504a89ea9e84d770786a84f5f3ce2",
+      "license": "CC-BY-4.0",
+      "representation": "constraint-based metabolic reconstruction",
+      "context": "generic human network; upstream Ham's-medium numerical regression",
+      "execution_status": "executed",
+      "validation_status": "Native growth regression and 57 essential plus 21 verification biochemical tasks reproduced; no independent prediction here",
+      "result": "results/metabolism_baseline.json",
+      "remote_inputs": "artifacts/metabolism/human2.xml",
+      "remote_sbml": "artifacts/metabolism/human2.xml",
+      "additional_results": [
+        "results/metabolic_tasks.json"
+      ]
+    },
+    {
+      "id": "mcf10a_regp20",
+      "repository": "Radboud-YuLab/FluxProfilingREGP",
+      "commit": "a5b70ce87e1ffa8b801e089dc2e76ef6f8dbd49e",
+      "license": "Repository CC0; archived snapshot CC-BY-4.0; preserve Human-GEM attribution",
+      "representation": "constraint-based metabolic model with measured exchange constraints",
+      "context": "regp_mcf10a_2026",
+      "execution_status": "executed",
+      "validation_status": "published feasible growth interval reproduced; not an independent growth prediction",
+      "result": "results/metabolism_baseline.json",
+      "remote_inputs": "artifacts/metabolism/mcf10a_regp20.mat"
+    },
+    {
+      "id": "sparced_integrated_v1_3",
+      "repository": "marcbirtwistle/SPARCED",
+      "commit": "c6aacb7ee7c961e1b6b21853c3360e844cc7b13d",
+      "license": "GPL-2.0",
+      "representation": "integrated deterministic biochemical and gene-expression ODEs",
+      "context": "sparced_v1_3_smoke",
+      "execution_status": "native_72h_numerical_comparison_passed",
+      "validation_status": "Unchanged native 72-hour protocol agrees with retained dense CVODE at all 1,196 states and 1,000 sampled times; tight and half-Jacobian-step checks pass. No independent experimental validation here.",
+      "remote_inputs": "data/sparced/input_files",
+      "remote_sbml": "data/sparced/jupyter_notebooks/SPARCEDo4a_v1.xml",
+      "known_source_issues": [
+        "Quarantined cell-cycle Cdh1/FZR1 versus E-cadherin CDH1 mapping",
+        "Quarantined apoptotic cytochrome c/CYCS versus respiratory CYC1 mapping",
+        "Builder drops source Ensembl identifiers; input-table identity overlay is separate from final XML annotations",
+        "All promoter totals use cytoplasmic-reference normalization, including nuclear entries",
+        "Promoter switching time convention is unresolved; a separate hypothesis variant is opt-in",
+        "m_CDK6 input annotation reuses CDKN1A/p21 Ensembl ID; that mapping is quarantined"
+      ],
+      "result": "results/signaling_baseline.json",
+      "results": [
+        "results/signaling_baseline.json",
+        "results/signaling_sparse_72h.json",
+        "results/integration_audit_constructed.json"
+      ],
+      "executed_protocols": [
+        "sparced_v1_3_smoke",
+        "sparced_v1_3_native_72h"
+      ]
+    },
+    {
+      "id": "pavel2021_autophagy",
+      "repository": "rtuaic/Pavel-Nature-Communications-2021",
+      "commit": "891d07e61d1869ef47eb7f085a6b5cf66418d180",
+      "license": "GPL-3.0",
+      "representation": "Three-state phenomenological autophagy/alpha-catenin/YAP ODEs",
+      "context": "Human-cell-motivated native parameter sweep; unspecified relative state/time units",
+      "execution_status": "native_reference_reproduced",
+      "validation_status": "100 supplied Maple trajectories reproduced with numerical controls; no independent experimental validation here",
+      "result": "results/autophagy_baseline.json",
+      "remote_inputs": "artifacts/autophagy"
+    },
+    {
+      "id": "rsnapsim_native_lowmem",
+      "repository": "MunskyGroup/rSNAPsim",
+      "commit": "af3e496d5252e1d2e1da061277123233a5d609b4",
+      "license": "MIT; Eigen MPL-2.0 notices preserved",
+      "representation": "Stochastic codon-resolved single-transcript translation and nascent probe observation",
+      "context": "rsnapsim_native_fixture",
+      "execution_status": "native_backend_and_analytic_controls_passed",
+      "validation_status": "Fixed-seed, analytic occupancy, sanitizer and descriptive native ensemble comparisons pass; no experimental parameter fit or prediction here",
+      "result": "results/translation_baseline.json",
+      "remote_inputs": "artifacts/translation",
+      "limitations": [
+        "Selected legacy one-color low-memory native subset only",
+        "Original adapter emits nascent probe signal; released-chain counting is a separate observer; finite shared ribosome/tRNA/energy pools remain absent"
+      ]
+    },
+    {
+      "id": "tworld_cellml_native",
+      "repository": "jtmff/TWorld",
+      "commit": "aefb01258d666b0a6b4345517d0f2bb3ccc91fc0",
+      "license": "MIT",
+      "representation": "Human ventricular electro-ionic calcium and contraction CellML ODEs",
+      "context": "tworld_native_endocardial",
+      "execution_status": "native_three_beat_numerical_checks_passed",
+      "validation_status": "93-state three-beat convergence passes; no native pointwise golden trace, periodic steady-state or independent experimental validation here",
+      "result": "results/cardiomyocyte_baseline.json",
+      "remote_inputs": "artifacts/cardiomyocyte",
+      "limitations": [
+        "78 source dimensional warnings retained",
+        "CellML fixes seven PKA fractions; does not implement the separate MATLAB dynamic beta-adrenergic subsystem"
+      ]
+    },
+    {
+      "id": "kok2020_ifna_huh75",
+      "repository": "BioModels BIOMD0000000959 / MODEL2005110001",
+      "revision": "9",
+      "license": "BioModels CC0-1.0; journal article CC-BY-4.0",
+      "representation": "IFNalpha receptor JAK-STAT feedback and expression SBML ODEs",
+      "context": "kok2020_native_huh75",
+      "execution_status": "native_protocol_numerical_checks_passed",
+      "validation_status": "Four reset dose conditions over 24 hours pass all 41-state convergence; journal and curated default trajectories bitwise equal; no new experimental validation",
+      "result": "results/interferon_baseline.json",
+      "remote_inputs": "artifacts/interferon",
+      "limitations": [
+        "Physical concentration annotations conflict with source normalization",
+        "Discrete curator dose labels retained without extrapolating an SI conversion",
+        "Huh7.5 parameters are not transferred to other human cell types"
+      ],
+      "remote_sbml": "artifacts/interferon/Kok2020.xml",
+      "sha256": "c7a250095a6fa819427545c764ec958df79e16805480cda029aa8a41de51f0ea"
+    },
+    {
+      "id": "sparced_promoter_per_second_candidate_v1",
+      "derived_from": "sparced_integrated_v1_3",
+      "license": "GPL-2.0 source; retain provenance and notices",
+      "representation": "Explicit promoter-clock hypothesis variant; 282 volume factors added, all other native mathematics preserved",
+      "context": "sparced_v1_3_promoter_hypothesis",
+      "execution_status": "separate_candidate_numerical_checks_passed",
+      "default_enabled": false,
+      "validation_status": "Direct derivative and controlled toy checks pass; ordinary native initialization is near stationary and does not identify the promoter clock. No biological validation",
+      "results": [
+        "results/promoter_variant.json",
+        "results/promoter_variant_manifest.json",
+        "results/promoter_unit_audit.json"
+      ],
+      "remote_sbml": "runs/promoter_variant/promoter_per_second_candidate_v1.xml",
+      "sha256": "2f0526df650e90fc58950e87759f4287ec16a171cf793980ca50ee308ad685df",
+      "limitations": [
+        "Effective gene normalization and incomplete unit declarations unchanged",
+        "Candidate must not replace native reference automatically"
+      ],
+      "repository": "marcbirtwistle/SPARCED",
+      "commit": "c6aacb7ee7c961e1b6b21853c3360e844cc7b13d"
+    },
+    {
+      "id": "rsnapsim_completion_observer_v1",
+      "derived_from": "rsnapsim_native_lowmem",
+      "repository": "MunskyGroup/rSNAPsim",
+      "commit": "af3e496d5252e1d2e1da061277123233a5d609b4",
+      "license": "MIT; Eigen MPL-2.0 notices preserved",
+      "representation": "Observation-only cumulative released full-length polypeptide count on an authenticated native SSA clone",
+      "context": "rsnapsim_native_fixture",
+      "default_enabled": false,
+      "execution_status": "observer_native_regression_and_analytic_controls_passed",
+      "validation_status": "64 seeds across four scenarios retain all native probe samples bitwise;512 independent one-codon trajectories pass the preregistered finite-horizon criterion; endpoint, sanitizer and source-continuity checks pass. No independent human-cell predictive validation.",
+      "result": "results/translation_completions.json",
+      "remote_inputs": "runs/translation_completions_v2",
+      "limitations": [
+        "Released chains are not folded, processed or functional protein",
+        "No transfer of U2OS/fixture kinetics to MCF10A or physical resource feedback",
+        "Failed v1 crowded case preserved; corrected ABI capacity does not change native reaction mathematics"
+      ]
+    },
+    {
+      "id": "pten_signaling_expression_metabolic_boundary_v1",
+      "derived_from": [
+        "sparced_integrated_v1_3",
+        "human2_v2_1_1",
+        "mcf10a_regp20"
+      ],
+      "license": "Preserve SPARCED GPL-2.0, Human-GEM CC-BY-4.0 and REGP source/archive notices; source models remain separately authenticated.",
+      "representation": "Native signaling/expression ODE plus cumulative gross-birth amount, explicit sequence-cost tasks and convex steady-state resource certificates.",
+      "context": "SPARCED native initializer and 24-hour EGF0/1nM; conditional biomass-zero Human2 Ham-QC and MCF10A REGP supply contexts, not matched culture physiology.",
+      "execution_status": "five_expression_conditions_six_metabolic_endpoints_and_independent_ownership_checks_passed",
+      "validation_status": "Chemical, quantity, numerical and in-model ablation validation; no independent experimental prediction.",
+      "result": "results/pten_coupling_v2.json",
+      "additional_results": [
+        "results/pten_coupling_v2_manifest.json",
+        "results/pten_coupling_v2_review.json",
+        "results/pten_coupling_v2_control_review.json",
+        "results/pten_pool_audit_v1.json",
+        "results/expression_amount_normalization.json",
+        "results/pten_isoforms.json"
+      ],
+      "protocol": "models/pten_coupling_protocol_v3.json",
+      "remote_inputs": "runs/pten_coupling_v2",
+      "limitations": [
+        "Actual PTEN isoform and mixture unknown; canonical403 and twoLong576 reference cost branches are explicit.",
+        "397pg is an external reference, not measured SPARCED dry mass;100/1000pg are sensitivities.",
+        "Optimistic biomass-zero steady-state capability; no growing-cell proteome allocation, finite metabolite pools or physiological metabolic feedback.",
+        "Gross reference-ORF AA incorporation and charging/elongation lower bound; processing and other expression costs missing."
+      ]
+    },
+    {
+      "id": "pten_joint_rna_protein_reference_resources_v1",
+      "derived_from": [
+        "pten_signaling_expression_metabolic_boundary_v1"
+      ],
+      "license": "Preserve separate SPARCED GPL-2.0, Human-GEM CC-BY-4.0, REGP source/archive notices and reference-sequence provenance.",
+      "representation": "Two owned expression-event streams coupled to one metabolic operator with three protein and two RNA reference-cost alternatives.",
+      "context": "Ten retained 24-hour native/intervention protocols; conditional biomass-zero Human2 Ham-QC and saved MCF10A REGP supply scenarios.",
+      "execution_status": "ten_pure_endpoints_twelve_bound_corners_and_14460_joint_witnesses_passed",
+      "validation_status": "Chemical, numerical, ownership and model-ablation checks; independent experimental prediction remains open.",
+      "result": "results/pten_joint_resources_v1.json",
+      "additional_results": [
+        "results/pten_joint_resources_v1_manifest.json",
+        "results/rna_native_chemistry_v1.json",
+        "results/rna_task_chemistry_v1.json",
+        "results/joint_resources_independent_review_v1.json",
+        "results/pten_transcription_feasibility.json",
+        "results/pten_transcription_off_v2.json",
+        "results/pten_transcription_off_v2_review.json",
+        "results/pten_sequence_compatibility_v2.json"
+      ],
+      "protocol": "models/pten_joint_resource_protocol_v1.json",
+      "remote_inputs": "runs/pten_joint_resources_v1",
+      "limitations": [
+        "Native PTEN transcription is constitutive; signaling gates translation rather than the PTEN transcription program.",
+        "Nuclear uncapped5primePPP reference costs map one selected sequence onto each effective cytoplasmic RNA birth with perfect yield and zero delay; no extra RNA state.",
+        "Body8515 and genomicspan108306 cost alternatives do not resolve source transcript identity or full precursor processing/yield.",
+        "Other expression machinery, maturation, cap/tail/splicing/export/recycling and whole-cell allocation costs remain absent.",
+        "Feasibility is conditional on source metabolic supply bounds and physical-domain signaling; the inner certificate is not an optimal frontier or physiological resource-feedback law.",
+        "REGP RNA capacities depend on wide native hypoxanthine/thymidine and other nutrient bounds; a two-uptake closure diagnostic remains optimistic rather than a matched physiological medium.",
+        "Independent cost-family mixtures include biologically incompatible RNA/protein cross-pairs. NM_000314.8 encodes canonical PTEN, not complete Long; newly matched Long RNA NM_001304717.5 requires a separately registered resource vector."
+      ]
+    },
+    {
+      "id": "pten_dusp6_four_event_reference_resources_v1",
+      "derived_from": [
+        "sparced_integrated_v1_3",
+        "human2_v2_1_1",
+        "mcf10a_regp20"
+      ],
+      "license": "Preserve separate SPARCED GPL-2.0, Human-GEM CC-BY-4.0, REGP source/archive notices and reference-sequence provenance.",
+      "representation": "Four independently owned native RNA/protein event streams on one shared expression trajectory, with four jointly admitted sequence-defined metabolic tasks.",
+      "context": "Four 24-hour initial-EGF/native or DUSP6 induced-transcription-component-off conditions; canonical PTEN403/body8515 and DUSP6381/body3627 reference costs; conditional biomass-zero Human2 Ham-QC and MCF10A REGP supplies at explicit100pg normalization.",
+      "execution_status": "four_expression_conditions_eight_endpoints_1928_sampled_and_two_continuous_joint_requests_passed",
+      "validation_status": "Chemical, quantity, turnover, numerical and ownership checks plus independent saved-vector replay; no independent experimental prediction or metabolic feedback.",
+      "result": "results/pten_dusp6_resources_v1.json",
+      "additional_results": [
+        "results/dusp6_expression_v2.json",
+        "results/dusp6_expression_v2_independent_review.json",
+        "results/dusp6_pool_audit_v1.json",
+        "results/pten_dusp6_resource_prelaunch_review_v1.json",
+        "results/pten_dusp6_saved_vector_replay_v1.json"
+      ],
+      "protocol": "models/pten_dusp6_resource_protocol_v1.json",
+      "remote_inputs": "runs/pten_dusp6_resources_v1",
+      "limitations": [
+        "Reference identity and exact coding do not establish source-cell isoforms.",
+        "Nuclear uncapped5primePPP RNA-body cost maps perfectly and without delay to effective cytoplasmic availability; processing remains absent.",
+        "Native free-MKP3 degradation uses nuclear volume; bound forms have different effective amount-loss constants. Native vP67 remains MKP3-independent; no complete DUSP6 dual-phosphatase claim.",
+        "Native supply bounds remain optimistic and incompletely measured; biomass and generic protein production are zero.",
+        "The certificate concerns feasible inner points; no optimal allocation, finite metabolite pools, whole-cell resource competition or physiological feedback."
+      ]
+    },
+    {
+      "id": "sparced_erk_phosphate_currency_boundary_v1",
+      "derived_from": [
+        "sparced_integrated_v1_3"
+      ],
+      "license": "Retain SPARCED GPL-2.0 source attribution and independent chemistry-source provenance.",
+      "representation": "Twenty-two-state ERK activation-phosphate inventory; three gross extent observers and global modification-dependent elemental/currency ledger.",
+      "context": "Native SPARCED initial EGF0/1nM over24hours; actual declared volumes; unchanged source parameters.",
+      "execution_status": "three_native_conditions_and_723_global_chemical_prefixes_passed",
+      "validation_status": "Source algebra, numerical convergence, independent retained-state/rate replay and exact-integer chemical-convention checks; no independent experimental validation.",
+      "result": "results/erk_phosphate_v1.json",
+      "additional_results": [
+        "results/erk_phosphate_saved_review_v1.json",
+        "results/erk_currency_boundary_v1.json",
+        "results/erk_currency_boundary_independent_review_v1.json",
+        "results/erk_currency_convention_source_review_v1.json"
+      ],
+      "protocol": "models/erk_phosphate_protocol_v1.json",
+      "remote_inputs": "runs/erk_phosphate_v1",
+      "limitations": [
+        "Only ERK activation phosphates are counted; other substrates or protein-core chemistry are outside this ledger.",
+        "Signed H\u22121O3P/charge\u22122 is a modification difference rather than a physical species.",
+        "No free-Pi compartment, finite ATP pool, ATP-dependent kinetics or new metabolic task is assigned.",
+        "Native compartment discrepancies, dormant vP75 and lumped two-site source transitions remain unchanged."
+      ]
+    },
+    {
+      "id": "co2024_scalar_ros_feedback_v1",
+      "repository": "imb-lcd/ftw2024",
+      "commit": "01cab80eb0e365f975962ea4c49fde4f553cd555",
+      "license": "GPL-3.0 source; original attribution retained in derivative module and authenticated source cache.",
+      "representation": "One-state normalized phenomenological ROS feedback ODE and simple-root equilibrium analysis.",
+      "context": "Separate human RPE-1-associated source model; arbitrary normalized ROS and source time coordinates.",
+      "execution_status": "9429_source_equation_cases_and_retained_scalar_ODE_checks_passed",
+      "validation_status": "Current-source equation port and numerical controls; no native MATLAB curve reproduction, physiological time calibration or independent experimental validation.",
+      "result": "results/ferroptosis_scalar_v1.json",
+      "additional_results": [
+        "results/ferroptosis_scalar_retained_audit_v1.json",
+        "results/ferroptosis_scalar_prelaunch_independent_review_v2.json"
+      ],
+      "protocol": "models/ferroptosis_scalar_protocol_v2.json",
+      "remote_inputs": "artifacts/ferroptosis_source_v2",
+      "remote_run": "runs/ferroptosis_scalar_v1",
+      "limitations": [
+        "No physical ROS amount, iron/lipid/glutathione network, spatial wave or death execution is provided.",
+        "Legacy805-point MATLAB fixture lacks generator/parameter/coordinate provenance and is excluded from comparison.",
+        "Source spatial death history depends on derivative-callback history and is not silently ported.",
+        "No parameters transfer to MCF10A or the expression\u2013metabolism boundary."
+      ]
+    },
+    {
+      "id": "sparced_fixed_population_projection_v2",
+      "source_model": "SPARCED v1.3.0",
+      "representation": "Constant identical-cell population with one shared homogeneous medium; Veffective=Vmedium/N.",
+      "context": "Synthetic source/equal-density/double-density controls; no empirical culture inferred.",
+      "execution_status": "native_derivative_controls_and_independent_saved_authentication_passed",
+      "validation_status": "All2998 extents/1188 intracellular derivatives/1196 amount derivatives bitwise preserved; eight external rows scale1/1/2; numerical/source validation only.",
+      "protocol": "models/population_projection_derivative_protocol_v2.json",
+      "result": "results/population_projection_derivative_v2.json",
+      "additional_results": [
+        "results/population_projection_saved_independent_review_v2.json"
+      ],
+      "limitations": [
+        "FixedN/volume/identicalcells only; no growth or heterogeneous population.",
+        "Only compact hashes/maxima retained; saved numeric derivative rows cannot be independently reconstructed.",
+        "No physiological or experimental prediction."
+      ]
+    },
+    {
+      "id": "human2_pten_dusp6_exact_reference_rectangle_v1",
+      "source_models": [
+        "Human2_Ham_QC",
+        "SPARCED PTEN/DUSP6 event reference contracts"
+      ],
+      "representation": "Exact rational inner feasibility certificate; no added dynamical state or allocation objective.",
+      "context": "Canonical RNA/protein costs;100pg declared dry mass; biomass/generic protein drains zero.",
+      "execution_status": "four_source_axes_and_full_operator_rational_replay_passed",
+      "validation_status": "All8378 balances/12756 bounds, literal excluded zeros and16 rectangle corners pass independent exact replay.",
+      "protocol": "models/four_owner_exact_source_protocol_v1.json",
+      "result": "results/four_owner_exact_source_v1.json",
+      "additional_results": [
+        "results/four_owner_exact_source_independent_review_v1.json",
+        "results/four_owner_exact_source_retained_audit_v1.json"
+      ],
+      "limitations": [
+        "No capacity optimum, physiological uptake allocation, metabolic feedback or independent experiment.",
+        "Restricted source support proves feasibility only; failure would not establish full-model infeasibility.",
+        "Does not upgrade earlier REGP/endpoints/alternative isoforms to exact status."
+      ]
+    },
+    {
+      "id": "isosplicer_source_preparation_v1",
+      "repository": "Thornburg-Research/isosplicer",
+      "commit": "b1a5a8929286ce4bd3f06c12ed73f846dfb3d7d9",
+      "source_deposit": "https://doi.org/10.5281/zenodo.20496770",
+      "license": "Deposit declares Code and Data CC-BY-4.0; repository reports no license; exact seven selected files matched",
+      "representation": "Candidate count-based pre-mRNA splice-site reaction network with a transcription/completion hook",
+      "context": "Separate human gene-specific splicing context; default kinetics are not MCF10A expression parameters",
+      "execution_status": "native_source_default_single_gene_trajectory_and_independent_hook_replay_passed",
+      "validation_status": "Actual source XLSX/engine/wrapper/75species82reactions21parameters gates pass; initial failures preserved. One fixed-seed233-row trajectory/231hooks reaches232 source units; independent exact source-hook and stored-counter replay passes. No biological validation or isoform-frequency inference.",
+      "annotation_protocol": "models/isosplicer_gtf_stream_protocol_v5.json",
+      "result": "results/isosplicer_source_audit_v1.json",
+      "additional_results": [
+        "results/isosplicer_source_acquisition_v1.json",
+        "results/isosplicer_gtf_stream_v5.json",
+        "results/isosplicer_gtf_saved_independent_review_v5.json",
+        "results/isosplicer_topology_v1.json",
+        "results/isosplicer_topology_saved_independent_review_v1.json",
+        "results/isosplicer_gtf_diagnostic_independent_review_v1.json",
+        "results/isosplicer_lm_cpu_prebuilt_saved_audit_v1.json",
+        "results/isosplicer_lm_native_dependencies_v1.json",
+        "results/isosplicer_lm_python_dependencies_v1.json",
+        "results/isosplicer_lm_cpu_build_v1.json",
+        "results/isosplicer_lm_binding_validation_v1.json",
+        "results/isosplicer_lm_binding_saved_independent_review_v1.json",
+        "results/isosplicer_xlsx_v1.json",
+        "results/isosplicer_xlsx_saved_independent_review_v1.json",
+        "results/isosplicer_lm_conformance_v1.json",
+        "results/isosplicer_lm_conformance_readback_v1.json",
+        "results/isosplicer_lm_conformance_readback_saved_independent_review_v1.json",
+        "results/isosplicer_dry_v1.json",
+        "results/isosplicer_dry_saved_independent_review_v1.json",
+        "results/isosplicer_lm_pylm_compat_v1.json",
+        "results/isosplicer_lm_pylm_compat_v2.json",
+        "results/isosplicer_lm_pylm_compat_saved_independent_review_v2.json",
+        "results/isosplicer_native_construction_v1.json",
+        "results/isosplicer_native_construction_saved_independent_review_v1.json",
+        "results/isosplicer_native_ssa_v1.json",
+        "results/isosplicer_native_ssa_saved_independent_review_v1.json",
+        "results/isosplicer_native_ssa_plot_data_v1.json",
+        "results/srsf6_annotation_counter_independent_map_v1.json",
+        "results/srsf6_reference_identity_v1.json",
+        "results/srsf6_reference_identity_v2.json",
+        "results/srsf6_reference_resolution_v1.json",
+        "results/srsf6_reference_feature_context_v1.json",
+        "results/srsf6_saved_reference_independent_review_v2.json",
+        "results/srsf6_reference_source_bundle_adoption_v1.json"
+      ],
+      "limitations": [
+        "Machinery totals are reset by the source completion hook; no closed spliceosome or metabolic resource pool.",
+        "No explicit ATP/NTP debit, cap/poly(A)/export/degradation chemistry or translation cost; transcription progress and splice counters are logical source coordinates.",
+        "Source splice-completion counters lack a cap/poly(A)/3prime/export guarantee; one seed establishes no measured isoform frequency or physical mature-RNA birth.",
+        "The positive full-topology counter maps to noncoding/NMD-candidate NR_034009.1 with no represented protein product; the alternate path's exact CDS encodes NP_006266.2. Historical whole-RNA references differ by eight terminal As; no cost or translation event is assigned.",
+        "Historical preprocessing/backend and gene-specific measured rates remain unresolved; candidate software conformance does not establish historical equivalence."
+      ]
+    },
+    {
+      "id": "masspy_rbc_ma_reference",
+      "repository": "SBRG/MASSpy",
+      "commit": "784bda55a74550d7a6e3659bec4639a8dd1a8c8b",
+      "license": "MIT; copyright 2020 SBRG; full pinned LICENSE preserved privately",
+      "representation": "Kinetic finite-pool erythrocyte metabolism; 169 species/143 reactions/107 dynamic states",
+      "context": "Separate human mature erythrocyte reference; source concentration/time coordinates only",
+      "execution_status": "executed_source_coordinate_numerical_v2_passed",
+      "validation_status": "Four retained trajectories pass direct source arithmetic, exact NAD/NADP stoichiometry and unchanged convergence criteria; independent replay of57772 rate values passes. No physiological validation.",
+      "protocol": "models/rbc_ma_reference_protocol_v2.json",
+      "result": "results/rbc_ma_reference_v2.json",
+      "additional_results": [
+        "results/masspy_rbc_source_acquisition_v1.json",
+        "results/masspy_rbc_units_lineage_v1.json",
+        "results/rbc_2017_static_audit_v1.json",
+        "results/rbc_ma_failure_diagnostic_v1.json",
+        "results/rbc_ma_v1_preservation_v1.json",
+        "results/rbc_ma_saved_independent_review_v2.json",
+        "results/rbc_ma_reference_v2_exit.json",
+        "results/rbc_initial_boundary_faces_v1.json"
+      ],
+      "limitations": [
+        "Modern XML/JSON omit physical units and measured volumes; mM/hour and per-cell counts are not assigned.",
+        "The 2017 detailed-enzyme XML export is invalid as supplied; modern MA is a separate source, without its detailed 123-form enzyme layer.",
+        "Free ATP+ADP+AMP is open. Exact NAD/NADP pair invariants do not establish whole-cell atom, charge or energetic closure.",
+        "No MCF10A parameter transfer, transcription/expression coupling or causal ATP feedback has been introduced.",
+        "Registered0-to-1 source-time trajectories and107 individual zero-pool points are checked; global positivity and combined-intervention domain are not proven."
+      ]
+    },
+    {
+      "id": "ampk_rev1_source_coordinate_reference",
+      "repository": "natejlinden/AMPK",
+      "commit": "71513c063dee2e985c024099f44586be403dfc7d",
+      "license": "GPL-3.0; complete original notice preserved in persistent private source cache",
+      "representation": "Kinetic19-state/29-signed-flux AMPK, calcium and adenylate/creatine source-coordinate reference",
+      "context": "Separate HEK293T-associated cytosolic AMPKAR lineage; metabolic parameters include earlier muscle/neural models",
+      "execution_status": "executed_source_coordinate_numerical_v1_passed",
+      "validation_status": "Two source basal/stress pairs pass all-state/flux convergence,6formal inventories,domains and continuation. Independent4002signed/8004directional/2622RHS scalar-source replay matches exactly. No experimental accuracy claim.",
+      "protocol": "models/ampk_reference_v1.json",
+      "result": "runs/ampk_reference_v1/summary.json",
+      "additional_results": [
+        "results/ampk_reference_saved_independent_review_v1.json",
+        "results/ampk_reference_preservation_v1.json",
+        "results/ampk_source_recovery_completed_v1.json",
+        "results/ampk_runtime_recovery_saved_independent_review_v1.json",
+        "results/ampk_calibration_provenance_v1.json",
+        "results/ampk_amount_scale_constraints_v1.json",
+        "results/ampk_currency_boundary_v1.json",
+        "results/ampk_mtor_integration_gap_v1.json",
+        "results/ampk_exact_block_structure_v1.json",
+        "results/ampk_positive_invariance_v1.json",
+        "results/ampk_energy_saved_independent_review_v1.json",
+        "results/ampk_energy_preservation_v1.json"
+      ],
+      "limitations": [
+        "Literal nominal alphaLKB1/alphaPP/betaAMP=1 are unfitted; expected posterior and processed calibration arrays absent from inspected repository surfaces.",
+        "Physical concentration/time units,volumes and publication-version mapping remain unresolved;12state amount-scale equalities do not choose their scale.",
+        "Source phosphorylation lacks ATP debit/Pi chemistry; generic metabolic ATP hydrolysis ownership is unresolved.",
+        "Basal checks cover initial/terminal only; registered stress grid is a new diagnostic schedule. A separate fixed-profile continuous-ODE certificate does not establish numerical positivity or a basal steady state.",
+        "No source isoform assignment,MCF10A parameter transfer,SPARCED feedback,growth or independent biological validation."
+      ],
+      "derived_numerical_profile": "ENERGY8 exact closed projection; independent SciPyBDF own basal/stress agrees with nativeTIGHT; no new mechanism."
+    },
+    {
+      "id": "sonntag2012_ampk_mtor_source",
+      "source": "https://www.ebi.ac.uk/biomodels/BIOMD0000000580",
+      "license": "CC0",
+      "representation": "Native SBML39species/26reactions; AMPK-TSC-mTOR/S6K",
+      "context": "Mixed HeLa/human and C2C12/mouse experimental lineage; no MCF10A/HEK293 parameter transfer",
+      "execution_status": "unchanged_native_engineering_v1_passed",
+      "result": "results/sonntag_engineering_baseline_v1.json",
+      "source_SHA256": "ea8644c74f15bc5f0898d65c0d1bef000b38b2e38f28f8e732aeeadc8eeaf79a",
+      "limitations": [
+        "Minutes; dimensionless substance/volume;37parameters omit units.",
+        "No source numerical horizon;0errors/76static warnings retained.",
+        "No adenylates,Raptor,4E-BP1 or EIF4E; no physical cross-model join.",
+        "AKT and PRAS40 sites use separate pools with different totals; mTORC1/C2 separately normalized. No gene-inventory or joint phosphosite merge."
+      ],
+      "protocol": "models/sonntag_engineering_protocol_v1.json",
+      "validation_status": "Two fresh CVODE tolerances pass all39species/26rates,13assignments,12formal pools and nativeinitial/domain checks on a new0..120minute engineering grid. Independent1300rate/650assignment MathML replay matches exactly; no experimental prediction inferred.",
+      "additional_results": [
+        "results/sonntag_static_readiness_v1.json",
+        "results/sonntag_engineering_completed_v1.json",
+        "results/sonntag_saved_independent_review_v1.json",
+        "results/sonntag_saved_followup_completed_v1.json",
+        "results/s6k_reference_identity_v1.json"
+      ]
+    },
+    {
+      "id": "szymanska2015_autophagy_translation_source",
+      "source": "https://doi.org/10.1371/journal.pone.0116550.s001",
+      "license": "CC BY4.0 journal Supporting Information; retain article/authors attribution",
+      "representation": "BNGL7molecule types/29literal rules, AMPK-ULK1-Raptor and EIF4EBP1 marker",
+      "context": "Qualitative literature-based autophagy/translation switch; no human-cell fit established",
+      "execution_status": "source_acquired_static_inventory_only",
+      "result": "results/szymanska_static_readiness_v1.json",
+      "source_SHA256": "37ccd892ecc04945a2821d563ceef7eae51182d82fa027f10bbf5190c47956a8",
+      "limitations": [
+        "DirectAMPK-to-Raptor p9=0 nominally; T172-phosphorylatedAMPK amount imposed.",
+        "Copies/cell and seconds declared in paper; no BNGL runtime validation.",
+        "Two identicalS792dephosphorylation patterns retained; equilibration comment/command disagreement preserved.",
+        "No freeEIF4E,translationreaction or explicitATP/Pi chemistry; co-addedAMPK/rapamycin."
+      ]
+    },
+    {
+      "id": "pancreas_deepa_0_9_6_source",
+      "source": "https://github.com/matthiaskoenig/pancreas-model/tree/7fe729f559140745632c4f912d499f8dc3b2e305",
+      "commit": "7fe729f559140745632c4f912d499f8dc3b2e305",
+      "source_SHA256": "77abd13a4d776fc3fd27d6be17e02ebc1e7f2f489799209ed5c5874ac6009f52",
+      "license": "Embedded model CC BY4.0; repository README separately labels models CC BY-SA4.0; original notices retained",
+      "representation": "SBML25species(15dynamic),21reactions,19assignments,2glucoseevents; open metabolic+empirical insulin flux",
+      "context": "Pancreatic beta-cell literature model with mixed human/rat/mouse/cell-line calibration; no MCF10A transfer",
+      "execution_status": "native_numerical_v2_passed_mixed_context_open_energy_empirical_secretion",
+      "result": "results/pancreas_native_refinement_v2.json",
+      "additional_results": [
+        "results/pancreas_saved_replay_v2.json",
+        "results/pancreas_native_reference_v1.json",
+        "results/pancreas_static_readiness_v1.json",
+        "results/pancreas_static_owner_correction_v1.json",
+        "results/pancreas_source_acquisition_completed_v1.json"
+      ],
+      "limitations": [
+        "ATP/ADP dynamic but total adenylates open through signed source; NAD/NADH/Pi assigned buffers.",
+        "Insulin/C-peptide are constant boundary species: IRS is an empirical flux, no granule or hormone stock.",
+        "No electrical/Ca/granule/exocytosis model; unused NaN membrane areas preserved/unselected and required-empty comp loaded without source repair.",
+        "Time min, amounts pmole, volume nl; datp_dt is amount/min and IRS_per_vol divides by wholecell volume."
+      ]
+    },
+    {
+      "id": "riz2014_corrected_software_s2_source",
+      "source": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1003536.s002&type=supplementary",
+      "source_SHA256": "b12b4f78df67b693129e1d4e743b28eb16eb2f49432fe597f212330633f82caa",
+      "license": "Publisher article CC BY4.0 basis; exact source header has attribution without separate license text",
+      "representation": "XPPAUT14ODE human electrical/Ca/glycolytic-oscillator source, ATP-like KATP proxy",
+      "context": "Human beta-cell donor electrophysiology with imported component kinetics; separate from MCF10A and the mixed-source pancreatic model",
+      "execution_status": "source_authenticated_static_inventory_only",
+      "result": "results/riz_software_s2_static_v1.json",
+      "limitations": [
+        "ATP-like a is not a stoichiometric ATP/ADP/AMP pool; no pump ATP debit.",
+        "Three gate initials omitted; native parser defaults/case sensitivity require verification.",
+        "Time ms;7minute configured horizon; complete per-variable physical-unit table unestablished.",
+        "No native XPPAUT runtime, equation port or numerical reproduction executed."
+      ]
+    },
+    {
+      "id": "pten_dusp6_spry2_six_owner_resources_v1",
+      "derived_from": [
+        "sparced_integrated_v1_3",
+        "human2_v2_1_1",
+        "mcf10a_regp20",
+        "pten_dusp6_four_event_reference_resources_v1"
+      ],
+      "license": "Preserve SPARCED GPL-2.0, Human-GEM CC-BY-4.0, REGP notices and versioned reference-sequence provenance.",
+      "representation": "Six independently owned native RNA/protein birth counters coupled to one common six-task metabolic operator per context.",
+      "context": "No EGF, initial1nM EGF and SPRY2 transcription-off, each at two tolerances over24h; PTEN/DUSP6/SPRY2 canonical RNA-body and protein reference costs, biomass-zero Human2/REGP,100pg reference dry mass.",
+      "execution_status": "six_expression_cases_twelve_endpoints_136_joint_requests_passed",
+      "validation_status": "Independent full-state expression review and constructor-free primary-operator/chemistry/24-vector/136-witness resource replay passed. No experimental prediction or physiological feedback.",
+      "protocol": "models/three_gene_resource_v1.json",
+      "result": "runs/three_gene_resources_v1/summary.json",
+      "additional_results": [
+        "runs/three_gene_expression_v5/summary.json",
+        "results/three_gene_expression_saved_review_v5.json",
+        "results/three_gene_resource_peer_review_v1.json",
+        "results/three_gene_resources_saved_review_v1.json"
+      ],
+      "remote_inputs": "runs/three_gene_resources_v1",
+      "limitations": [
+        "Versioned reference identity and exact coding do not assign source-cell isoforms or fractions.",
+        "Nuclear uncapped5PPP RNA-body costs map to native effective cytoplasmic RNA birth with perfect yield and zero delay; cap/polyA, splicing, export and recycling remain absent.",
+        "Achieved numerical endpoint vectors and convex inner witnesses establish conditional feasibility; they do not establish exact capacity optima, physiological uptake, growing-cell allocation or infeasibility outside the certificate.",
+        "No finite metabolic pool closure, resource feedback, new expression integration or independent experimental prediction."
+      ]
+    },
+    {
+      "id": "erguler2013_upr_static_v1",
+      "repository": "biomodels/BIOMD0000000446 public2014export",
+      "commit": "eada7cb90e70616e04bdfd5c7eed37f508885320",
+      "license": "CC0-1.0 fullnotice verified; retain primarypaper and export curation provenance.",
+      "representation": "27species/62reaction SBML unfolded-protein-response reference with11assignmentrules and threefunctions.",
+      "context": "Generic mammalian reference; no MCF10A or physical amount/time calibration. Paper arbitraryunits; SBML mole/second/litre labels retained literally.",
+      "execution_status": "static_source_and_ownership_audit_passed_not_simulated",
+      "validation_status": "Exact threeGitblob/size/SHA acquisition,6static tests and source-default/units/owner checks passed. No rates or trajectories evaluated.",
+      "remote_sbml": "/home/ubuntu/.cache/vhcell-upr-source-v1/BIOMD0000000446.xml",
+      "sha256": "c9b1295dd0b9d34494cf471d06ad61607ccab87e950db67a21f64833eff64b31",
+      "result": "results/upr_source_audit_v1.json",
+      "additional_results": [
+        "results/upr_source_acquisition_v1.json",
+        "results/upr_source_preservation_v1.json",
+        "results/upr_static_fixture_failure_v1.json"
+      ],
+      "limitations": [
+        "Assigned eIF2a is active/unphosphorylated algebraic amount; no finite eIF2B/tRNA cycle or dynamic phospho-eIF2 pool.",
+        "extATT0 omits only the UFP synthesis attenuation multiplier; switch0 replaces UFP-dependent PERK activation factor with1, retaining possible constitutive activation.",
+        "ATF4 uses an inverse-Hill gate without explicit uORF scanning; several protein births lack that gate.",
+        "XBP1u-to-XBP1s RNA transfer and XBP1s protein birth are distinct; aggregate unfolded load has no sequence-defined composition or folded-chain output.",
+        "No ATP/GTP/amino-acid/phosphate ownership, physical calibration, native numerical reproduction or cross-model coupling."
+      ]
+    },
+    {
+      "id": "erguler2013_upr_engineering_v1",
+      "derived_from": [
+        "erguler2013_upr_static_v1"
+      ],
+      "license": "CC0 primary source and curation notices retained.",
+      "representation": "Unchanged native27-state/62-reaction source with11algebraic observations; source-coordinate CVODE engineering diagnostic.",
+      "context": "New0..100 coordinate grid; literaldefault extATT0/switch0 at two tolerances. Other six registered runs were not attempted.",
+      "execution_status": "failed_assignment_and_rate_tolerance_convergence_after_two_returned_trajectories",
+      "validation_status": "Sampled domains and exact nonnegative outputs pass. Independent14746-value source replay is exact; freeBAX alias81.3532 and bindingrate10.6196 normalized errors fail unchanged limit1.",
+      "protocol": "models/upr_engineering_v1.json",
+      "result": "runs/upr_engineering_v1/summary.json",
+      "additional_results": [
+        "results/upr_saved_review_v1.json",
+        "results/upr_engineering_preservation_v1.json"
+      ],
+      "remote_inputs": "/home/ubuntu/.cache/vhcell-upr-full-v1",
+      "limitations": [
+        "First numerical diagnostic failed; no accepted native-reference or physiological accuracy claim.",
+        "Nearly equal total/bound BAX inventories amplify integration differences in freeBAX; all raw returns remain preserved.",
+        "BAXT is a constant source supplying effective activation/translocation channels; no conserved whole-cell BAX inventory or protein-birth interpretation.",
+        "Arbitrary paper units, source reservoir/marker limitations and no MCF10A or currency coupling."
+      ]
+    },
+    {
+      "id": "erguler2013_upr_engineering_v2",
+      "derived_from": [
+        "erguler2013_upr_engineering_v1"
+      ],
+      "license": "CC0 primary source and original curation provenance retained.",
+      "representation": "Original UPR source with only four integration tolerances1000times tighter; unchanged scientific criteria.",
+      "context": "Source-coordinate engineering grid0..100; six trajectories returned across three switch cases, last pair unattempted.",
+      "execution_status": "two_switch_pairs_converge_third_fails_eIF2a_and_ATF4_rate_convergence",
+      "validation_status": "All six sampled domains/nonnegativity pass. Independent44238-value replay exact; thirdpair17.1432 eIF2a/3.38878 ATF4-production normalized errors fail unchanged limit1.",
+      "protocol": "models/upr_engineering_v2.json",
+      "result": "runs/upr_engineering_v2/summary.json",
+      "additional_results": [
+        "results/upr_saved_review_v2.json",
+        "results/upr_engineering_preservation_v2.json"
+      ],
+      "remote_inputs": "/home/ubuntu/.cache/vhcell-upr-full-v2",
+      "limitations": [
+        "Overall numerical reference remains failed; only the first two switch pairs passed convergence.",
+        "The third failure is high fGK sensitivity near matched kinase/phosphatase inputs, not denominator cancellation; no acceptance relaxation or source rewriting.",
+        "Generic arbitrary-unit/open-reservoir source; no physical MCF10A or metabolism coupling or experimental validation."
+      ]
+    }
+  ],
+  "coverage_policy": "Imported compartments and annotated genes are not evidence that all cellular functions are simulated or validated.",
+  "causal_integration_status": "Executed native PTEN and signaling-responsive DUSP6 RNA/protein streams are admitted jointly on one metabolic operator per context. ERK activation-phosphate and global modification-currency accounting are independently checked without an ATP/Pi state writer. Physiological resource feedback, finite metabolite pools and independent experimental prediction remain open."
+}

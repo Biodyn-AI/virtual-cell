@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What replicated? · Human virtual cell</title>
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#142827,#e3f2ef);--paper:light-dark(#f8f9f6,#101d20);--muted:light-dark(#485c5d,#b3c9c7);--up:light-dark(#086348,#73dfb8);--down:light-dark(#a23824,#ffa890);--line:color-mix(in srgb,var(--ink) 18%,transparent)}
+*{box-sizing:border-box}
+body{margin:0 auto;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif;max-width:1080px;padding:clamp(16px,5vw,56px)}
+header{font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:12px;color:var(--muted)}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(36px,6vw,66px);margin:28px 0 16px}
+h2{font-size:clamp(25px,3vw,34px);margin:12px 0}
+section,details,footer{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+p{max-width:79ch;margin:.7em 0}
+.lead{font-size:clamp(18px,2.1vw,22px);max-width:65ch}
+small,.note{font-size:14px;color:var(--muted)}
+a{color:var(--up);text-underline-offset:3px;overflow-wrap:anywhere}
+.row{display:grid;grid-template-columns: minmax(185px,24%) 1fr minmax(240px,28%);column-gap:20px;align-items:center;min-height:44px}
+.row strong,table{font-variant-numeric:tabular-nums}
+.row strong{text-align:right;font-size:14px;font-weight:550;color:var(--mark)}
+.loss{--mark:var(--down)}.advantage{--mark:var(--up)}.uncertain{--mark:var(--muted)}
+.plot{margin:20px 0 12px}
+.band{display:block;position:relative;height:100%}
+.band:before,.band b,.band i{display:block;position:absolute;content:""}
+.band:before{left:50%;height:100%;width:1px;background:var(--muted)}
+.band b,.band i{background:var(--mark);top:50%;height:3px;transform:translateY(-50%)}
+.band b{width:11px;height:11px;border-radius:50%;transform:translate(-50%,-50%)}
+summary{font-size:19px;font-weight:550;min-height:44px}
+table{width:100%;font-size:14px;border-collapse:collapse}
+td,th{padding:.6em .2em;text-align:left;border-bottom:1px solid var(--line)}
+td:nth-child(n+3),th:nth-child(n+3){text-align:right}
+.scroll{overflow-x:auto}
+ul{list-style:none;padding:0}
+li{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;padding:10px 0;border-bottom:1px solid var(--line)}
+li div{font-size:14px}
+@media(max-width:780px){.row{grid-template-columns:1fr auto;padding:10px 0}.band{grid-row:2;grid-column:1/-1;height:24px}.row strong{font-size:13px}}
+@media(max-width:510px){.row{grid-template-columns:1fr;gap:4px}.row strong{text-align:left}.band{grid-row:3}li{display:block}li a{display:inline-block;padding:8px 0}}
+@media print{body{padding:0}section,.row{break-inside:avoid}.band{print-color-adjust:exact}}
+</style>
+<main>
+<header>Human virtual cell · Evidence through study 351 · 17 December 2026</header>
+<h1>What replicated across laboratories?</h1>
+<p class="lead">One frozen predictor beat the tested public and conventional combinations for six protein ranks in both new acquisitions. Earlier project models still led the full comparison. No original domain has yet shown a repeatable overall win.</p>
+<p class="note">Each dot shows the percentage reduction in prediction error versus the strongest eligible rival. Right of zero favors our model. Lines show 97.5% paired resampling intervals. Each figure uses its own scale. Closely related models share predictions, so competitor counts exceed the number of distinct methods.</p>
+<section>
+<header>Held acquisitions · Study 333</header>
+<h2>The result depends on who competes</h2>
+<p>We signed forecasts for both sites before scoring. The same model estimated six missing surface marker ranks in 33,024 cells using six visible counts per cell and 128 paired examples per person.</p>
+@@rank@@
+<p>All 112,302 alternatives competed in the primary assessment. The narrower panel had 2,852 public and conventional entries, including mixtures. Both panels used the same receiving measurements. Historical training and compute differed.</p>
+<p class="note">UCSF contributed 24 people and NIH 19. Each draw resampled people and reselected the best competitor. The task estimates simultaneous measurements in retained blood cells. It does not test a treatment or a future cell state.</p>
+<a href="earlier/2026-12-17-confirmation-view/report/index.html">Explore the two held acquisitions</a>
+</section>
+<section>
+<header>Historical development · Study 349</header>
+<h2>Growth predictions improved with measurements from other cell lines</h2>
+<p>The planned model improved on earlier point estimates in both centers. A tree model trained on the same features performed better. We selected it for a second comparison after seeing the results.</p>
+@@growth@@
+<p>Neither tree interval clears zero. Each contest excludes mixtures containing the model being assessed. In Pittsburgh, a mixture containing the tree beat the tree alone. Both centers share much of their drug and cell-line inventory.</p>
+<p class="note">32,768 joint draws of pairs, lines and dates, with 446 drug pairs at SRI and 348 at Pittsburgh. The model predicts middle-dose growth from six single-drug readings and earlier history.</p>
+</section>
+<section>
+<header>Historical development · Study 348</header>
+<h2>Seven protein distributions across 201 people</h2>
+<p>Predictions for each laboratory used calibration weights fitted on the other three. Recalibration trailed the strongest competitor at every site. Removing a blend that exactly duplicates the candidate left the results unchanged.</p>
+@@protein@@
+<p class="note">16,384 paired participant draws. This task predicts seven count distributions from 20 visible proteins. The six-marker test above predicts ranks and allows shared reference cells across people.</p>
+</section>
+<details open>
+<summary>The four original tests</summary>
+<p>All eight point estimates favored other methods. Intervals below are in each task’s original error units. Only the relative error column uses percentages.</p>
+<div class="scroll"><table>
+<thead><tr><th>Task</th><th>Lab</th><th>Error reduction</th><th>Absolute gain [99.375% interval]</th></tr></thead>
+<tbody>@@original@@</tbody>
+</table></div>
+<p><a href="earlier/2026-12-17-locality-review/four-domain-review/benchmark.html">Inspect the original tests and earlier work</a></p>
+</details>
+<details>
+<summary>Study tables and uncertainty</summary>
+<p>The table links give file contents and row counts. Repeated analyses on the same participants or screens give correlated results. Intervals condition on the trained forecasts and cannot correct for choosing a model after seeing the outcomes.</p>
+<ul>@@tables@@</ul>
+<p><a href="tables/index.csv">Table inventory</a> · <a href="earlier/README.md">Earlier evidence guide</a> · <a href="SHA256SUMS">Checksums</a></p>
+</details>
+<footer class="note">This review contains aggregate results. The historical tests guide development. Their performance cannot establish an independent advantage for an updated model.</footer>
+</main>
+</html>

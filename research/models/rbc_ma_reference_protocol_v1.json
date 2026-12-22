@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_FOR_REVIEW_NOT_EXECUTED",
+  "registered_utc": "2026-11-17T14:51:28.288311+00:00",
+  "source_sha256": "2c75bdcc2cffd8abc1a6fad60c6699a9ead7a39e965c189bf60260c5e6f6428d",
+  "JSON_sha256": "c2d53e7ad23d735d9102c2603c063f3ebe5db32df18e89ccfeac37bbbcb52c15",
+  "input_sha256": {
+    "/run/user/1000/vhcell-rbc-source-xuruoe30/masspy_784bda55a745/WholeCellRBC_MA_Rates.xml": "2c75bdcc2cffd8abc1a6fad60c6699a9ead7a39e965c189bf60260c5e6f6428d",
+    "/run/user/1000/vhcell-rbc-source-xuruoe30/masspy_784bda55a745/WholeCellRBC_MA_Rates.json": "c2d53e7ad23d735d9102c2603c063f3ebe5db32df18e89ccfeac37bbbcb52c15",
+    "scripts/run_rbc_ma_reference.py": "252ec29f5acb2a0c6d8daf7a7c87b46e8f53187847a5e32214b8d20b1e68e670",
+    "src/vhcell/rbc_numerics.py": "534e597c2b85a714b1c38478960e9432f099f8cc9fc7baa862d60f946b2e3b83",
+    "tests/test_rbc_numerics.py": "389d32793ef174cf4a6cec67b0a32793cd69197369911b565202818c9d5e137a",
+    "tests/test_rbc_ma_run.py": "ee94b6ceaa6c51e736577f83b03f425a66a04c10e4e0f632c0f4b7a4ebda3333",
+    "scripts/run_python.py": "a312ad7d1c7007674ed77b3566881ad4ece5d87fc52a43ceec45ea78bc037372",
+    "src/vhcell/__init__.py": "93c4b2327038a02172fa979c295876e569b4768899f899f4a4c99a8db99b8c6e",
+    "requirements.lock.txt": "094803b638d67ff6f87d61eaf86d5785fd2d35d2582f1fbd7aa300145a355f14",
+    "pyproject.toml": "c82faa5c7e587e803c18b288e0aec27273b04c3598e4fa00a5e4953160412caa",
+    "results/resource_budget_phase_v4.json": "ae60cddd74f01eff9e15a57dfd382d2a8f022bece7686d2fcb6264020f2c1e73",
+    "results/masspy_rbc_source_acquisition_v1.json": "a8d186f35d6c2274e4967f0038d3fd4ad018964680daf110fb8720792b93f924",
+    "results/masspy_rbc_static_audit_v1.json": "de4a55fbc6858dc1fe3cc29dcd7021697d01cb316412771581e68d005e457bc5",
+    "results/rbc_masspy_candidate_metadata_v1.json": "2786c534b114a7b020aeee655fea43d19cd6480bfa20fb9436e046867aa2ce73",
+    "results/masspy_rbc_units_lineage_v1.json": "d195b6f7b30de8db4906fdd160c8ab3bf42b091e512c056d491dab7c18a6d096"
+  },
+  "limits": {
+    "CPU_affinity_count": 1,
+    "CPU_seconds": 115,
+    "external_wall_seconds": 120,
+    "external_kill_after_seconds": 5,
+    "maximum_trace_array_bytes": 1048576,
+    "maximum_private_trace_bytes": 1048576,
+    "maximum_durable_job_bytes": 131072,
+    "maximum_private_prefix_bytes": 16777216,
+    "maximum_project_path_visible_bytes": 1073741824,
+    "minimum_filesystem_free_bytes": 1073741824
+  },
+  "criteria": {
+    "standard_rtol": 1e-07,
+    "standard_atol": 1e-12,
+    "tight_rtol": 1e-09,
+    "tight_atol": 1e-14,
+    "state_comparison_atol": 1e-10,
+    "state_comparison_rtol": 1e-05,
+    "rate_comparison_atol": 1e-10,
+    "rate_comparison_gross_rtol": 1e-07,
+    "replay_atol": 1e-12,
+    "replay_gross_rtol": 1e-10,
+    "inventory_atol": 1e-10,
+    "inventory_rtol": 1e-08,
+    "JSON_atol": 5e-14,
+    "JSON_rtol": 5e-14,
+    "maximum_num_steps": 200000
+  },
+  "time_grid": {
+    "start": 0.0,
+    "end": 1.0,
+    "samples": 101,
+    "unit_label": "source_time"
+  },
+  "physical_units_inferred": false,
+  "pulse": {
+    "M_atp_c": -0.1,
+    "M_adp_c": 0.1,
+    "M_pi_c": 0.1
+  },
+  "conditions": [
+    "baseline_standard",
+    "baseline_tight",
+    "pulse_standard",
+    "pulse_tight"
+  ],
+  "resources_before": {
+    "project_path_visible_bytes": 1062323334,
+    "filesystem_free_bytes": 1878499328,
+    "private_prefix_bytes": 2035510
+  },
+  "JSON_initial_agreement_normalized_error": 0.060097240393604236,
+  "packages": {
+    "libroadrunner": "2.10.0",
+    "python-libsbml": "5.21.2",
+    "numpy": "2.4.6"
+  },
+  "scope": "Unchanged MA source equations; numeric source_time/source_concentration coordinates only. No mM/hour, cell volumes, counts, chemical closure, physiological validation,2017 equivalence or MCF10A transfer.",
+  "counterfactual": "One initial ATP -0.1 /ADP +0.1/Pi +0.1 source-coordinate pulse, positive dynamic pools only. Water/H implicitly buffered; no finite-atom/charge or closed-energy assertion.",
+  "checks": [
+    "All107states and143rates finite; states nonnegative without clipping;62fixed species unchanged.",
+    "DirectXML all143 rate replay at every retained state, plus initial107 concentration RHS with volume division and cancellation-aware scales.",
+    "Exact source NAD/NADP stoichiometry and all-time inventories; free adenylate sum is open and not enforced.",
+    "All-state standard/tight agreement; all-rate standard/tight normalized against gross XML activity plus reported net errors.",
+    "All input/approval hashes before/after; raw arrays<=1MiB private, durable job<=128KiB; sourcefiles unchanged."
+  ],
+  "execution_gate": "Root conditional authorization after independent protocol/source/tests/budget PASS; no JIT/ODE during preparation.",
+  "RoadRunner_JIT_ODE_calls_during_preparation": 0
+}

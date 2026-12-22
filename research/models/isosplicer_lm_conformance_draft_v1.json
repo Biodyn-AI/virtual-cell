@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "status": "DRAFT_NOT_EXECUTABLE",
+  "prepared_utc": "2026-11-17T14:25:04.352895+00:00",
+  "candidate_commit": "bc58524c2d76c1b84313672b72b140f7f40b7819",
+  "historical_publication_engine_resolved": false,
+  "input_sha256": {
+    "results/isosplicer_lm_conformance_source_v1.json": "7c729413ff25083c66e63704df7f05b931a86c9e65e70c7deae36f31643d9db0",
+    "scripts/plan_lm_conformance.py": "fea7d3b86ff11a5881252a6c04d8d8b37362c90a2e2a6002a19f32a80d528864",
+    "tests/test_lm_conformance_plan.py": "1d84494349641c1385cbe7cda68a53ec1eb93a02cc6bc70e2a71b7bb04db423f",
+    "results/isosplicer_lm_source_stage_v1.json": "d024e392bf52632c559662abcb1cc7ff1d9d3dc13d16ea32213aa05325a0ccd5",
+    "results/isosplicer_lm_selected_source_manifest_v1.json": "6eab8140b0d483d0018a394dd48bec44a111066e32829eeb1f5b576b3abcc37f",
+    "results/isosplicer_lm_cpu_route_source_v1.json": "95d2318a3584b24fc517fc760d7679b5779c66393d6f689a94b4877c936cd22d"
+  },
+  "native_import_or_run_authorized": false,
+  "native_import_or_run_calls": 0,
+  "base_synthetic_fixture": {
+    "seed": 20261117,
+    "replicate": 1,
+    "max_steps": 1000,
+    "max_time_s": 5.0,
+    "write_interval_s": 0.05,
+    "hook_interval_s": 0.01,
+    "initial_counts": [
+      0,
+      1,
+      17
+    ]
+  },
+  "no_gene_or_cell_parameter_branch": true,
+  "cases": [
+    {
+      "name": "seed_repeatability",
+      "contract": "Two fresh pure-birth files/solvers with the same positive seed and replicate; numeric HDF5 counts/times bitwise equal. Do not compare complete HDF5 bytes or demand different-seed outcomes differ."
+    },
+    {
+      "name": "borrowed_unsigned_view",
+      "contract": "Inside a live hook only: two fresh views share memory, dtype equals uintc and sizeof(unsigned int); writable and not OWNDATA. Set an inert Scratch count17; fresh view and copied final state/HDF5 see17. Keep copied values only after callbacks; no live view after model destruction."
+    },
+    {
+      "name": "hook_return_refresh",
+      "contract": "A constant-rate Clock source plus initially zero Gate\u2192Product. First hook sets Gate=1. Return0 and return1 branches retain identical pre-hook prefix; return0 must leave cached inactive Gate propensity untouched, while return1 activates it. Positive rates/counts bounded and fixed before outcomes; no unsafe Gate-depletion underflow control."
+    },
+    {
+      "name": "event_crossing_hook",
+      "contract": "A one-step Clock baseline yields synthetic first-event time tau from final step-limited output. Replay same seed with hook_interval=tau/4: exactly one callback, after the event at tau, not four deadline callbacks or a callback at tau/4. This is a declared synthetic baseline-derived test, not biological parameter fitting."
+    },
+    {
+      "name": "horizon_before_equal_after",
+      "contract": "Using that identical first-event tau, fresh runs at nextafter(tau,-infinity), tau, nextafter(tau,+infinity), maxSteps1 and positive write interval. Copy onEnd state: event/hook counts0/0/1 because source breaks at time>=maxTime BEFORE event/hook. HDF5 may omit a non-grid final endpoint; do not invent one."
+    },
+    {
+      "name": "HDF5_metadata",
+      "contract": "Authenticate seed/maxTime/writeInterval parameters, Model/Reaction/InitialSpeciesCounts and Parameters/SpeciesNames; Simulations/0000001/SpeciesCounts int32, SpeciesCountTimes float64. Check names/order/shapes/finiteness/nonnegative small counts and declared grid/source tolerance. Do not confuse signed stored counts with unsigned borrowed view."
+    }
+  ],
+  "source_caveats": [
+    "No hook at t=0 from hookSimulation; onBegin return value is ignored after initial propensity calculation.",
+    "Hook occurs after an event, at most once per event, advances one deadline and refreshes all propensities only on nonzero return.",
+    "Positive writeInterval mandatory; zero source mode is not exercised because final-fill can fail to progress.",
+    "No uint/int32 overflow, view lifetime extension, CUDA fallback, genome/workbook, splicing biology, resource-pool or predictive-accuracy claim."
+  ],
+  "unresolved_execution_gates": [
+    "Pinned CPU binary/build/environment completion and full runtime notice/provenance receipt",
+    "Exact runner/native-case tests independently reviewed before import; source-only fixture validation is not runtime conformance",
+    "New frozen executable protocol binding runner/tests/binary/libraries/private import path and source hashes",
+    "Root-approved native scratch/RAM/CPU/output reservation and once-only technical authorization"
+  ],
+  "proposed_budget_not_authorization": {
+    "CPU_affinity_count": 1,
+    "CPU_seconds": 30,
+    "wall_seconds": 60,
+    "RAM_bytes": 536870912,
+    "private_scratch_bytes": 8388608,
+    "durable_receipt_bytes": 131072
+  },
+  "test_scope": "Only fixture input guards run now; no lm/pyLM import, HDF5 file creation, SSA or native call."
+}

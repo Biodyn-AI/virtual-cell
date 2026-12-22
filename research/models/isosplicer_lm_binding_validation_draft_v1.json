@@ -1,0 +1,137 @@
+{
+  "schema": "vhcell.lm_postbuild_binding_plan.v1",
+  "status": "DRAFT_ROOT_PEER_REVIEW_REQUIRED",
+  "action": "validate_existing_binding_and_one_direct_import",
+  "input_SHA256": {
+    "results/isosplicer_lm_native_dependencies_v1.json": "022b6ef9cac84ce9bf3eecc1c1788f2761511a84937cdc660a1d9078fecf45c0",
+    "results/isosplicer_lm_python_dependencies_v1.json": "94ec00e59f7dc573f6b7ff18af5b75f504f256273aa43d623e2341cf38ae5c3c",
+    "results/isosplicer_lm_python_notice_amendment_v2.json": "366fa1f0bfc50058f1689013fe1b4cb7966f0813c070e74a7f74d1e704b4a2d2",
+    "results/isosplicer_lm_source_stage_v1.json": "d024e392bf52632c559662abcb1cc7ff1d9d3dc13d16ea32213aa05325a0ccd5",
+    "results/isosplicer_lm_selected_source_manifest_v1.json": "6eab8140b0d483d0018a394dd48bec44a111066e32829eeb1f5b576b3abcc37f",
+    "results/isosplicer_lm_selected_source_manifest_amendment_v2.json": "e9b6cafac23a1d6e17e203ea16db9bf2cbcd8499574f91579b5188926b742bd2",
+    "results/isosplicer_lm_cmake_source_audit_v1.json": "9d0a1df51f32085958e11181855a9ba4bf8be6e67ffa5d760a4188237ee0351a",
+    "results/resource_budget_phase_v4.json": "ae60cddd74f01eff9e15a57dfd382d2a8f022bece7686d2fcb6264020f2c1e73",
+    "scripts/stage_lm_payloads.py": "706fa8c483107fb6f45d8e0c50b9cd1b325b9ecc072f49d1413b608d60b1805d",
+    "tests/test_lm_payload_stage.py": "e4047fb8617bc7064aa2443315fc4b91943691533ba1de8ff212d8119c90f2e2",
+    "artifacts/tools/hdf5_reader_v1/installation_receipt.json": "b682e1648bd27b964c9e4139110068c0add63e00fcafce3660f05b4376c0b12c",
+    "artifacts/tools/hdf5_reader_v1/reader_validation.json": "f4be1bac40eb00d6b472024686e80c7c1a1d84bcede280d8a58f48e8b634f1f8",
+    "scripts/supervise_lm_payloads.py": "2aea1271da05b53ce41f650bdd119052041448466da5b7238a1488868e96009d",
+    "tests/test_lm_payload_supervisor.py": "af5095d109fb6869ab187e7065c2537f971dd517d663b6ebd45be5e6cf47c521",
+    "scripts/run_lm_payload_stage.sh": "42d7b946afce5aeba5ec9591eacf53b5d2f8ba15d4cd9f7f38dcbc703c976d16",
+    "models/isosplicer_lm_payload_supervisor_contract_v3.json": "22eb871a0c7c0377ff497563e59bc4560557d12a7184108f44acb2280196fb46",
+    "results/isosplicer_lm_payload_controller_independent_review_v2.json": "92198d68dedd348c1b0458e30b229c11733f4b8c15d89868c673fc83c167b7ec",
+    "results/isosplicer_lm_payload_outer_independent_review_v3.json": "1a22e16bedba071f6c7fa862e48447ba904cab82af280ab6bb2123bcdb438660",
+    "results/isosplicer_lm_payload_root_review_v1.json": "275490e3fe4b20a9795bd3b91da222f743fdf9b1b6586fa1e8f8834bbd972c91",
+    "models/isosplicer_lm_payload_stage_protocol_v1.json": "01aebcdb2f934ad91c3696013880b2a98837f3726dedc4c01f34f965346ee336",
+    "results/isosplicer_lm_payload_stage_v1.json": "c4ea795702157a38c07fd5e84544e45a2a25e583ff3106924616619a7fcaa00c",
+    "results/isosplicer_lm_payload_stage_v1_exit.json": "f09504e80dc9e575a122889daf0847d234856209890c7036d51d7df8e3f4c4e0",
+    "runs/lm_payload_stage_v1.log": "e928ff19e1f5fdfc2aff75ea06b36f898fc5b8960c891a93b5098fef45fbd127",
+    "results/isosplicer_lm_payload_saved_independent_review_v1.json": "de30f078792bd2d95055e56a09141e55617616a50ea18d89c1b063742afdbdfe",
+    "scripts/build_lm_cpu.py": "93529b6432ba40ec664baa789e6ca8cc920726dc46c08d33e991f60855e3b7d9",
+    "tests/test_lm_cpu_build.py": "55d2d58458e930b49f5ea8411b9840b791d15e606782ddf0a7bb57d074224127",
+    "scripts/run_lm_cpu_build.sh": "9cd43b2ffab272e477c420e0a7ac38b409a0c210c2f60a82bb256b3c8eda99e4",
+    "results/isosplicer_lm_cpu_build_root_review_v3.json": "3e8a52a8f95411716d00e9e597b2bd2aacfe01d09ed829bc2806c8930ae0ea12",
+    "results/isosplicer_lm_cpu_build_independent_review_v3.json": "6874e7b471eaa29efb603202275377274cfb43a1da5d4c49941438e2aec6497c",
+    "models/isosplicer_lm_cpu_build_protocol_v1.json": "dcb6b2d12bdb6568bc46653f8e2b872198117cb975b03bdd5556b78f22f3aa63",
+    "results/isosplicer_lm_cpu_build_v1.json": "725d340c519b7ca4ec2355faf2298b25ba3d5463b609356c407f1661abf1f2a5",
+    "results/isosplicer_lm_cpu_build_v1_exit.json": "5f32709d211153964103d3610d4e7f62dad262fd9247b5d3a5597b7627bad0c5",
+    "runs/lm_cpu_build_v1.log": "2128bf0f607d871152421996357e3ce8f36799f1809ce79588bce2427814213f",
+    "scripts/validate_lm_cpu_binding.py": "700aa904f60c2bff5fc37b33c53d975cfd4d2368528632a0a6f4934550568b72",
+    "scripts/probe_lm_direct_import.py": "80a8105d45fb01e3e62112f117a652ee2d8ca2a5274810144de07d29a7d41fb6",
+    "scripts/run_lm_binding_validation.sh": "86200aa68b21a979e735098669d6756b29fbf0d6da8659da7025e176aa79d6b2",
+    "tests/test_lm_binding_validation.py": "342da0b75aed438e902cbe0650b63f8f948b5da0a721c152cdfcf3f93a2085c7"
+  },
+  "original_build_prefix": "/run/user/1000/vhcell-lm-build-m0nlr605",
+  "original_build_tree": {
+    "SHA256": "3f65e29c6661eb62e3bd3ec0711775743813e9de14a258be516612021d4ed264",
+    "entries": 405,
+    "regular_and_link_bytes": 12049078
+  },
+  "proxy": "/run/user/1000/vhcell-lm-build-m0nlr605/build/lm.py",
+  "extension": "/run/user/1000/vhcell-lm-build-m0nlr605/build/_pythonlm.so",
+  "saved_nm_log": "/run/user/1000/vhcell-lm-build-m0nlr605/logs/initializer_symbols.log",
+  "static_binding_audit": {
+    "binding_module": "_pythonlm",
+    "binding_imports": 2,
+    "initializer": "PyInit__pythonlm",
+    "compatibility_fallbacks": 1,
+    "scope": "Static saved proxy/nm conformance, not general Python sandboxing or import success."
+  },
+  "generated_files": [
+    {
+      "path": "/run/user/1000/vhcell-lm-build-m0nlr605/build/lm.py",
+      "bytes": 80976,
+      "SHA256": "532262c90a10213273ee92de01a60bd6e0e2fa5dc200b77f01136848c60521d4"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-build-m0nlr605/build/_pythonlm.so",
+      "bytes": 1691232,
+      "SHA256": "8a5b3304c05941f5dd1ea563d588513bd71a10725833051a7ccb72ce4b771aee"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-build-m0nlr605/logs/initializer_symbols.log",
+      "bytes": 94000,
+      "SHA256": "1d99ec94d754eb75453cb2a4785f60e604c0788f0333c9cd8e3eb19dd5b83169"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-build-m0nlr605/build/CMakeCache.txt",
+      "bytes": 32098,
+      "SHA256": "bc7fff4aec1189fddaa2dfb82dc1e2d0957b13cbcd09afd4e5d4f5514f5aecc2"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-build-m0nlr605/build/CMakeFiles/_pythonlm.dir/link.txt",
+      "bytes": 930,
+      "SHA256": "2f38e761891669e4f8250a6e45b2557a462711945cfa8fbfea4bf0c133fc90ae"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-build-m0nlr605/build/compile_commands.json",
+      "bytes": 49592,
+      "SHA256": "ce52ed32e6f310b51cc0602b2673bc4955a11d71816db9b60ae74a0a7d429085"
+    }
+  ],
+  "python": "/run/user/1000/vhcell-lm-build-m0nlr605/python/bin/python",
+  "environment": {
+    "CMAKE_BUILD_PARALLEL_LEVEL": "1",
+    "HOME": "/home/ubuntu",
+    "LC_ALL": "C",
+    "LD_LIBRARY_PATH": "/run/user/1000/vhcell-lm-build-m0nlr605/lib:/home/ubuntu/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib",
+    "MKL_NUM_THREADS": "1",
+    "MPLCONFIGDIR": "/run/user/1000/vhcell-lm-build-m0nlr605/matplotlib",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PATH": "/run/user/1000/vhcell-lm-build-m0nlr605/python/bin:/run/user/1000/vhcell-lm-build-m0nlr605/bin:/usr/bin:/bin",
+    "PIP_DISABLE_PIP_VERSION_CHECK": "1",
+    "PIP_NO_INDEX": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONPATH": "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_cython:/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_setuptools:/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_matplotlib:/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_openpyxl:/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm:/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_contourpy:/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_cycler:/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_fonttools:/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_kiwisolver:/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_pillow:/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_pyparsing:/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_et-xmlfile:/run/user/1000/vhcell-lm-build-m0nlr605/borrowed",
+    "SWIG_LIB": "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/swig4.0",
+    "TMPDIR": "/run/user/1000/vhcell-lm-build-m0nlr605/tmp",
+    "XDG_CACHE_HOME": "/run/user/1000/vhcell-lm-build-m0nlr605/cache",
+    "XDG_CONFIG_HOME": "/run/user/1000/vhcell-lm-build-m0nlr605/config"
+  },
+  "extension_dynamic_metadata": "\nDynamic section at offset 0x161450 contains 33 entries:\n  Tag        Type                         Name/Value\n 0x0000000000000001 (NEEDED)             Shared library: [libpython3.11.so.1.0]\n 0x0000000000000001 (NEEDED)             Shared library: [libprotobuf.so.32]\n 0x0000000000000001 (NEEDED)             Shared library: [libhdf5_serial_hl.so.100]\n 0x0000000000000001 (NEEDED)             Shared library: [libhdf5_serial.so.103]\n 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]\n 0x000000000000000e (SONAME)             Library soname: [_pythonlm.so]\n 0x000000000000001d (RUNPATH)            Library runpath: [/home/ubuntu/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib:/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu]\n 0x000000000000000c (INIT)               0x38000\n 0x000000000000000d (FINI)               0x114d28\n 0x0000000000000019 (INIT_ARRAY)         0x15e398\n 0x000000000000001b (INIT_ARRAYSZ)       144 (bytes)\n 0x000000000000001a (FINI_ARRAY)         0x15e428\n 0x000000000000001c (FINI_ARRAYSZ)       8 (bytes)\n 0x000000006ffffef5 (GNU_HASH)           0x2f0\n 0x0000000000000005 (STRTAB)             0xd358\n 0x0000000000000006 (SYMTAB)             0x2cd8\n 0x000000000000000a (STRSZ)              78109 (bytes)\n 0x000000000000000b (SYMENT)             24 (bytes)\n 0x0000000000000003 (PLTGOT)             0x161fe8\n 0x0000000000000002 (PLTRELSZ)           14904 (bytes)\n 0x0000000000000014 (PLTREL)             RELA\n 0x0000000000000017 (JMPREL)             0x33860\n 0x0000000000000007 (RELA)               0x21458\n 0x0000000000000008 (RELASZ)             74760 (bytes)\n 0x0000000000000009 (RELAENT)            24 (bytes)\n 0x000000006ffffffe (VERNEED)            0x21258\n 0x000000006fffffff (VERNEEDNUM)         6\n 0x000000006ffffff0 (VERSYM)             0x20476\n 0x000000006ffffff9 (RELACOUNT)          1360\n 0x0000000000000000 (NULL)               0x0\n",
+  "fixed_private_prefixes": [
+    "/run/user/1000/vhcell-lm-source-36y1d8px",
+    "/run/user/1000/vhcell-lm-pythonmeta-26c4s63q",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb",
+    "/run/user/1000/vhcell-lm-build-m0nlr605"
+  ],
+  "new_private_file_cap_bytes": 16777216,
+  "combined_private_file_cap_bytes": 402653184,
+  "minimum_MemAvailable_bytes": 6442450944,
+  "minimum_root_tmpfs_free_bytes": 1073741824,
+  "project_cap_bytes": 1073741824,
+  "other_durable_reserve_bytes": 3145728,
+  "aggregate_process_RSS_cap_bytes": 2147483648,
+  "process_address_space_bytes": 2147483648,
+  "work_wall_seconds": 45,
+  "outer_wall_seconds": 60,
+  "command_log_cap_bytes": 1048576,
+  "maximum_current_durable_output_bytes": 131072,
+  "durable_result": "results/isosplicer_lm_binding_validation_v1.json",
+  "new_prefix_writes_only": true,
+  "configure_rebuild_install_pyLM_h5py_SSA_allowed": false,
+  "automatic_retry_or_source_patch_allowed": false,
+  "runtime_identity_scope": "Observed loaded-file paths/device/inode/digests from one direct-import worker. Host and borrowed library identities are measured, not claimed standalone historical environment reproduction."
+}

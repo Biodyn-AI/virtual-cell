@@ -1,0 +1,14 @@
+{
+  "signaling": [["MAPK1", "RELAY", 1.0]],
+  "transcription": [
+    ["MAPK1", "EARLY", 1.0],
+    ["RELAY", "LATE", 1.0],
+    ["AKT1", "REPRESSED", -1.0]
+  ],
+  "demand": {"EARLY": 1.0, "LATE": 0.5, "REPRESSED": 0.2},
+  "rna_minutes": {"EARLY": 40, "LATE": 80, "REPRESSED": 60},
+  "protein_minutes": {"EARLY": 180, "LATE": 360, "REPRESSED": 200},
+  "spans": {"EARLY": 6000, "LATE": 48000, "REPRESSED": 12000},
+  "driver": [[0, 0, 0], [1, 1, 1], [60, 1, 1], [90, 0, 0], [180, 0, 0]],
+  "minutes": [0, 5, 15, 30, 60, 90, 120, 180]
+}

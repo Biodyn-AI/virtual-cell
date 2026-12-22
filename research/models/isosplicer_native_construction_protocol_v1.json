@@ -1,0 +1,173 @@
+{
+  "schema": "vhcell.isosplicer_native_construction.v1",
+  "status": "FROZEN_ROOT_REVIEWED",
+  "action": "source_AST_genuine_CME_construction_and_save_only",
+  "native_construction_and_save_authorized": true,
+  "SSA_authorized": false,
+  "PYTHONHASHSEED": "0",
+  "source_sha256": "b23eb6bf91966e28e660db0955b1bfbea760a5a6c6ba919e7b4bcd33f25774d2",
+  "dry_sha256": "3f0d37f3143faf7c98b8f9920702162abf73bfda477d21bc0c7d01e005182850",
+  "selected_source_functions": [
+    "getAllowedSplicePairs",
+    "getGeneData",
+    "getIsoforms",
+    "getSpliceSiteIdx",
+    "index_to_letter",
+    "initSim",
+    "setSimVars",
+    "splicingRxnsUniform",
+    "trscRxns"
+  ],
+  "expected_dimensions": {
+    "species": 75,
+    "reactions": 82
+  },
+  "limits": {
+    "CPU_count": 1,
+    "aggregate_CPU_seconds": 30,
+    "whole_external_wall_seconds": 65,
+    "worker_CPU_seconds": 15,
+    "per_process_AS_bytes": 1073741824,
+    "aggregate_owned_RSS_bytes": 1073741824,
+    "new_private_bytes": 2097152,
+    "private_engine_receipt_bytes": 524288,
+    "combined_candidate_bytes": 402653184,
+    "durable_job_bytes": 131072,
+    "minimum_MemAvailable_bytes": 6442450944,
+    "minimum_filesystem_free_bytes": 1073741824
+  },
+  "input_sha256": {
+    "artifacts/isosplicer_source_v1/model/isosplicer.py": "b23eb6bf91966e28e660db0955b1bfbea760a5a6c6ba919e7b4bcd33f25774d2",
+    "results/isosplicer_dry_v1.json": "3f0d37f3143faf7c98b8f9920702162abf73bfda477d21bc0c7d01e005182850",
+    "models/isosplicer_lm_pylm_compat_protocol_v2.json": "6655da984e91fcf7be080c1af9d0753693155580d5fefd947af6d5fb9e684921",
+    "results/isosplicer_lm_pylm_compat_v2.json": "20c7db6350ad2e5dffe849eda2be38eb1082d4d0c89ba6b6692ed0ef622792ce",
+    "results/isosplicer_lm_pylm_compat_v2_exit.json": "7ecfcc15afda2567619fa33b58da6862ff52962c762ce38c9ff489bc3a5e4748",
+    "results/isosplicer_dry_saved_independent_review_v1.json": "eda8d6ec1a1ac6a3f60d40377c5ee95a5b8158dfd538142c0438f64b5c864698",
+    "results/isosplicer_lm_pylm_compat_saved_independent_review_v2.json": "a02390150cab79c17efaa4b9f09fc3a56675c7b1b0936ec078207b447056e596",
+    "results/isosplicer_xlsx_saved_independent_review_v1.json": "14e2b5f0710abb0f3988e96021f97500cdf99c1b1cd8e79c5fb800f54e284d17",
+    "results/isosplicer_gene_readiness_v1.json": "5b8f792a34aea5a9b071df35158ea7d863b582b87903348ea4c08db462314030",
+    "models/isosplicer_lm_payload_stage_protocol_v1.json": "01aebcdb2f934ad91c3696013880b2a98837f3726dedc4c01f34f965346ee336",
+    "results/isosplicer_lm_payload_stage_v1.json": "c4ea795702157a38c07fd5e84544e45a2a25e583ff3106924616619a7fcaa00c",
+    "src/vhcell/isosplicer_native.py": "75d83255434b8b06acac719e59c649e09dde26d2a8beb8b7c470257204a0defb",
+    "tests/test_isosplicer_native.py": "20e53f1da1f1f776e801dd2b344bf123b19ae826e099c0daa47b3d1872772956",
+    "src/vhcell/isosplicer_dry.py": "7ea187f7e8296ac8a1998ece988980dd721451f179743a922184218841347ec7",
+    "scripts/reproduce_isosplicer_native_construction.py": "93e85b7cbda28accbf0f9988dafb3fea1157f9fecf4249d895ef7cec5d5bbd7e",
+    "tests/test_isosplicer_native_run.py": "c56b805b53fec7cab366808a91a9fb090db28a4904463eeaee23e72b3d750358",
+    "scripts/reproduce_lm_pylm_compat_v2.py": "55c570f7d13a6b9ef0c46a2a0ec7f7082c85f2ca43e188f4df4a697345c472e0",
+    "scripts/observe_lm_mappings_v2.py": "e34eece3b9974b34330dd9b1437229d8cb5780b580dab4f9af40231176138242",
+    "scripts/reproduce_lm_conformance.py": "a6ff7ec2eaa035103d9f6de24d366657af836fadb6a2d3325596c2a9358a84af",
+    "scripts/supervise_lm_payloads.py": "2aea1271da05b53ce41f650bdd119052041448466da5b7238a1488868e96009d",
+    "results/resource_budget_phase_v4.json": "ae60cddd74f01eff9e15a57dfd382d2a8f022bece7686d2fcb6264020f2c1e73",
+    "src/vhcell/__init__.py": "93c4b2327038a02172fa979c295876e569b4768899f899f4a4c99a8db99b8c6e",
+    "requirements.lock.txt": "094803b638d67ff6f87d61eaf86d5785fd2d35d2582f1fbd7aa300145a355f14",
+    "models/isosplicer_native_construction_draft_v1.json": "33ccf47506122c9ddc2b69decb3cc55462b2ebaf930383382787ae099469d2a3",
+    "models/isosplicer_native_construction_draft_v2.json": "b728a6459945a3d164feb3240450af8b022c68a8445539f596c604c45b3bd926",
+    "models/isosplicer_native_construction_draft_v3.json": "4cd04f373ec52bb619c05c69a3ebb9fa96f674770077672bafd3b5dbd1129325",
+    "code_history/isosplicer_native_preparation_v2_reproduce_isosplicer_native_construction.py": "b6ee02fb12dabf14df3c340ca2e4403e4813f760995c65020cca4842d92f14f2",
+    "code_history/isosplicer_native_preparation_v3_reproduce_isosplicer_native_construction.py": "205f31100be3c21906e0e1f68b9becc59a0ed91e54b2794a8975f0cbe8c28b39",
+    "code_history/isosplicer_native_preparation_v3_test_isosplicer_native_run.py": "0d56aaa5904f56b246d468c7dc7a891109f338318867706fb139cd6d3fe403da",
+    "results/isosplicer_native_preparation_preservation_v1.json": "edd388a4cfabd4c984aaad4826cd79523a8690e816da5ecc9c87d8c61135cad3",
+    "results/isosplicer_native_construction_root_review_v1.json": "1cfaae47c5941c9d8b6cc8e8702f72522c3cafe2b7945ffb576ef567138512e6",
+    "results/isosplicer_native_construction_independent_prelaunch_review_v1.json": "88470b0c72f67b0990a28283c38fbd3a9d401ed226292c879cece85ff6ebbf8a",
+    "scripts/run_isosplicer_native_construction.sh": "7185b24dffced6ef7e5fcb8c7f1fd087ce175c569ea91db95c8ff55cda80868f",
+    "tests/test_isosplicer_native_wrapper.py": "f28d0b856d48fe9824ddf49fecc5b452e6e7e410d1420e03208da7fc95c3e0c6"
+  },
+  "borrowed_runtime_trees": {
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy": {
+      "files": 1150,
+      "bytes": 32716672,
+      "SHA256": "71b770c654f397d413af4a1e0de79b4d7e9ff53f8246b2998e6e01344c35a8a6"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy-2.4.6.dist-info": {
+      "files": 23,
+      "bytes": 196307,
+      "SHA256": "1f00cdca34f2eaa2e4092bb6229554268922f9ddf54d05d1e32aa8cc7c14cf6d"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy.libs": {
+      "files": 3,
+      "bytes": 28493675,
+      "SHA256": "1becfd4aca7fe48d822cc3e08cb84fe8310b7b350f56c2d9df979319712beb35"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/pandas": {
+      "files": 1766,
+      "bytes": 51339198,
+      "SHA256": "14be0da06b601d9bb6be130a1314b9a25c56a4f97dc2ae522662db5b548e41ca"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/pandas-2.3.3.dist-info": {
+      "files": 7,
+      "bytes": 299822,
+      "SHA256": "80ac0aae33759a79073da1d6d7b1bd06598356a33ad31ef0c86bd8fc1a92404b"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/dateutil": {
+      "files": 36,
+      "bytes": 571652,
+      "SHA256": "73bdc6c97429b87cd905fb51c32b7f499a77829bd8ac01818d39dccd1f2fa40b"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/python_dateutil-4.0.0.dist-info": {
+      "files": 7,
+      "bytes": 19644,
+      "SHA256": "393aa2704c9179e5510e0f016327130b19a5c74af5da1ef5a1012915ab283204"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/pytz": {
+      "files": 615,
+      "bytes": 997877,
+      "SHA256": "92e965f3eb8b0ea709bedf557cc6a1af32d5ab54cc7696e5c04d40185dafc799"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/pytz-2026.6.dist-info": {
+      "files": 8,
+      "bytes": 76325,
+      "SHA256": "5e5f14fe9068e97ebe7a859306c4464fa254585c8f1ce80c47c17fd5c31a9b24"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/tzdata": {
+      "files": 627,
+      "bytes": 514283,
+      "SHA256": "6653488cbbbcb189da6cd53e47329f47b0aa7ae5dce0f9e61df5c21170f8918e"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/tzdata-2026.6.dist-info": {
+      "files": 8,
+      "bytes": 68331,
+      "SHA256": "aaf88edb8eec7183ffefd72c85ec834cb04075c961e7cd8eb17f6bdcb0447a1b"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/packaging": {
+      "files": 36,
+      "bytes": 763574,
+      "SHA256": "55042f53de605386ef68a4b1850b5cd6fcb905b276bd881c651cdf9da88e2de2"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/packaging-26.3.dist-info": {
+      "files": 8,
+      "bytes": 17858,
+      "SHA256": "bc4e680ae5eadb927c8acee67b33e1b1f582a02c314b4d55d9843d8c9d56d8d0"
+    }
+  },
+  "extra_runtime_files": {
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_openpyxl.wheel": "5282c12b107bffeef825f4617dc029afaf41d0ea60823bbb665ef3079dc79de2",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_et-xmlfile.wheel": "7a91720bc756843502c3b7504c77b8fe44217c85c537d85037f0f536151b2caa",
+    "/run/user/1000/vhcell-isosplicer-xlsx-v1/SRSF6.xlsx": "23bad97728dbdd8c59aacb41dd8c71f59c8fbbaa664fe572ff1fed3e7a308167"
+  },
+  "XLSX_archives": [
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_openpyxl.wheel",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_et-xmlfile.wheel"
+  ],
+  "python": "/run/user/1000/vhcell-lm-build-m0nlr605/python/bin/python",
+  "reader_python": "/home/ubuntu/virtual-human-cell/.venv/bin/python",
+  "compatibility_protocol_sha256": "6655da984e91fcf7be080c1af9d0753693155580d5fefd947af6d5fb9e684921",
+  "workbook": "/run/user/1000/vhcell-isosplicer-xlsx-v1/SRSF6.xlsx",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5",
+    "et_xmlfile": "2.0.0"
+  },
+  "scope": "One genuine unchanged CME construction and save, actual accepted XLSX read twice through unchanged AST functions, exact dry-graph/source-derived operator comparison. No solver, hook, SSA, kinetic fit or cell-context transfer.",
+  "future_SSA_is_separate": {
+    "source_horizon": 232,
+    "maxSteps_proposal": 5000000,
+    "conditional_signed_count_envelope": 18050000,
+    "fresh_solver_and_genes_required": true,
+    "first_hook_must_be_less_than": 1.9,
+    "one_shot_transcription_gate": true,
+    "free_factor_reset_is_external_not_conserved": true
+  },
+  "supersedes_unexecuted_preparation": "models/isosplicer_native_construction_draft_v3.json",
+  "preparation_revision": "Explicit actual package-origin guards supplement exact borrowed tree/archive bytes. All prior unexecuted drafts/code remain preserved. Signed-zero exact rate comparison and512KiB bounded private engine map evidence remain inside2MiB private cap."
+}

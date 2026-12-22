@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "registered_utc": "2026-11-17T02:57:03.816975+00:00",
+  "scope": "Observation-only source/native PTEN+DUSP6 RNA/protein birth accounting, with one separately versioned induced-DUSP6-transcription component-off control. No new kinetic fit, physical resource feedback or independent experimental validation.",
+  "native_model_path": "data/sparced/jupyter_notebooks/SPARCEDo4a_v1.xml",
+  "candidate_sha256": "bb71301528cefa35185c92eacb02f1f493c081a74c31ba688b9db4ac23a7362a",
+  "candidate_contract": "Set only globalconstantk2812_2 from0.1to0; uniquevTC92owner; rejectL2/L3localshadowofbasal/inducedcoefficients, hiddenwrites/functions/reaction-ratesymboldependencies; restoreparameterandrequirecompletecanonicalizedsourceequality. Preservebasalk2812_1=.007120649 andallinitialstates,math,units,compartments,modelID.",
+  "events": [
+    {
+      "name": "PTEN_RNA",
+      "reaction": "vTC102",
+      "product": "m_PTEN"
+    },
+    {
+      "name": "PTEN_protein",
+      "reaction": "vTL102",
+      "product": "PTEN"
+    },
+    {
+      "name": "DUSP6_RNA",
+      "reaction": "vTC92",
+      "product": "m_DUSP6"
+    },
+    {
+      "name": "DUSP6_protein",
+      "reaction": "vTL92",
+      "product": "MKP3"
+    }
+  ],
+  "duration_seconds": 86400,
+  "recorded_times": 241,
+  "ligand_semantics": "Initial native floating-species concentration overrides only; no imposed clamp or dosing schedule. Native reactions may consume/release ligand.",
+  "other_ligands_initial_nM": 0,
+  "conditions": [
+    {
+      "name": "no_EGF",
+      "model": "native",
+      "EGF_initial_nM": 0,
+      "rtol": 1e-07
+    },
+    {
+      "name": "EGF_1nM",
+      "model": "native",
+      "EGF_initial_nM": 1,
+      "rtol": 1e-07
+    },
+    {
+      "name": "EGF_1nM_tight",
+      "model": "native",
+      "EGF_initial_nM": 1,
+      "rtol": 1e-09
+    },
+    {
+      "name": "EGF_1nM_DUSP6_induced_off",
+      "model": "induced_off",
+      "EGF_initial_nM": 1,
+      "rtol": 1e-07
+    }
+  ],
+  "solver": "Final independently reviewed NativeBirthEvents/simulate_birth_events; exact native concentration RHS in invertible amount coordinates, existing fixed sparse Jacobian and BDF; native-equivalentatol1e-12nM.",
+  "birth_rate_ceiling_mol_s": {
+    "PTEN_RNA": 6.82514996960874e-27,
+    "DUSP6_RNA": 3.2336843458848396e-26,
+    "DUSP6_protein": 1.9672538924531965e-26,
+    "PTEN_protein": 2.771042906883228e-25
+  },
+  "ceiling_exact_decimals_from_binary_source_inputs": {
+    "PTEN_RNA": "6.82514996960873863425125444009591373501752660204329099483724273185726594929592017699497033E-27",
+    "DUSP6_RNA": "3.23368434588483876361475822338764628075112131541300791779759806695512519273693590978061712E-26",
+    "DUSP6_protein": "1.96725389245319628092570509656009183563575099332830008109430930095077734148263075979010280E-26"
+  },
+  "ceiling_policy": "Compute source-promoter and RNA comparison bounds with90-digitDecimal arithmetic then round reported non-PTEN-protein ceilings upwardonefloatULP. PTEN-protein ceiling is the previously certified outward-rounded globalbound.",
+  "analytic_checks": {
+    "PTEN_RNA_all_conditions": "Closed native AG/IG+RNA law and grossRNAintegral; no liganddependenttranscription term.",
+    "DUSP6_induced_off": "Closed AG/IG+RNA with nonzero basalk2812_1; exactRNAtrajectoryandgrossRNAintegral, positivebasalbirthpreserved.",
+    "RNA_induction_order": "Because nativeinducedcomponent>=0 andgeneAGdynamicsunchanged, cumulativeDUSP6RNA_nativeEGF>=induced_off, within numericallowance. No orderedprotein/ERKresponse asserted."
+  },
+  "numerical_acceptance": {
+    "native_all_state_and_legacy": "1e-6nM+0.005relative",
+    "all_four_counter_convergence_and_legacy_PTEN": "1e-26mol+1e-5relative",
+    "source_rate_replay": "1e-40mol/s+1e-12relative",
+    "closed_RNA_state": "1e-12nM+1e-6relative",
+    "closed_RNA_counter_and_induction_order": "1e-26mol+1e-6relative",
+    "rate_ceiling": "1e-30mol/s+1e-6relative",
+    "integral_ceiling": "1e-26mol+1e-6relative",
+    "counter_coordinate_relative_roundtrip": 1e-13,
+    "negative_native_state_allowance_nM": 1e-09,
+    "counter_decrease_allowance_mol": 1e-28
+  },
+  "reference_contracts": {
+    "PTEN": "Canonical403/NP_000305.3+NM_000314.8 maturebody, exactencodingverified; sourceisoformnotresolved.",
+    "DUSP6": "NP_001937.2(381aa)+NM_001946.4(3627nt), exactencodingverified. GrossfullORF/bodyincorporation, noproteinprocessing/cap/polyA/splicing/foldingcostinference."
+  },
+  "native_DUSP6_scope": "vP67ppERK->pERK isMKP3independent; no completeenzyme-resolveddual-phosphatasefeedbackclaim.",
+  "legacy_native_trace_sha256": {
+    "no_EGF": "5b8d0b315910f4b3d783515173111976af649ef9c6e4e28c7d6e2259f84e2eff",
+    "EGF_1nM": "34fadb38ef7be6bfacac4f0f4131675243118f082acd967399945d78a002ca68",
+    "EGF_1nM_tight": "fd8866d26b5e5691dacdbc6b291fff56e8b0b43a096e27023a4260926446bf2f"
+  },
+  "input_and_code_sha256": {
+    "data/sparced/jupyter_notebooks/SPARCEDo4a_v1.xml": "b06c0bf5b36af735607a6841de0bd7cfd7a9767380d0d6fed31f33aa2ef8ef6c",
+    "src/vhcell/expression_events.py": "d40389528283d59fc6b26e97e68577e3de348a4f795bd0169f42598454ee9807",
+    "tests/test_expression_events.py": "9825fcc3b809044cd4d03d8d2e74f1999ab280b5f0fce8c519b13a01491a0952",
+    "src/vhcell/expression_amounts.py": "b6d22752d3faaf66cfcef2baeadf5ce5fcc8bc22c6493c1ce65d5a27b9205847",
+    "src/vhcell/signaling_sparse.py": "260ad71a71a8a694dbffaa8b360ccac2cdc8de40fb1c0f1c8f3bac9b777c4162",
+    "src/vhcell/signaling.py": "7f0345adc19c93223b70a754b1ad32b6a11ae94d2dd5f8c2f0a7459d71fb7710",
+    "scripts/run_python.py": "a312ad7d1c7007674ed77b3566881ad4ece5d87fc52a43ceec45ea78bc037372",
+    "scripts/audit_pten_transcription.py": "398f05ee8544f4c3334e2a71f43036b736d215fca9be11475c94521ed1947f4e",
+    "requirements.lock.txt": "094803b638d67ff6f87d61eaf86d5785fd2d35d2582f1fbd7aa300145a355f14",
+    "results/signal_dependent_expression_candidates_v2.json": "dcee2f626306216193f484ae99648632c358cc84b7386d84ae5f46d041695f94",
+    "results/dusp6_reference_encoding.json": "2006e01256ee9b5a13bcce5c40439a7f1a791eb42ac697cdab125a4901c2dd5d",
+    "artifacts/dusp6_reference_v1/NM_001946.4.gb": "bde2d71d9314123176e75e367f0184a7e3a4d833e102f9cd72677c49918d141e",
+    "results/pten_continuous_demand_bound.json": "feb19c63c5d1445eab0d5b7480479991182501521f8e9e11a11788a7bd948360",
+    "results/pten_transcription_feasibility.json": "4f460ac92a44999bec6916eca1fe98f7e7944f9489220c85283a31070b98cbaf",
+    "results/pten_sequence_compatibility_v2.json": "93b5fdddd1fe3791e899fb2497816f3fb71d2ec9bc513597b8d08c2cbb0d98bd",
+    "results/pten_isoforms.json": "808d1db8377b1683b386f2e85c1779829d6ab4baa7f98cf5afa418d42251e187",
+    "runs/pten_coupling_v2/manifest.json": "d7548e03caf3bbbed8715f24cbdfb26b685ba0be17de08207834e9d5f541046c",
+    "runs/pten_coupling_v2/summary.json": "6d353e5f3189fb898b8ed669ecce965a0e3ae687be736e6b834f4c2eaaefd858",
+    "runs/pten_coupling_v2/no_EGF.npz": "5b8d0b315910f4b3d783515173111976af649ef9c6e4e28c7d6e2259f84e2eff",
+    "runs/pten_coupling_v2/EGF_1nM.npz": "34fadb38ef7be6bfacac4f0f4131675243118f082acd967399945d78a002ca68",
+    "runs/pten_coupling_v2/EGF_1nM_tight.npz": "fd8866d26b5e5691dacdbc6b291fff56e8b0b43a096e27023a4260926446bf2f",
+    "tests/test_dusp6_expression_run.py": "b04bfbcc719f29d0fd55baae1a9ee74567600c6cb9c36ffe017fa87c97b0604c"
+  },
+  "maximum_output_bytes": 15728640,
+  "maximum_project_bytes": 1073741824,
+  "minimum_free_disk_bytes": 1073741824,
+  "external_timeout_seconds": 300,
+  "CPU_affinity_count": 1,
+  "metabolic_allocation_in_this_run": false,
+  "external_experimental_validation": false,
+  "source_cell_isoform_inferred": false
+}

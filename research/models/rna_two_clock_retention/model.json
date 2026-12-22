@@ -1,0 +1,76 @@
+{
+  "exponents": {
+    "0": 1.5,
+    "1": 1.5
+  },
+  "calibration_studies": {
+    "Basel": {
+      "rows": 1571,
+      "sha256": "f6033b92cf8f58bbe90cef5f840a440397576f0df8cc28321763102848f01568",
+      "has_outcome": true
+    },
+    "Melbourne": {
+      "rows": 2445,
+      "sha256": "f7e2f39baade5010104c412993a9f69ab57a185f3743f215ba3c319723411004",
+      "has_outcome": true
+    },
+    "Munich": {
+      "rows": 962,
+      "sha256": "50bd2438dfd0b92beca3266bb2636cc79844828bb7591c835e73fdefa634ee8e",
+      "has_outcome": true
+    },
+    "Dallas": {
+      "rows": 598,
+      "sha256": "d714cdc81fb37f4331946047c9683949db71879da042f000aad9667ad2093a81",
+      "has_outcome": true
+    }
+  },
+  "training_rule": "For each query chromosome block use 1,024 donor observations from other chromosomes.",
+  "endpoint": "Pooled fraction of native conversion-positive reads one equal interval beyond the two inputs.",
+  "future_receiving_measurements_used": 0,
+  "ridge": {
+    "0": {
+      "intercept": 0.040320369076096624,
+      "weights": {
+        "initial": -0.04453191972241377,
+        "recent": -0.06766642748444195,
+        "log_ratio": -0.007188431589784207,
+        "log_ratio_variance": 0.01185092409308597,
+        "reliability": 0.029504323075093986,
+        "shrunk_log_ratio": -0.006805408231064723,
+        "initial_depth": 0.01026547650352574,
+        "recent_depth": -0.008780639609603545,
+        "initial_spread": -0.046098179043724666,
+        "recent_spread": 0.08446386297578902,
+        "median_initial": 0.04077221461159232,
+        "median_recent": -0.03199768943682202,
+        "hours": -0.010738231563974692
+      },
+      "donor_context_sha256": "3550a0236fa99aa16cc50bdad221f5dba824ff7153cfb736d6b881f41223134a"
+    },
+    "1": {
+      "intercept": 0.014057986100854736,
+      "weights": {
+        "initial": 0.0018799371884255258,
+        "recent": -0.10444404957379422,
+        "log_ratio": -0.0010950557749002776,
+        "log_ratio_variance": 0.00927092150739585,
+        "reliability": 0.007982948772170628,
+        "shrunk_log_ratio": -0.01649915305837209,
+        "initial_depth": 0.004575261035053241,
+        "recent_depth": -0.0011476930809948033,
+        "initial_spread": 0.01691841682672975,
+        "recent_spread": 0.13328396976780488,
+        "median_initial": 0.08233796531293737,
+        "median_recent": -0.13553381146910812,
+        "hours": -0.005954511396491897
+      },
+      "donor_context_sha256": "495cd6ee8dd3da028aac3825dd2b6dfa1b54fadce0703790bf2e0c4a93ab803a"
+    }
+  },
+  "ridge_training": "Standardized ridge, alpha 10, fitted to the residual of the frozen physical anchor in the four donor laboratories.",
+  "extended_exponents": {
+    "0": 1.7000000000000002,
+    "1": 1.85
+  }
+}

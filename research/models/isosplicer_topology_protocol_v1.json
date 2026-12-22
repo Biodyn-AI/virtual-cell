@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_FOR_REVIEW_NOT_EXECUTED",
+  "registered_utc": "2026-11-17T14:18:06.008515+00:00",
+  "source_sha256": "b23eb6bf91966e28e660db0955b1bfbea760a5a6c6ba919e7b4bcd33f25774d2",
+  "gene_sha256": "d5c25cceff47bee926ed2340aba160f512623623dad2454607f45449efd4e8a5",
+  "input_sha256": {
+    "artifacts/isosplicer_source_v1/model/isosplicer.py": "b23eb6bf91966e28e660db0955b1bfbea760a5a6c6ba919e7b4bcd33f25774d2",
+    "runs/isosplicer_gtf_stream_v5/gene_rows.json": "d5c25cceff47bee926ed2340aba160f512623623dad2454607f45449efd4e8a5",
+    "results/resource_budget_phase_v4.json": "ae60cddd74f01eff9e15a57dfd382d2a8f022bece7686d2fcb6264020f2c1e73",
+    "scripts/check_isosplicer_topology.py": "957a244937a33e8dc5bbd98cc57b45fb0381f4a6b62435ff55b8e0be80a97d88",
+    "src/vhcell/isosplicer_topology.py": "d0710b313fcbfb2c046e0895e669b48e50ca39c6927eb0fcdcc7905c48185e04",
+    "tests/test_isosplicer_topology.py": "85ffcdbcba151ebdfde8628be03dea55507d2ecafd3dde4c994eb6d21726486b",
+    "tests/test_isosplicer_topology_run.py": "dbe690c26a9da305995dc58d54e06a2f01ff48e899f348cd0fe19349a945c5f4",
+    "scripts/run_python.py": "a312ad7d1c7007674ed77b3566881ad4ece5d87fc52a43ceec45ea78bc037372",
+    "src/vhcell/__init__.py": "93c4b2327038a02172fa979c295876e569b4768899f899f4a4c99a8db99b8c6e",
+    "requirements.lock.txt": "094803b638d67ff6f87d61eaf86d5785fd2d35d2582f1fbd7aa300145a355f14",
+    "pyproject.toml": "c82faa5c7e587e803c18b288e0aec27273b04c3598e4fa00a5e4953160412caa",
+    "results/isosplicer_source_acquisition_v1.json": "128a228b17a37e2fe2d86cffb536da75aeba73777612aa32964049570f2fe140",
+    "models/isosplicer_gtf_stream_protocol_v5.json": "16f5f53cc2ed632a9b154260894b9d9c8629377e958432aed0e34bcb0fd835b6",
+    "results/isosplicer_gtf_saved_independent_review_v5.json": "135c8a8968e2c1db47d67c46562214b358cd20ccf922f00275bb353991b6ec6b"
+  },
+  "limits": {
+    "CPU_affinity_count": 1,
+    "CPU_seconds": 30,
+    "external_wall_seconds": 60,
+    "external_kill_after_seconds": 5,
+    "RAM_bytes": 268435456,
+    "retained_output_bytes": 131072,
+    "maximum_project_path_visible_bytes": 1073741824,
+    "minimum_filesystem_free_bytes": 1073741824
+  },
+  "resources_before": {
+    "project_path_visible_bytes": 1061378742,
+    "filesystem_free_bytes": 1871552512
+  },
+  "actual_Excel_IO_authorized": false,
+  "native_engine_authorized": false,
+  "expected_source_geometry": {
+    "gene_length_nt": 5742,
+    "sites_nt": [
+      277,
+      497,
+      646,
+      1289,
+      1557,
+      1907,
+      2032,
+      2169,
+      2378,
+      2651,
+      2735,
+      2839
+    ],
+    "site_labels": [
+      "A",
+      "a",
+      "B",
+      "b",
+      "C",
+      "c",
+      "D",
+      "d",
+      "E",
+      "e",
+      "F",
+      "f"
+    ],
+    "isoform_label_sets": [
+      [
+        "A",
+        "a",
+        "B",
+        "b",
+        "C",
+        "c",
+        "D",
+        "d",
+        "E",
+        "e",
+        "F",
+        "f"
+      ],
+      [
+        "A",
+        "a",
+        "B",
+        "c",
+        "D",
+        "d",
+        "E",
+        "e",
+        "F",
+        "f"
+      ]
+    ],
+    "allowed_splice_pairs": [
+      [
+        "A",
+        "a"
+      ],
+      [
+        "B",
+        "b"
+      ],
+      [
+        "B",
+        "c"
+      ],
+      [
+        "C",
+        "c"
+      ],
+      [
+        "D",
+        "d"
+      ],
+      [
+        "E",
+        "e"
+      ],
+      [
+        "F",
+        "f"
+      ]
+    ],
+    "defined_species": [
+      "m_SRSF6_AaBbCcDdEeFf",
+      "m_SRSF6_AaBcDdEeFf"
+    ]
+  },
+  "scope": "Five unchanged AST-selected source functions, no top-level imports; authenticated DataFrame deep copy replaces exactly two read_excel calls; defineSpecies records names only.",
+  "observations": "Length, sites, labels, source mRNAV formula, per-source isoform topology multiplicity and allowed pairs; reporting sorts unordered source sets without selecting a biological isoform.",
+  "expected_derivation": "Independent arithmetic on the authenticated source exons: remove gene endpoints, source 5P uppercase/3P lowercase labeling; extra NR exon1289:1557 yields B-b-C-c instead of NM B-c.",
+  "not_claimed": [
+    "Historical workbook bytes",
+    "Actual XLSX IO",
+    "Native LM or SSA",
+    "Kinetic parameter correctness",
+    "Cell-specific isoform expression",
+    "Metabolic resource balance"
+  ],
+  "context": "Release109 annotation references NM_006275.5/NR_034009.1 only. No MCF7/MCF10A/hypoxia parameter branch is loaded.",
+  "license": "Selected unchanged source definitions: Code and Data, Zane Thornburg, Zenodo20496770, CC BY4.0; exact GitHub-matching archived source receipt pinned.",
+  "test_first": "Missing module/driver failures preceded implementation; +/- skip-exon and duplicate-row synthetic tables exercise exact source functions with no engine.",
+  "execution_gate": "Root and independent review before accepted-table execution; no network/installation/parameter/native calls."
+}

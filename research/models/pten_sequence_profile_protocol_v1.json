@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "scope": "Three sequence-coherent reference COST profiles at native effective PTEN birth rates; not a validated Long cell or physiological allocation model.",
+  "registration_timing": "After the sealed compatibility/earlier cost-superset results; before any new 2protein/3RNA operator endpoints. No new ODE or experimental target fitting.",
+  "input_sha256": {
+    "data/sparced/jupyter_notebooks/SPARCEDo4a_v1.xml": "b06c0bf5b36af735607a6841de0bd7cfd7a9767380d0d6fed31f33aa2ef8ef6c",
+    "artifacts/metabolism/human2.xml": "dc0efd8009a8b680bde7040440f2e3592027dd118833445092ebd8d7bc425ddf",
+    "artifacts/metabolism/mcf10a_regp20.mat": "308b9acab0fe921be614d65a88aeba3cd15a71e799c45ca36592727ec6e5587b",
+    "artifacts/metabolism/human2_tasks.txt": "d0c58503fc44d1eb49ea1b89f4cc90930a06bcd2c3972083c0986cfb126a0f18",
+    "results/pten_transcription_feasibility.json": "4f460ac92a44999bec6916eca1fe98f7e7944f9489220c85283a31070b98cbaf",
+    "results/pten_continuous_demand_bound.json": "feb19c63c5d1445eab0d5b7480479991182501521f8e9e11a11788a7bd948360",
+    "results/pten_isoforms.json": "808d1db8377b1683b386f2e85c1779829d6ab4baa7f98cf5afa418d42251e187",
+    "results/rna_native_chemistry_v1.json": "e2e43af54cdbf95c276fc8e1a61df48f9a5cd539a04a7d7ce940bf6f0c53f6e4",
+    "results/rna_task_chemistry_v1.json": "70d7fe31bbdced42ae6f1dd3548db95fd1eb96feb1ce48f8402bb95bdff00c65",
+    "models/pten_coupling_protocol_v3.json": "039236ab64630faa12f038f233102ea1ac2196631defbf60bfaf843c5a72d368",
+    "models/pip3_coupling_control_protocol_v1.json": "ffaea614321f4fd900bed55c613d2f886addb4f2be451fcfcd5eb8559e6dce5d",
+    "models/pten_transcription_off_protocol_v2.json": "3bc3e8c9d9ea235d015a832650358a5ed68a8532978520ecf000c850a622ab81",
+    "runs/pten_coupling_v2/summary.json": "6d353e5f3189fb898b8ed669ecce965a0e3ae687be736e6b834f4c2eaaefd858",
+    "runs/pten_coupling_v2/manifest.json": "d7548e03caf3bbbed8715f24cbdfb26b685ba0be17de08207834e9d5f541046c",
+    "runs/pip3_coupling_control_v1/summary.json": "958e0ca50ef94d6db90961640617b6c78ddfcbe17828d475ef1ccbc219160298",
+    "runs/pip3_coupling_control_v1/manifest.json": "eb5787474e75f262e489eef2403f3741ac0ab95a8e7e218f29627af989b13f80",
+    "runs/pten_transcription_off_v2/summary.json": "0f5758a53f47bb6d692fd5b26d5bf82f66f4828bd6e385c45493b95101dd4030",
+    "runs/pten_transcription_off_v2/manifest.json": "8eb50fbb7dd37bb01df5cfbae13c2e4b8a799769785701f3bc9b7ae0db61e3ef",
+    "runs/pip3_coupling_control_v1/candidate.xml": "c2962a83c1a6141f57f1399d36927a1a76263c618e5a61e10445f19f11b9bcbb",
+    "runs/pten_transcription_off_v2/SPARCED_PTEN_transcription_off.xml": "b6ca8891b20546eebd4d31e109243baff72f78e9d048c1baa1d67116c2be3b97",
+    "runs/pten_coupling_v2/no_EGF.npz": "5b8d0b315910f4b3d783515173111976af649ef9c6e4e28c7d6e2259f84e2eff",
+    "runs/pten_coupling_v2/EGF_1nM.npz": "34fadb38ef7be6bfacac4f0f4131675243118f082acd967399945d78a002ca68",
+    "runs/pten_coupling_v2/EGF_fixed_birth_gate.npz": "3aedc31edc973173a7ec3f43033bc976bf120dd86c857061d6e59caec832bc20",
+    "runs/pten_coupling_v2/EGF_birth_off.npz": "3b3f01a9d1942375d8f5e5cf3fd773e10dfde20469af3fd2d70b9aebe5e537c5",
+    "runs/pten_coupling_v2/EGF_1nM_tight.npz": "fd8866d26b5e5691dacdbc6b291fff56e8b0b43a096e27023a4260926446bf2f",
+    "runs/pip3_coupling_control_v1/PIP3_generation_off.npz": "6835f2cf2e431eda6c8d9416c08dbe29515ff22f510fd43e28484ffc13388bfc",
+    "runs/pip3_coupling_control_v1/PIP3_generation_off_tight.npz": "9255dd1c1a13c5d288bece5fc57ee76bd74db8ada7bc29414fbdb80a34088c27",
+    "runs/pip3_coupling_control_v1/PIP3_generation_off_fixed_birth_gate.npz": "8b77731b7438ad7c412a48618576f5c947a31523ccf9a2a90ed363c92e0225d7",
+    "runs/pten_transcription_off_v2/EGF_1nM_transcription_off.npz": "2d0f7a2c569dfb29cfa3dc3848f631d9788e99465edb4c49b6bb03457412848c",
+    "runs/pten_transcription_off_v2/EGF_1nM_transcription_off_tight.npz": "66adf21aa2acf6ba8709cae1e8f83e1fcb134c9b18b57d98c74d1e45d65aee5d",
+    "results/pten_sequence_compatibility_v2.json": "93b5fdddd1fe3791e899fb2497816f3fb71d2ec9bc513597b8d08c2cbb0d98bd",
+    "models/pten_joint_resource_protocol_v1.json": "e8b978be7e281a0705424633c495dc07a2a596aa55d0c2a2eb311aaf119e1f2d",
+    "results/pten_joint_resources_v1_reference_review.json": "9633b7eb6e8f6a395b42874acf737a18bc05711e6016937c5d8f66c02efb5ed9",
+    "artifacts/pten_isoforms_v2/uniprot_entry.json": "5f309f007a9131262d7f4bbc4e81a8358ce00a257ab095256ae385a6449a986b",
+    "artifacts/pten_isoforms_v2/uniprot_alpha.fasta": "3092e99ca734b68d9417cdd00cb8ba5ec4c6c7568d316b40fc81d3f6d6d8601d",
+    "artifacts/pten_isoforms_v2/uniprot_isoform3.fasta": "23352680fb158cd3f524eab5a6b7aa0c0aa63ad96e149bd06bc5a6aa2b96a543",
+    "artifacts/pten_isoforms_v2/refseq_proteins.fasta": "934ef544cf9523ed21a51d8a3c566e711b569099cbd03d75b8ebc0d7469e6bdd",
+    "artifacts/pten_transcription_v1/mature_refseq.fasta": "f27375948baf87d28726ee0d1c104ed0c7382671c98ddac478dd04a2df394ad8",
+    "artifacts/pten_transcription_v1/genomic_span_refseq.fasta": "7af019bff3905c6e1550bd5b888f73907d0c5190eb27b8e031daa99f3bdf24d6",
+    "artifacts/pten_compatibility_counterpart_v1/NM_001304717.5.gb": "d79a20bfe4a0da80dd823e608da26cd868b944fe5c665d5d37da3955999a7247",
+    "artifacts/pten_compatibility_counterpart_v1/receipt.json": "3772e7add1bf37e154fa1f74bbd1c1745421e0b48e3ae40aff4e630857ad142e",
+    "scripts/audit_pten_compatibility.py": "d110f24bc4cd7164109b0be1fa4d82adb9448022ee809db2bba51c0067e82f60",
+    "runs/pten_joint_resources_v1/summary.json": "3069da92ebedb6447fe3fe714f33eaac8463598b5d0c10237ef0e65195c20426",
+    "runs/pten_joint_resources_v1/manifest.json": "64a3da7532fee1de0306f8fc323d7668dd472caab63c930e076a6631c0659f4e"
+  },
+  "protein_references": [
+    {
+      "reference_id": "NP_000305.3",
+      "length": 403,
+      "sequence_sha256": "2675a6cc946076d70342977845afe793269c5987a998382100bede64d1e61b42",
+      "amino_acid_counts": {
+        "A": 17,
+        "C": 10,
+        "D": 33,
+        "E": 29,
+        "F": 25,
+        "G": 15,
+        "H": 13,
+        "I": 20,
+        "K": 34,
+        "L": 27,
+        "M": 9,
+        "N": 23,
+        "P": 23,
+        "Q": 13,
+        "R": 20,
+        "S": 22,
+        "T": 21,
+        "V": 24,
+        "W": 2,
+        "Y": 23
+      }
+    },
+    {
+      "reference_id": "NP_001291646.4",
+      "length": 576,
+      "sequence_sha256": "3e5b73b85ff278d44e96c3fcebf5a2040418609061185599b678eed2c15e4101",
+      "amino_acid_counts": {
+        "A": 55,
+        "C": 10,
+        "D": 35,
+        "E": 38,
+        "F": 28,
+        "G": 27,
+        "H": 18,
+        "I": 24,
+        "K": 38,
+        "L": 41,
+        "M": 9,
+        "N": 25,
+        "P": 41,
+        "Q": 22,
+        "R": 38,
+        "S": 47,
+        "T": 24,
+        "V": 29,
+        "W": 2,
+        "Y": 25
+      }
+    }
+  ],
+  "RNA_cost_references": [
+    {
+      "reference_id": "NM_000314.8",
+      "length": 8515,
+      "RNA_U_sha256": "ac961a82ad8b8e4df97077e83feff6a86d8d192f248e2486301c719067702989",
+      "base_counts": {
+        "A": 2562,
+        "C": 1489,
+        "G": 1638,
+        "U": 2826
+      },
+      "cost_basis": "mature_body_5PPP",
+      "mature_rna_reference": "NM_000314.8"
+    },
+    {
+      "reference_id": "NC_000010.11:87863625-87971930",
+      "length": 108306,
+      "RNA_U_sha256": "2ffef4f999a70b0e23efe66515a5486256c8a3711c5370936a460b8229ba6bd4",
+      "base_counts": {
+        "A": 31340,
+        "C": 18001,
+        "G": 20562,
+        "U": 38403
+      },
+      "cost_basis": "genomic_span_perfect_yield_hypothesis",
+      "mature_rna_reference": "NM_000314.8"
+    },
+    {
+      "reference_id": "NM_001304717.5",
+      "length": 8514,
+      "RNA_U_sha256": "146dca027f4a3bcb025cd93f5bffa2d42596e5abe622a8eb25f891868c9979f4",
+      "base_counts": {
+        "A": 2562,
+        "C": 1490,
+        "G": 1637,
+        "U": 2825
+      },
+      "cost_basis": "mature_body_5PPP",
+      "mature_rna_reference": "NM_001304717.5"
+    }
+  ],
+  "profiles": [
+    {
+      "name": "canonical_body",
+      "protein_reference": "NP_000305.3",
+      "mature_rna_reference": "NM_000314.8",
+      "RNA_cost_reference": "NM_000314.8",
+      "rate_assumption": "native_effective_birth_rates_cost_only",
+      "source_cell_isoform_assigned": false
+    },
+    {
+      "name": "canonical_span_cost",
+      "protein_reference": "NP_000305.3",
+      "mature_rna_reference": "NM_000314.8",
+      "RNA_cost_reference": "NC_000010.11:87863625-87971930",
+      "rate_assumption": "native_effective_birth_rates_cost_only",
+      "source_cell_isoform_assigned": false
+    },
+    {
+      "name": "RefSeq_Long_body_cost",
+      "protein_reference": "NP_001291646.4",
+      "mature_rna_reference": "NM_001304717.5",
+      "RNA_cost_reference": "NM_001304717.5",
+      "rate_assumption": "native_effective_birth_rates_cost_only",
+      "source_cell_isoform_assigned": false
+    }
+  ],
+  "protein_bound_mol_s": 2.771042906883228e-25,
+  "RNA_bound_mol_s": 1.08e-26,
+  "dry_mass_pg": 100,
+  "RNA_compartment": "n",
+  "ownership": "One protein event stream AND one independent RNA event stream. References choose costs only. SPARCED remains the sole biological RNA/protein state writer.",
+  "Long_qualification": "Literal RefSeq CUG/Leu convention and matched NM_001304717.5; native rates are a cost-only timing hypothesis. No source-cell assignment, eIF2A mechanism, localization, processing or functional equivalence inferred.",
+  "span_qualification": "Mature identity stays NM_000314.8; NC_000010.11 span is a distinct perfect-yield/zero-delay incorporation-cost hypothesis, not direct translation or a reconstructed splicing map.",
+  "excluded_profile": "P60484-2 remains unmatched at residue65; earlier independent cost-sensitivity certificates are unchanged, not reclassified as expression profiles.",
+  "certificate": "Fresh common2protein+3RNA operator and pure endpoints. For each discrete profile require qProtein/cProtein + qRNA/cRNA<=1 and full joint witness checks. This is an inner feasibility region, not an optimal frontier.",
+  "cost_scope": "Native charging plus elongation lower bound; uncapped RNA5PPP reference polymer. No extra processing, scanning, cap/polyA/splicing/export/abortive/readthrough/recycling costs or credits.",
+  "maximum_output_bytes": 10485760,
+  "external_timeout_seconds": 900,
+  "maximum_project_bytes": 1073741824,
+  "minimum_free_disk_bytes": 1073741824
+}

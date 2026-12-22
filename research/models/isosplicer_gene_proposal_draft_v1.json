@@ -1,0 +1,58 @@
+{
+  "status": "DRAFT_NOT_EXECUTABLE",
+  "action": "proposed_source_default_single_gene_reference",
+  "native_model_construction_authorized": false,
+  "SSA_authorized": false,
+  "source_input_sha256": {
+    "artifacts/isosplicer_source_v1/model/isosplicer.py": "b23eb6bf91966e28e660db0955b1bfbea760a5a6c6ba919e7b4bcd33f25774d2",
+    "artifacts/isosplicer_source_v1/model/hook.py": "0cad2a15dc0642e98f60cea5b68c14f469306adb09427478ecf420d244485eb4",
+    "artifacts/isosplicer_source_v1/model/runGene.py": "c225035ac029f325f95a02800552e302b364fef3fd1b02e38127cdd82b4c1bc7",
+    "scripts/audit_isosplicer_gene_readiness.py": "6e13e7efc376b9defa68cbe550045c089f6f4bece0b04a7fb06eb57377fe3cbc",
+    "src/vhcell/isosplicer_readiness.py": "91035cbef0049b97304b66e87de6a24427d711e041a8546d93d2621b7c17668b",
+    "tests/test_isosplicer_readiness.py": "39946dd91e090959a4c6cb6ff0642a5d98bfc713ee45f7865326ba521a453d8f",
+    "results/isosplicer_source_acquisition_v1.json": "128a228b17a37e2fe2d86cffb536da75aeba73777612aa32964049570f2fe140",
+    "runs/isosplicer_xlsx_v1/summary.json": "6512cddccce68b7327edbcb052922fa41989442f2eb2a9727b66988d5e4ff14d",
+    "results/isosplicer_xlsx_saved_independent_review_v1.json": "14e2b5f0710abb0f3988e96021f97500cdf99c1b1cd8e79c5fb800f54e284d17"
+  },
+  "source_gene": "SRSF6",
+  "kinetics": "global/uniform",
+  "varsFile": null,
+  "mID": 1,
+  "pb": 0,
+  "coTrsc": true,
+  "replicates": 1,
+  "software_seed_proposal": 20261117,
+  "PYTHONHASHSEED_proposal": "0 before interpreter startup",
+  "source_hook_interval": 1.0,
+  "source_write_interval": 1.0,
+  "source_horizon": 232,
+  "maxSteps_proposal": 5000000,
+  "expected_graph_dimensions": {
+    "species": 75,
+    "reactions": 82
+  },
+  "conditional_all_species_count_bound": {
+    "value": 18050000,
+    "basis": "mID1, native per-state positive increment<=1/event, at most2 source mRNA increments/hook, hooks<=events, reset targets<=largest initial pool. Must verify exact constructed graph/observer before treating this as a certificate.",
+    "below_HDF5_signed_int32": true
+  },
+  "required_open_gates": [
+    "Accepted genuine pyLM.CME/h5py compatibility and SpeciesNames ownership gate.",
+    "Independent static source/default/reset/clock review and root-approved construction protocol.",
+    "Exact unmodified source construction:75species/82reactions, parameters/order/stoichiometry audited before simulation.",
+    "Bounded new runtime protocol with callback-exception rejection, view-lifetime discipline, first-hook<1.9 and evidence of complete horizon rather than step-cap truncation.",
+    "Numerical reference only; no isoform-frequency prediction/experimental validation, resource coupling, parameter fit or cross-context transfer."
+  ],
+  "source_functions_to_call_only_after_approval": [
+    "setSimVars",
+    "initSim",
+    "getGeneData",
+    "getIsoforms",
+    "getSpliceSiteIdx",
+    "getAllowedSplicePairs",
+    "trscRxns",
+    "splicingRxnsUniform",
+    "index_to_letter"
+  ],
+  "historical_native_cli_to_execute": false
+}

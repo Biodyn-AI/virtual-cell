@@ -1,0 +1,76 @@
+<main>
+<header>Human virtual cell · Results available through study 398 · 17 December 2026</header>
+<h1>Which predictions held up across laboratories?</h1>
+<p class="lead">One frozen predictor beat the public and conventional panel at both sites. It lost to the full field at both. None of the four original tasks has demonstrated a repeatable advantage over the strongest tested alternative.</p>
+<p class="note">Positive values favor the nominated model. Dots show percentage reductions in prediction error. Lines show 97.5% paired intervals, with the strongest eligible rival selected again in every draw for field comparisons. Each plot has its own scale. Many rivals share components.</p>
+<section>
+<header>Two held acquisitions · Study 333</header>
+<h2>Six protein ranks from six visible markers</h2>
+<p>Forecasts were frozen before scoring 33,024 cells from 43 people. All competitors had the same opportunity to use 128 fully measured examples per person from the receiving laboratory. The full panel had 112,302 alternatives. The public and conventional panel included 2,852 individual estimates and combinations. Training history and computation differed.</p>
+@@replication@@
+<p class="note">This evaluates simultaneous measurements in retained cells. It cannot establish how a cell would respond to a treatment.</p>
+<a href="earlier/index.html">Read the earlier review and open the two acquisition reports</a>
+</section>
+@@original@@
+<section>
+<header>Historical cohorts · Studies 387 and 398</header>
+<h2>Seven protein distributions from 20 measurements</h2>
+<p>A regression that could subtract shared errors improved on the previous best at three of four sites. It still lost at every site once the new controls competed. Each winning mixture included the same variant that used an equal penalty for all coefficients.</p>
+@@distribution@@
+</section>
+<details>
+<summary>How did the comparison set change the conclusion?</summary>
+<p>Against the previous field alone, lower bounds were positive at MGB and Newcastle. These include all 201 participants and 154,368 queries.</p>
+@@previous@@
+<p>In study 387, learning from reference errors after applying the forest improved on learning from earlier errors in all four cohorts. This comparison isolates one choice about training. It does not show that the full correction beat the forest.</p>
+@@matched@@
+</details>
+<section>
+<header>Historical cohorts · Study 396</header>
+<h2>Six ranks from five visible proteins</h2>
+<p>The new model learned how much to adjust the influence of each measured reference row. It lost to the full field in all six cohorts. These are different input panels from the six-marker test above. The additional public model comparison in study 366 is pending.</p>
+@@full@@
+</section>
+<details>
+<summary>Does the model need raw reference counts in this correction?</summary>
+<p>When the comparator learned without those counts from the beginning, the six intervals all included zero.</p>
+@@retrained@@
+<p>When counts were hidden only after training, four cohorts showed a clear apparent advantage for keeping them. That test changes what the model sees at prediction time.</p>
+@@masked@@
+</details>
+<section>
+<header>Historical screens · Studies 392 and 379</header>
+<h2>Growth under drug combinations</h2>
+<p>Repeated single-drug measurements failed to close the gap to the best combination forecasts. The score is mean absolute error with equal weight per drug pair. Uncertainty includes resampling drug pairs, cell lines and dates.</p>
+@@growth@@
+</section>
+<details>
+<summary>What happens against simpler and public methods?</summary>
+<p>Compared with the NCI independent-action rule, the complete predictor used labeled examples from other plates and lowered error at both centers.</p>
+@@action@@
+<p>Against the public estimates, their variants with input-dependent weights and their combinations, both intervals included zero.</p>
+@@growth_public@@
+<p>The separate middle-dose task tested a correction for unreliable measurements. The Helsinki sensitivity analysis reuses the same screen.</p>
+@@dose@@
+</details>
+<section>
+<header>Historical tissue samples · Study 397</header>
+<h2>Citrate isotope fractions with added glutamate</h2>
+<p>All new refits could use an extra measurement from each specimen. The full comparison still favored a rival on all three panels. The two Texas samples come from the same program. Michigan has eight donors and measures a combined citrate and isocitrate peak.</p>
+@@citrate@@
+</section>
+<section>
+<header>Historical time-lapse recordings · Study 395</header>
+<h2>Recorded division within two hours</h2>
+<p>The direction of movement added little to speed alone. The plots compare with all rivals using the designated 99.375% paired recording intervals. The two Clemson magnifications come from one laboratory. The 10× panel is a sensitivity analysis.</p>
+@@division@@
+</section>
+<details>
+<summary>Study tables and uncertainty</summary>
+<p>Each link names the contents and gives the row count for a table. The inventory includes development controls, diagnostic tests and the available results of studies 378–398. The earlier review retains tables through study 377.</p>
+<ul>@@tables@@</ul>
+<p><a href="tables/index.csv">Table inventory</a> · <a href="earlier/index.html">Earlier review</a> · <a href="SHA256SUMS">Checksums</a></p>
+</details>
+<footer class="note">Intervals condition on the trained forecasts and reference banks. Reusing participants and screens during development makes the comparisons dependent. These historical gains require a fresh test before any claim of replication.</footer>
+</main>
+</html>

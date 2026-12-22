@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "registered_utc": "2026-11-17T13:33:59.808203+00:00",
+  "input_sha256": {
+    "src/vhcell/isosplicer_gtf.py": "190391e0a8a4f1c2d450f59c3028a63896c7c5f69fc74e4e3c6b3b40194b1074",
+    "tests/test_isosplicer_gtf.py": "220e394639bf420b9bb79007cc74a14c750a40a700d13b2f2720bce135018c9d",
+    "models/isosplicer_gtf_stream_protocol_v2.json": "95655b280a402df3a86072e89a606e1d17f00b6f9b012179b29484f1140dbf65",
+    "runs/isosplicer_gtf_stream_v2/failure.json": "a2158b978fc9f5a7e8a0944a37c6bbc476758fd4a7a0aa02b16e79879372ecc3",
+    "results/isosplicer_gtf_saved_failure_independent_review_v2.json": "75f3934b0756531f0b780055d993710768f18ae6f9f08cdcce24930439b5a897",
+    "results/resource_budget_phase_v4.json": "ae60cddd74f01eff9e15a57dfd382d2a8f022bece7686d2fcb6264020f2c1e73",
+    "scripts/diagnose_isosplicer_gtf_prefix.py": "3e457e9975e3d14bbacc0686aee68f6cf558e9aa71d8ffe4932cb4e115bce491",
+    "tests/test_isosplicer_gtf_diagnostic.py": "5d274f334fe9edd28e4e95f3a2d3560f173d1c89e84e9769837f4b348c89948b",
+    "scripts/run_python.py": "a312ad7d1c7007674ed77b3566881ad4ece5d87fc52a43ceec45ea78bc037372",
+    "src/vhcell/__init__.py": "93c4b2327038a02172fa979c295876e569b4768899f899f4a4c99a8db99b8c6e"
+  },
+  "authorization_basis": "Explicit root instruction: one bounded input diagnostic without another checkpoint; old reviews are provenance, not approval of a reconstruction retry.",
+  "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.38_GRCh38.p12/GCF_000001405.38_GRCh38.p12_genomic.gtf.gz",
+  "maximum_compressed_bytes": 4194304,
+  "maximum_inflated_bytes": 134217728,
+  "block_and_line_bytes": 65536,
+  "maximum_durable_job_bytes": 98304,
+  "maximum_row_bytes": 65536,
+  "wall_seconds": 60,
+  "RAM_bytes": 268435456,
+  "CPU_affinity_count": 1,
+  "source_is_not_whole_file_authenticated": true,
+  "no_gene_fixture_workbook_model_or_fix": true,
+  "preparation_resources": {
+    "project_path_visible_bytes": 1060663945,
+    "filesystem_free_bytes": 1873018880
+  }
+}

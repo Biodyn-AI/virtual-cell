@@ -1,0 +1,49 @@
+{
+  "schema": "vhcell.mtor_source_acquisition_plan.v1",
+  "status": "DRAFT",
+  "sources": [
+    {
+      "filename": "BIOMD0000000580_url.xml",
+      "bytes": 124737,
+      "sha256": "ea8644c74f15bc5f0898d65c0d1bef000b38b2e38f28f8e732aeeadc8eeaf79a",
+      "url": "https://www.biomodels.org/model/download/BIOMD0000000580?filename=BIOMD0000000580_url.xml"
+    },
+    {
+      "filename": "curation_notes.txt",
+      "bytes": 272,
+      "sha256": "843cd5eaa53a56534bf14455e1802026b62a791c26ba522dc83561a0f986a45a",
+      "url": "https://www.biomodels.org/model/download/BIOMD0000000580?filename=curation_notes.txt"
+    }
+  ],
+  "cache": "/home/ubuntu/.cache/vhcell-mtor-source-v1",
+  "registry_version_path": "working/aaa/MODEL1506230002/3/",
+  "license": "CC0",
+  "input_sha256": {
+    "scripts/acquire_mtor_source_v1.py": "63ce3fcf896043a89915ff74c7250d8398dfcc30e404af558f9432a590cb9154",
+    "tests/test_mtor_source_acquisition.py": "35cd2d16033b60894a021346ac299db94b3fab18ea0d18c5657c9566b765a083",
+    "docs/MTOR_SOURCE_ACQUISITION_PLAN.md": "d47244deabb3ecbe94349945a35f2cff50d2ad42bb356651c1e64d59a6e4a5de",
+    "docs/AMPK_FEEDBACK_MODEL_CANDIDATES.md": "09baa1a01dc0fce3a9d17289a42cb8bb47945b4e20ae4a63d5afccadc718d191",
+    "results/ampk_feedback_model_candidates_v1.json": "25499354e491b06e274ba2fe1ef86bbb426be79f05f8b8e2152add5a861a3db7"
+  },
+  "limits": {
+    "network_application_body_cap": 196608,
+    "planned_body_read_bound": 125011,
+    "private_logical_and_allocated_cap": 2097152,
+    "complete_new_phase_durable_cap": 32768,
+    "compact_result_cap": 8192,
+    "rootfs_free_floor": 1073741824,
+    "project_cap": 1073741824,
+    "future_rootfs_and_project_reserve": 3145728,
+    "cpu_affinity": [
+      0
+    ],
+    "external_wall_seconds": 90,
+    "external_kill_grace_seconds": 5,
+    "http_timeout_seconds": 20
+  },
+  "redirects": "reject all; never drain response bodies",
+  "fresh_result": "results/mtor_source_acquisition_v1.json",
+  "model_imports_or_calls": false,
+  "automatic_retry": false,
+  "authorization": "Root review required before status-only freeze and once acquisition; no acquisition performed by this draft."
+}

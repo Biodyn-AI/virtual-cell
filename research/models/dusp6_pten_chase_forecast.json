@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-19T10:50:20.118410+00:00",
+  "status": "DUSP6 chase rows seen; PTEN chase rows unseen",
+  "native_xml_sha256": "b06c0bf5b36af735607a6841de0bd7cfd7a9767380d0d6fed31f33aa2ef8ef6c",
+  "equations": {"vTCd92": "k2953*m_DUSP6*Cytoplasm", "vTCd102": "k2963*m_PTEN*Cytoplasm"},
+  "loss_per_source_second": {"DUSP6": 0.001333386, "PTEN": 0.0000162},
+  "hypothesis": "A closed cohort of mature labeled RNA in each native pool decays at the native first-order rate. One source second maps to one physical second.",
+  "hours": [0, 2, 6],
+  "predicted_ratio_relative_to_zero": [1, 0.000076078930301961, 4.403451252024207e-13],
+  "files_by_time_then_replicate": ["ENCFF865LTA", "ENCFF876RHK", "ENCFF266LDC", "ENCFF817WBI", "ENCFF742EGR", "ENCFF730CFV"],
+  "readout": "Within each library divide exon_sense RPKM of ENSG00000139318/DUSP6 by ENSG00000171862/PTEN. Divide each time's arithmetic mean of these ratios by its time-zero mean. Also report replicate-number-matched descriptive ratios.",
+  "interpretation": "Gene-specific detection efficiencies must remain constant. Exonic reads may include precursors. Matched replicate numbers do not establish longitudinal pairing. Unknown locus mapping or readthrough limits conclusions to gene-assigned signal. Require positive denominators. No fit or inference of absolute half-life."
+}

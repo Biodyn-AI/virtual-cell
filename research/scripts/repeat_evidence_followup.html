@@ -1,0 +1,63 @@
+<main>
+<header>Human virtual cell · Results available through study 377 · 17 December 2026</header>
+<h1>Which predictions held up across laboratories?</h1>
+<p class="lead">One frozen predictor beat the public and conventional panel at both sites. It lost to the full field at both. None of the four original tasks has demonstrated a repeatable advantage over the strongest tested alternative.</p>
+<p class="note">Positive values favor the nominated model. Dots show percentage reductions in prediction error. Lines show 97.5% paired intervals, with the strongest eligible rival selected again in every draw for field comparisons. Each plot has its own scale. Many rivals share components.</p>
+<section>
+<header>Two held acquisitions · Study 333</header>
+<h2>Six protein ranks from six visible markers</h2>
+<p>Forecasts were frozen before scoring 33,024 cells from 43 people. All competitors had the same opportunity to use 128 fully measured examples per person from the receiving laboratory. The full panel had 112,302 alternatives. The public and conventional panel included 2,852 individual estimates and combinations. Training history and computation differed.</p>
+@@replication@@
+<p class="note">This evaluates simultaneous measurements in retained cells. It cannot establish how a cell would respond to a treatment.</p>
+<a href="earlier/index.html">Read the earlier review and open the two acquisition reports</a>
+</section>
+@@original@@
+<section>
+<header>Historical development · Study 376</header>
+<h2>What happens with five visible proteins?</h2>
+<p>The new model used errors observed while withholding groups of reference cells. Among 140 people in six earlier cohorts, the strongest of 4,347 alternatives won in all six. This task uses a different set of inputs from the two held acquisitions.</p>
+@@full@@
+<p class="note">The additional public models in study 366 were pending at this cutoff. Two further acquisitions passed initial technical checks in study 364. Their target values were reserved.</p>
+</section>
+<details>
+<summary>Did the reference errors contribute?</summary>
+<p>Against the 3,291 earlier entries the new model won in four cohorts. Three lower bounds exceeded zero.</p>
+@@earlier@@
+<p>Removing the measured errors while keeping the rest of the model isolates their contribution. Adding them improved Berlin, Melbourne and CAVA clearly. These are small gains on previously assessed data.</p>
+@@ablation@@
+</details>
+<section>
+<header>Historical development · Study 361</header>
+<h2>Seven protein distributions from 20 markers</h2>
+<p>The calibrated forest lost to the strongest model combination at all four sites. The control with stronger smoothing was the best individual method in all four cohorts.</p>
+@@distribution@@
+</section>
+<details>
+<summary>How did this compare with the previous field?</summary>
+<p>The forest beat the study 356 field in three cohorts. Adding the new controls and their mixtures changed the conclusion.</p>
+@@previous@@
+</details>
+<section>
+<header>Other historical predictions · Studies 358, 359, 371 and 374</header>
+<h2>Growth under drug combinations</h2>
+<p>Training on additional examples with only one receiving line per drug pair did not improve the overall forecast. Intervals use the date-based analysis.</p>
+@@growth@@
+<h2>Citrate isotope fractions</h2>
+<p>Sharing precursor information within donors left the largest relative loss in the Michigan brain cohort.</p>
+@@citrate@@
+<h2>Division from shortened cell tracks</h2>
+<p>The model inferred cell age from movement. Clemson was evaluated at two magnifications. These are two panels from one laboratory. The plot uses 97.5% for comparison with the other plots. The primary division assessment used 99.375% limits, available in the study tables.</p>
+@@division@@
+<h2>Missing middle response on a dose curve</h2>
+<p>Allowing for assay reporting limits improved on the previous nominee. Stronger alternatives still won. The Helsinki sensitivity analysis removes two flagged rows and reuses the same screen.</p>
+@@dose@@
+</section>
+<details>
+<summary>Study tables and uncertainty</summary>
+<p>Each link names the contents and gives the row count for a table. The inventory includes development controls, diagnostic tests and the available results of studies 352–377. The earlier review retains tables through study 351.</p>
+<ul>@@tables@@</ul>
+<p><a href="tables/index.csv">Table inventory</a> · <a href="earlier/index.html">Earlier review</a> · <a href="SHA256SUMS">Checksums</a></p>
+</details>
+<footer class="note">Intervals condition on the trained forecasts and reference banks. Reusing participants and screens during development makes the comparisons dependent. These historical gains require a fresh test before any claim of replication.</footer>
+</main>
+</html>

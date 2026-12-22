@@ -1,0 +1,977 @@
+{
+  "schema": "vhcell.pylm_mixed_hdf5_preparation.v2",
+  "status": "DRAFT_ROOT_PEER_REVIEW_REQUIRED",
+  "action": "unchanged_pylm_mixed_hdf5_toy",
+  "native_import_or_file_IO_authorized": false,
+  "candidate_commit": "bc58524c2d76c1b84313672b72b140f7f40b7819",
+  "input_SHA256": {
+    "scripts/reproduce_lm_pylm_compat_v2.py": "6d0cd57e4b02e230e0f5129f414210d053a5c9cceb9102a27ace304f90e8cc67",
+    "tests/test_lm_pylm_compat_v2.py": "d857dd3b71302d79a97a7ca9e6c41a0202490db2dc8e59ae6df217682c7f8755",
+    "scripts/run_lm_pylm_compat_v2.sh": "a43a0d091f71f17696bf02c99bcf8e574f4eee0ffb5099e4c60dcf03770fbbea",
+    "scripts/observe_lm_mappings_v2.py": "e34eece3b9974b34330dd9b1437229d8cb5780b580dab4f9af40231176138242",
+    "tests/test_lm_mapping_observer.py": "c5863dee3472452dbfc3b141e4294b16a521b5eaff68bd37ab9c63e550e571af",
+    "scripts/diagnose_tqdm_mapping_v1.py": "bd9cbd1c7fd49bf28097098be16dd6cdbe064e1c7b665274bee4f75e7f611c3d",
+    "scripts/diagnose_tqdm_mapping_v2.py": "330c8278748b52e75c17ac0e37799626cd00607cc6f0d5d44cb51e45240db4ea",
+    "results/tqdm_deleted_mapping_diagnostic_v2.json": "8fc01b83fbd393fe18bf01be613526d3188ceccb97cdfa74a7b5b35d7e8158c1",
+    "results/tqdm_deleted_mapping_diagnostic_failure_v1.json": "972965f1760075b9a633a56a93c0bb7330d138858c1bc65d88711e67a80e1fa2",
+    "results/isosplicer_lm_pylm_compat_v1.json": "16c96c62f690605fb950cf0275b4eada995a3600c2d89e65546eb4d1ac44c1af",
+    "results/isosplicer_lm_pylm_compat_v1_exit.json": "a7ce4e65017db124f0d3b8019b49ab60cdca8e5ac0db768b1797e3c3e9614033",
+    "results/isosplicer_lm_pylm_compat_partial_saved_review_v1.json": "a0b3753d920698b62110a8593b5ad5335e646a8de8fa81e23ea3c7e01f47e9b9",
+    "results/isosplicer_lm_pylm_compat_preservation_v1.json": "e8907a6332c97436f68679de73baba33faf5471fc75c8834b585d550687c753f",
+    "models/isosplicer_lm_pylm_compat_protocol_v1.json": "7c0a3495b239069d8dd2fcf50e9ddc9cda23ec6d57686a04fac431e8da463b88",
+    "results/isosplicer_lm_direct_import_identity_v1.json": "494c16639ad111a64616f454bb580f89af394df708bfc1581e888b3a4054b6e9",
+    "results/isosplicer_lm_binding_validation_v1.json": "3f4903ee2822a07c205349edcf6a806970b8e6573349ed8b051490f684af1a1f",
+    "results/isosplicer_lm_binding_saved_independent_review_v1.json": "e3a81649f7819d55d16fb1fedea569f9efb032fc0698c1f17fffc0ca50f62437",
+    "models/isosplicer_lm_binding_validation_protocol_v1.json": "aa1db7b140bc35411ad5be1a379e311b3696f249920c38baa15d4e6d5277a9dc",
+    "models/isosplicer_lm_payload_stage_protocol_v1.json": "01aebcdb2f934ad91c3696013880b2a98837f3726dedc4c01f34f965346ee336",
+    "results/isosplicer_lm_conformance_readback_v1.json": "c42129023664846443b9d54c0195bc7925b95c344098c5271ccf520da12ad932",
+    "results/isosplicer_lm_conformance_readback_saved_independent_review_v1.json": "3cb6bdf1019d285e1cb4d09d252589d9a279c6ae96c35abf8e6b0e1325dbdfc3",
+    "results/isosplicer_lm_source_stage_v1.json": "d024e392bf52632c559662abcb1cc7ff1d9d3dc13d16ea32213aa05325a0ccd5",
+    "results/isosplicer_lm_selected_source_manifest_v1.json": "6eab8140b0d483d0018a394dd48bec44a111066e32829eeb1f5b576b3abcc37f",
+    "results/isosplicer_lm_selected_source_manifest_amendment_v2.json": "e9b6cafac23a1d6e17e203ea16db9bf2cbcd8499574f91579b5188926b742bd2",
+    "results/isosplicer_lm_payload_stage_v1.json": "c4ea795702157a38c07fd5e84544e45a2a25e583ff3106924616619a7fcaa00c",
+    "results/isosplicer_lm_payload_saved_independent_review_v1.json": "de30f078792bd2d95055e56a09141e55617616a50ea18d89c1b063742afdbdfe",
+    "scripts/supervise_lm_payloads.py": "2aea1271da05b53ce41f650bdd119052041448466da5b7238a1488868e96009d",
+    "scripts/probe_lm_direct_import.py": "80a8105d45fb01e3e62112f117a652ee2d8ca2a5274810144de07d29a7d41fb6",
+    "scripts/reproduce_lm_conformance.py": "a6ff7ec2eaa035103d9f6de24d366657af836fadb6a2d3325596c2a9358a84af",
+    "scripts/plan_lm_conformance.py": "fea7d3b86ff11a5881252a6c04d8d8b37362c90a2e2a6002a19f32a80d528864",
+    "scripts/read_lm_conformance_saved.py": "57db2943429fdb4881b6ce6433c5b926fbb94fde2fb5a83ab6c9000ff9dc57d5",
+    "results/resource_budget_phase_v4.json": "ae60cddd74f01eff9e15a57dfd382d2a8f022bece7686d2fcb6264020f2c1e73",
+    "artifacts/tools/hdf5_reader_v1/installation_receipt.json": "b682e1648bd27b964c9e4139110068c0add63e00fcafce3660f05b4376c0b12c",
+    "artifacts/tools/hdf5_reader_v1/reader_validation.json": "f4be1bac40eb00d6b472024686e80c7c1a1d84bcede280d8a58f48e8b634f1f8"
+  },
+  "actual_runtime_files": {
+    "/home/ubuntu/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11": {
+      "bytes": 21609352,
+      "SHA256": "6759dcc6aa5a3fe3377349092f92f6700f1f79017294c1d0085009eb8802cb1e"
+    },
+    "/home/ubuntu/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/libpython3.11.so.1.0": {
+      "bytes": 21648800,
+      "SHA256": "bea802252a8bcaad63bc3a15c0606760dc26f52c6ad0f0bad059ce25c2c50aec"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy.libs/libgfortran-040039e1-0352e75f.so.5.0.0": {
+      "bytes": 2833617,
+      "SHA256": "c6090048eccc763522c12ef016f81da6b627cb3a044f55cf0479a839c41c0980"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy.libs/libquadmath-96973f99-934c22de.so.0.0.0": {
+      "bytes": 250985,
+      "SHA256": "6ed5137f412781ad7863439fb543613f620b43c32b63292a0029246162f5bbc6"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so": {
+      "bytes": 25409073,
+      "SHA256": "05c9f9eb89ee68a4b9d673184fa91c99587e736392c0c2d49180a8aa5303d080"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 10407681,
+      "SHA256": "1535fbed1e9ac6b717e72ad9bd5c20b9f0536a21084fcadc40c00255a8f35d1d"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy/linalg/_umath_linalg.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 231785,
+      "SHA256": "ff1141bebaf0b681b329dfdab7153a78eb2b7c12e54e365ed70d385c495ec792"
+    },
+    "/run/user/1000/vhcell-lm-build-m0nlr605/build/_pythonlm.so": {
+      "bytes": 1691232,
+      "SHA256": "8a5b3304c05941f5dd1ea563d588513bd71a10725833051a7ccb72ce4b771aee"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libaec.so.0.1.2": {
+      "bytes": 34808,
+      "SHA256": "4fd52145f7a3f0648b3f5a9527bc3143f96e47768bb68acd62bd12399871ddcc"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libhdf5_serial.so.103.4.0": {
+      "bytes": 3613632,
+      "SHA256": "aa9c9c402261b73469d0b79fe0d585537bdea8d4b5dab872fab613640277db0e"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libhdf5_serial_hl.so.100.1.7": {
+      "bytes": 142800,
+      "SHA256": "f7612eea5f3df4d0fb7b7d8d0840b79ee25958e00da8d4934fe869ae36431a2b"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libprotobuf.so.32.0.12": {
+      "bytes": 3056272,
+      "SHA256": "53a2a625a30418d6ea84438b04c9196214dec51a30476596ee9be45ccadb0404"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libsz.so.2.0.1": {
+      "bytes": 14256,
+      "SHA256": "e73fa40252e84d38d64f9b3268ae6679530a777a55d6478d6b24de176d845c4b"
+    },
+    "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2": {
+      "bytes": 236616,
+      "SHA256": "5fc0940888e9d2e1a00e66d6b1a559c36364ee867683652e1074fa576952cc3f"
+    },
+    "/usr/lib/x86_64-linux-gnu/libbrotlicommon.so.1.1.0": {
+      "bytes": 141640,
+      "SHA256": "f8cd338ec62f719333abd5cba29a6e0bdb4597dfdffed000ffb868b47e02f2e9"
+    },
+    "/usr/lib/x86_64-linux-gnu/libbrotlidec.so.1.1.0": {
+      "bytes": 51512,
+      "SHA256": "d5060475e7259904af3600d01e809710305b296441815bcaa540119a66530a70"
+    },
+    "/usr/lib/x86_64-linux-gnu/libc.so.6": {
+      "bytes": 2129424,
+      "SHA256": "755a371e86cc9f564ab54f66140747700fb0a103f698f659f2060f707897e09a"
+    },
+    "/usr/lib/x86_64-linux-gnu/libcom_err.so.2.1": {
+      "bytes": 18504,
+      "SHA256": "022943b3b11c860b049bce41342f1c2594941b7b401d95dfdf235521099fee08"
+    },
+    "/usr/lib/x86_64-linux-gnu/libcrypto.so.3": {
+      "bytes": 5309400,
+      "SHA256": "6866ed711dab8927e1bf82bf1cd30e828bdfc34f3cc1e83b1c9eb01ce6c37d9a"
+    },
+    "/usr/lib/x86_64-linux-gnu/libcurl.so.4.8.0": {
+      "bytes": 786336,
+      "SHA256": "3e51df20a6b52879ee83a207115a9bc6891092741ce2f5ec791606e6caf859fa"
+    },
+    "/usr/lib/x86_64-linux-gnu/libdl.so.2": {
+      "bytes": 14408,
+      "SHA256": "4dbcca3c01ca84d092b5b7b2610f5835b55fc70a0288dd9d766b40ac9386e2d9"
+    },
+    "/usr/lib/x86_64-linux-gnu/libffi.so.8.1.4": {
+      "bytes": 47672,
+      "SHA256": "00f593fe192f2851b8ce23b25cec2488d769beb5a8f63e8c9e563071e1075153"
+    },
+    "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1": {
+      "bytes": 183024,
+      "SHA256": "d93224d2b0dab4247598be683adca02f5cf00586f99c187579cd7e92058fb7cb"
+    },
+    "/usr/lib/x86_64-linux-gnu/libgmp.so.10.5.0": {
+      "bytes": 534896,
+      "SHA256": "0ccdfb6d6f5c039465f6d002cf7e4c072d48ac6a2cffc8dd6c748dec31592804"
+    },
+    "/usr/lib/x86_64-linux-gnu/libgnutls.so.30.37.1": {
+      "bytes": 2065824,
+      "SHA256": "ddbae2995750875c07bc218d12a062d73f8250678f54dedda7e9be5068781c98"
+    },
+    "/usr/lib/x86_64-linux-gnu/libgssapi_krb5.so.2.2": {
+      "bytes": 338696,
+      "SHA256": "8d0b00978cde2a5a9ec76bee1e16a80efd502bc4db8647174a00a61c9d90f989"
+    },
+    "/usr/lib/x86_64-linux-gnu/libhogweed.so.6.8": {
+      "bytes": 288920,
+      "SHA256": "c3c606139d4f7776efa4dbd4a6b62e30c916b07a0cafd8c3ef173d6f093607e3"
+    },
+    "/usr/lib/x86_64-linux-gnu/libidn2.so.0.4.0": {
+      "bytes": 133192,
+      "SHA256": "6e632fd9a3125db60bbc623719bbc17b0470330321c5b1c57f1ff7190e5551ad"
+    },
+    "/usr/lib/x86_64-linux-gnu/libk5crypto.so.3.1": {
+      "bytes": 178648,
+      "SHA256": "dd8b93b95adf53a638772061dbe81dc0252d2d8857ae1df774aed78c6a79e0c0"
+    },
+    "/usr/lib/x86_64-linux-gnu/libkeyutils.so.1.10": {
+      "bytes": 22600,
+      "SHA256": "f48214417757f18793ed6e180cc14ee1d6f04252a518fc7270e8ca1d0b4260fe"
+    },
+    "/usr/lib/x86_64-linux-gnu/libkrb5.so.3.3": {
+      "bytes": 823488,
+      "SHA256": "8cd11f2aa69efdac7c040a2794f8bf1a737405abff53908b737c721d1c4ba65d"
+    },
+    "/usr/lib/x86_64-linux-gnu/libkrb5support.so.0.1": {
+      "bytes": 47904,
+      "SHA256": "8253bcdf7f39fcf8f25e797757808e671d777efc00b0cd1fbbcd9da61b0e98f7"
+    },
+    "/usr/lib/x86_64-linux-gnu/liblber.so.2.0.200": {
+      "bytes": 59888,
+      "SHA256": "ddf14275b1fb70ba06510094071adcc1462e675f15ae6cdcadbf40c1dabe5a03"
+    },
+    "/usr/lib/x86_64-linux-gnu/libldap.so.2.0.200": {
+      "bytes": 372400,
+      "SHA256": "a9829b999c95452eb0a34cc7b5349427b76dbf3e5d5c8672a5ca69e454c1b151"
+    },
+    "/usr/lib/x86_64-linux-gnu/libm.so.6": {
+      "bytes": 952616,
+      "SHA256": "5dcc4d25466e29ca390ed6fabb371c69b65dff6fa4e91c34561057a020d6994a"
+    },
+    "/usr/lib/x86_64-linux-gnu/libnettle.so.8.8": {
+      "bytes": 342280,
+      "SHA256": "a245ed916229583d6fe0b07657b3ed945bc148c28cc08b5266295f620d2b91cc"
+    },
+    "/usr/lib/x86_64-linux-gnu/libnghttp2.so.14.26.0": {
+      "bytes": 170352,
+      "SHA256": "46764ab5b6ca7e353a322054f0bee45d9158a27f3e6a82a2fa4447f2ba9ba268"
+    },
+    "/usr/lib/x86_64-linux-gnu/libp11-kit.so.0.3.1": {
+      "bytes": 1714008,
+      "SHA256": "a59efd4792d3343dedea1d26a28f5597abfe3369082deb504c4802a31b014897"
+    },
+    "/usr/lib/x86_64-linux-gnu/libpsl.so.5.3.4": {
+      "bytes": 75768,
+      "SHA256": "ae6c5a9aecc249fc66e03c16ec6c4385d09d7e12e0ea7694bb831ab4fee8133c"
+    },
+    "/usr/lib/x86_64-linux-gnu/libpthread.so.0": {
+      "bytes": 14408,
+      "SHA256": "cd34f895c9d2aa669d5d2654bed6b71210fc9003c3a1e96bb5311a40feb86039"
+    },
+    "/usr/lib/x86_64-linux-gnu/libresolv.so.2": {
+      "bytes": 64008,
+      "SHA256": "4dcb01645dbeea5d17f28fd96a730430a808d828b3b7d6a097cfbc311501f69f"
+    },
+    "/usr/lib/x86_64-linux-gnu/librt.so.1": {
+      "bytes": 14624,
+      "SHA256": "5a00236da5864e8d1123d74e616713110708d6e3e604188f4f256dab4c6941d4"
+    },
+    "/usr/lib/x86_64-linux-gnu/librtmp.so.1": {
+      "bytes": 121848,
+      "SHA256": "15a2a75e8c437b9c99971b5ee10278ab110beef1a56d1d9e5d6759ea140e98ac"
+    },
+    "/usr/lib/x86_64-linux-gnu/libsasl2.so.2.0.25": {
+      "bytes": 101200,
+      "SHA256": "a0f410ad093236856eee59c4ff2838dc04d932ea0993400f23ed77d67d85af34"
+    },
+    "/usr/lib/x86_64-linux-gnu/libssh.so.4.9.6": {
+      "bytes": 462360,
+      "SHA256": "b82bd54edb908605b8142be1a6d242df65501af0e9bb7581cc36ebf4d8a5ecfd"
+    },
+    "/usr/lib/x86_64-linux-gnu/libssl.so.3": {
+      "bytes": 696512,
+      "SHA256": "a40e7b67489bbd257e432c700ff8f6a1ad796425b5eccecdc2930127fdd86624"
+    },
+    "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33": {
+      "bytes": 2592224,
+      "SHA256": "1fd75fe70354a416d75aef22bcae68c47bd25d20e2d0568c30b1a9838cf62f11"
+    },
+    "/usr/lib/x86_64-linux-gnu/libtasn1.so.6.6.3": {
+      "bytes": 88216,
+      "SHA256": "59994414d0cdec4f678ef91eaaafc44b26b00bca507e4cc7978caaf79f584173"
+    },
+    "/usr/lib/x86_64-linux-gnu/libunistring.so.5.0.0": {
+      "bytes": 1755312,
+      "SHA256": "7bcf825cd449892db5105ad2aed91dcf94a27b796426600c765720c584c54dd1"
+    },
+    "/usr/lib/x86_64-linux-gnu/libutil.so.1": {
+      "bytes": 14408,
+      "SHA256": "0cf9051e58789348d681a984d8e6d96334610093289b783539764a3d611921d3"
+    },
+    "/usr/lib/x86_64-linux-gnu/libz.so.1.3": {
+      "bytes": 113000,
+      "SHA256": "f61677c7bdb7c2aa2a243ea781bfd16afcb361cede7b4ef76127a9d8eb9a5242"
+    },
+    "/usr/lib/x86_64-linux-gnu/libzstd.so.1.5.5": {
+      "bytes": 755864,
+      "SHA256": "0a2128bc10841fb29e76d08d945864dfb0b6a66da5df6df5d8299197439e54bb"
+    },
+    "/run/user/1000/vhcell-lm-build-m0nlr605/build/lm.py": {
+      "bytes": 80976,
+      "SHA256": "532262c90a10213273ee92de01a60bd6e0e2fa5dc200b77f01136848c60521d4"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/.lock": {
+      "bytes": 0,
+      "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info/direct_url.json": {
+      "bytes": 147,
+      "SHA256": "3583ef6e0254b5d69855f75890401e2518cb7bf62c7b810ffa30b3cecf02cff6"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info/METADATA": {
+      "bytes": 3007,
+      "SHA256": "e461fcf7eb9fee6242205f9225cc178455a0212d1c0cb8f997f7eebf8cd9695e"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info/RECORD": {
+      "bytes": 9615,
+      "SHA256": "a14294411935e583bf570c02caad3222d8a053e3d03a009605fbae11f5f7f188"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info/INSTALLER": {
+      "bytes": 2,
+      "SHA256": "e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info/top_level.txt": {
+      "bytes": 5,
+      "SHA256": "7ceec1b1a6b4177371e9d8c4ac209b4b0e3e13bac114c5ab0554c62c433150c8"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info/WHEEL": {
+      "bytes": 113,
+      "SHA256": "3a9d906aa954ef57cd4813f69c8963116cd45b1454040b8af92a92e017f37255"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info/REQUESTED": {
+      "bytes": 0,
+      "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info/uv_cache.json": {
+      "bytes": 126,
+      "SHA256": "c03174a62781a74a9770f5cca5e3472a2808650ca670ce2530babf18d392b92c"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info/licenses/LICENSE": {
+      "bytes": 1520,
+      "SHA256": "e574b296655cfb0ca5180ec6eee3c95d122b0906736d3ca7e3ce19e0f297f0c9"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info/licenses/lzf/LICENSE.txt": {
+      "bytes": 1556,
+      "SHA256": "a8f8c54abc00d1acd157401557b3ec6f500ac76a5efd17a0eaa644e2d32e6beb"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info/licenses/licenses/python.txt": {
+      "bytes": 2503,
+      "SHA256": "8484e705c99c7f5dbf157723b4e3cd1daff9cfe41c740b572555878f05858984"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info/licenses/licenses/hdf5.txt": {
+      "bytes": 3766,
+      "SHA256": "2b82fef8ed8a020ba656ce2db2505ed858939cb7c3b6f7df084bd83032d77bc7"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info/licenses/licenses/license.txt": {
+      "bytes": 1739,
+      "SHA256": "facf43e03193cf4cf8d8bcdd67ce04fc61ef6948dd06672a4e5da579e64a3948"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info/licenses/licenses/pytables.txt": {
+      "bytes": 1640,
+      "SHA256": "9a2d5d6e815638c6a3c1130f66be7ccff09e84c0e821e573f2add69d44622414"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info/licenses/licenses/stdint.txt": {
+      "bytes": 1394,
+      "SHA256": "1d4c0ba65d4daa23ef8d6c0571ebe96b30abaebda29c26d66ce13540d4f12b28"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py.libs/libhdf5_hl-69da89c9.so.320.0.0": {
+      "bytes": 198665,
+      "SHA256": "c42fb5846fa65835756661844c59a60dde848212f4b35e04bae1d9fb177536f9"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py.libs/libhdf5-9e18f0c6.so.320.0.0": {
+      "bytes": 6132905,
+      "SHA256": "1f63f3c02f02dcd702fce63a0f6dc6786430bf1b989926c6850d2026b2c8b424"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py.libs/libaec-a27cf049.so.0.1.4": {
+      "bytes": 50545,
+      "SHA256": "9a7239926b162e0dbe41a1fc0181e55ecd29d5dbfa56ffde42bec8ad4b4f2db6"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py.libs/libsz-c6be10dd.so.2.0.1": {
+      "bytes": 54057,
+      "SHA256": "a4a964d66f834b7787c9697de019565333ecd190ad19579ea1805056f9bc7d56"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_proxy.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 142321,
+      "SHA256": "beacc63a9cf71677be5b32039180c3f3b85834bd58d61d4b5f65730d1d19092f"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5l.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 274001,
+      "SHA256": "dc12afae158a10a97fa531a16f7fb5717a6a45520dcbf640a33143659735c69d"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5p.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 885185,
+      "SHA256": "73ec8f5927384f34fc3b7c17216e2fb18ce7beef2b06de580ebdad4a1079dbd1"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_npystrings.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 154849,
+      "SHA256": "1aa9406388541bba61851cdbd2d0bd01f761ae67be3f2e194ab7de6565b6f4e5"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5a.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 319121,
+      "SHA256": "097001f03bd737db7cf2809105c857554edae370e9f5625643753a94d4efb755"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5t.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 919425,
+      "SHA256": "44456e3f7a53501586a768a126495b3e8e4b280b20cee54b43f64174b9f88dc6"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/ipy_completer.py": {
+      "bytes": 3733,
+      "SHA256": "74629834adc2137da3c1156b05e52cb1d5d1a1cbb8e559eb03772f2d1a7ed84d"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5z.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 171313,
+      "SHA256": "a50878304faa84028c856d4210252793a7cb96bf522c94001f2794759bf8c059"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5s.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 319049,
+      "SHA256": "dda50ef40efb10042356657989c3937973bafef2891599600c76a29608f21d7b"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5d.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 577985,
+      "SHA256": "8471a128c6fc2f46512d6e75461ba4075ae440b224124783f3e5b92afaab652c"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_conv.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 459673,
+      "SHA256": "f3a7f5f06320b5a6b1e1d7e2f195ce6838848fae7b749381ec999a4b347574c4"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/defs.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 512497,
+      "SHA256": "8d179923a1d52bd85747c4f18aa62ac14a287e2b26d5b7427cf45bc8861c1c83"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5py_warnings.py": {
+      "bytes": 523,
+      "SHA256": "6cd3eeef058fb75c4b559541fa5a72708a0cbb1d6470d7da29fe0d13bf1d2bdd"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_errors.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 159673,
+      "SHA256": "d5c283db60f6b29303056b246afcf6fd174ad67ab48c4b4108778064d9ff1d67"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/utils.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 175529,
+      "SHA256": "7b6e2ec440f708b5b562bad1f8cdc2c2f73ead2bfd9ae056bb18177eafdf08a9"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5i.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 175457,
+      "SHA256": "3427b5356d5a9a52a33991652aed3d86517f4c11a8b3096b2039e151bddca07b"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5g.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 381033,
+      "SHA256": "edba6114977395fa928c0846c9c338dc3b93f453ce881c312d35759fc74aa467"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5pl.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 162889,
+      "SHA256": "2c1153284f912f4619496f3da465db90ece4571ba2b2167595f09c03d9101bae"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5ac.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 216257,
+      "SHA256": "c5e70d9569bdb88c7fd961a18341309d86c3a12891fcb6b7220dbee310e972f8"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5r.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 200169,
+      "SHA256": "125b971a5becdfacbf39e4f9fae8e2d6b95e6d2fa58f484473689b67cad1a021"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5f.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 352025,
+      "SHA256": "6ca759303682f36aedf9ed04aa0700f618cb69ac75f236430a5bc892b414fdb2"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5ds.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 224825,
+      "SHA256": "72d70c624b3b94e17357cc0a01c1d6920a64f9c11b75c4ca5906e9749579af8f"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5o.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 343609,
+      "SHA256": "e5b13943bcf682b1d9cab23dfcb7a625597de45d5c7b35b5c59663adc126812d"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_objects.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 360785,
+      "SHA256": "2efdbdb34464a8d3e7f839bc7dd651826670027e421326958a1a7f1ecf21590f"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/version.py": {
+      "bytes": 1911,
+      "SHA256": "b91e04c9e3acb05cde04227417fd7a95a5f73e57ade43c7b8974d24cc349e9fc"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 257665,
+      "SHA256": "83fbb3cb960acb374f48bd8464bad5f9fde86e25a271ea9ac4bf597362361efc"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_selector.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 364945,
+      "SHA256": "3ed624563eac58c12e4ad3cd17e3db3e17da3cc1d6794cd06cf3558e59c467c0"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/h5fd.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 364857,
+      "SHA256": "cf0a3be1d9cdb08bf433fdee099fa781d9f2d4685180586c09ef6a98a30e167f"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/__init__.py": {
+      "bytes": 3705,
+      "SHA256": "d4a46803087247cef67ee34a4d98d797be2f55b1f9230bc5f8a1fa358f8d1b87"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_h5t.py": {
+      "bytes": 6595,
+      "SHA256": "123617425ef4ac96947c4f4d3989d68d396d3f4834d886065a99aad6e310b31f"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_attrs_data.py": {
+      "bytes": 10154,
+      "SHA256": "84bb6d21110d369a4c018ef31951e2ba5cb540e839e209dd93d380ddf16ec48f"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_native_complex.py": {
+      "bytes": 5684,
+      "SHA256": "4a88370e6d1348714463eafcb5dfbd93f6a9145c354ec473b7f040558250bab6"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_group.py": {
+      "bytes": 48757,
+      "SHA256": "6f1d2977ca48ec988a42e204f80459f9c5c678d7d28469fdd8e010565700c7a9"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_errors.py": {
+      "bytes": 2369,
+      "SHA256": "8d15a753137d6f096175c4ab72c80496da356a65473a0e7ae3f4adbc0f567150"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_big_endian_file.py": {
+      "bytes": 1469,
+      "SHA256": "f88630ef3cb26e360818a819bb5cace43ef8babe163077894421d78a88655af4"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_filters.py": {
+      "bytes": 3218,
+      "SHA256": "19e53e591e82ddf6e5a91adf506ee1c4af741372de0cd9fe003c12f4643cab38"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_dimension_scales.py": {
+      "bytes": 8424,
+      "SHA256": "a80fdd9646f95986eacfc7972a9cba83f55c3ac28a6a64fbd6dd35d24247e9bd"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_h5z.py": {
+      "bytes": 1972,
+      "SHA256": "5ae4258dbdc9f4afddbf6f6ccac8e7c1cf659cf794500107ae3171f74072a4e8"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_file.py": {
+      "bytes": 35243,
+      "SHA256": "162990b571fccdb8d57aab4451a040f87b13800dc9cedaeafd7ed2b66499140f"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/common.py": {
+      "bytes": 9278,
+      "SHA256": "62e589e5c6e56a325419b7a32950e5ec2fc55731608d678aaf5a7710804ed2c7"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_attrs.py": {
+      "bytes": 9652,
+      "SHA256": "8eddb0f9b6c880d57e5352c9ef52e6a0df65b6a78fae5980cd864e38ced82dda"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/conftest.py": {
+      "bytes": 545,
+      "SHA256": "f9a17b220d70e32774d18c4e4bd49c078845ba73cb5cf5d4185f2b0cbe375928"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_file2.py": {
+      "bytes": 11160,
+      "SHA256": "4777a850f2be0f0225fdb5375ebd8827988b7446ee50da1cf35dfc9d62745918"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_dtype.py": {
+      "bytes": 20109,
+      "SHA256": "49c4c3f7f3c8df0b1d0677e695b7c7722a0207fa34a248dc730a003502be8424"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_selections.py": {
+      "bytes": 4891,
+      "SHA256": "817600f0e4ad0ebfcbc1419b044c110b5e32451066451c73f87069e9f3b0b859"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_file_alignment.py": {
+      "bytes": 4488,
+      "SHA256": "3aff21862e997dc21ffac9edbfd386050d2493c6806a0f725e3b0dfb203ae242"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_datatype.py": {
+      "bytes": 1091,
+      "SHA256": "1abfb422099e0bb95db79ad0317debe3394fc21513b21ec5aeeeac302463d2f5"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_completions.py": {
+      "bytes": 1894,
+      "SHA256": "e48a0e8feb1d72d5a97ffb215f8b02c1e644120af365132fe0a0da9563ec26d3"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_h5.py": {
+      "bytes": 1216,
+      "SHA256": "165619715c713f590860265d4840b7b11ee8ef674f5988946e1c853b4aef37ef"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_attribute_create.py": {
+      "bytes": 3181,
+      "SHA256": "6165c6cd7e7776bc894f6796fad4973843eaf3456babeb3807d689a55fd68ec8"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_h5f.py": {
+      "bytes": 3929,
+      "SHA256": "78d64071f43602ed56e67c1ec19e850db0342544656394788618d93e28dd1a72"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_dataset_swmr.py": {
+      "bytes": 4060,
+      "SHA256": "73091c5f81b01ae2d70f721196b80f9ecb5b7960943a12570445ad8495926a4c"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_slicing.py": {
+      "bytes": 14158,
+      "SHA256": "aa5e6fb213f2168caabd97ad11103634faaed2d9124d7a94d274ef79a23b9e06"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_file_image.py": {
+      "bytes": 2009,
+      "SHA256": "c3b08e9cd13ef8eff37e624a7400f33634ec269f33502e59e57cd7d29f4e19e6"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_objects.py": {
+      "bytes": 3043,
+      "SHA256": "89afe4c06c96743d1ef1f5ee9c5d8c3f86a9b89def735238f637cabb568f212f"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_h5s.py": {
+      "bytes": 2149,
+      "SHA256": "4c682f59ca8f9812aec8d9c40e6431c0e097aaf5bd523d0a4edf5b559d8818ec"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_npystrings.py": {
+      "bytes": 5846,
+      "SHA256": "230b2c50f30b4c1abb9294d9b94e178fb934413024619fe0a6e0bba375383b98"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_dataset_getitem.py": {
+      "bytes": 21005,
+      "SHA256": "f4894518d16cfa2a0d7bb62c5c156b9193188b46316a0503fe796cedfb485755"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_h5pl.py": {
+      "bytes": 1847,
+      "SHA256": "d8b658e209476bd94c40b5dfb8f145b3f99c7461cc814c698b1290e91c84231f"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_base.py": {
+      "bytes": 3971,
+      "SHA256": "f33928ba484ced7a91d3c96f14717198ffb707944b602697c0426f0ef5ee0e94"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_h5d_direct_chunk.py": {
+      "bytes": 7811,
+      "SHA256": "c431043fe763bc84e430d324dd3ed33c59d9e60e24a6fb215dd22f815275366a"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_h5p.py": {
+      "bytes": 8094,
+      "SHA256": "a963b7bb924e4385e480b9b6b749126608f44600329455a548789afccdabf402"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_dataset.py": {
+      "bytes": 88749,
+      "SHA256": "8a4a6fb1b36748f7bdd5f506dd4aa77ba6dec1fc55007bdac813d6a67d8d0cbc"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_dims_dimensionproxy.py": {
+      "bytes": 591,
+      "SHA256": "3b38690d262329e80abac82a6827317232252ed10bcca9ddce5a5baaaa42bb9e"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_ros3.py": {
+      "bytes": 3378,
+      "SHA256": "d7dc41a772c5d109c5c0a6dcb990c06b6604b7dd21978e3f6c1d90768d85d093"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_h5o.py": {
+      "bytes": 522,
+      "SHA256": "e5ba1be81ae7fa55bec52360492e6b2e2bb02964344b33f869362871c8187c34"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/__init__.py": {
+      "bytes": 613,
+      "SHA256": "a0f4e714669fe7fe3c407cead26a53c25c5b6a006f9ef5375bdb3601645c5855"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_vds/test_lowlevel_vds.py": {
+      "bytes": 11934,
+      "SHA256": "1a9d9d5f9dc4686989e1577b37b2bf7b479f1a492a3e476742d6419a34952ce7"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_vds/test_virtual_source.py": {
+      "bytes": 6055,
+      "SHA256": "78982587d33cf8966c2856ceabffdd2e09e169fb3dd5472e8f1743d4d83aaf20"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_vds/test_highlevel_vds.py": {
+      "bytes": 17852,
+      "SHA256": "a77f2e023049db9daa5e7c2730c78fe0303b597f63fd7569bba7126c146b829c"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/test_vds/__init__.py": {
+      "bytes": 103,
+      "SHA256": "da69c72213807633158c7423069f551432df96d3c4391d366a8675c93254e616"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/data_files/vlen_string_dset.h5": {
+      "bytes": 6304,
+      "SHA256": "900f8baf19d3d8c4d1193ac1ac6019ee7774005e85c030af44e6757b38d29793"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/data_files/vlen_string_s390x.h5": {
+      "bytes": 9008,
+      "SHA256": "ea990c68e0371bafab4966f752fa1355b3b9f64360066f6d9daff8f1b7e74ca5"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/data_files/vlen_string_dset_utc.h5": {
+      "bytes": 169904,
+      "SHA256": "85b728382b833c1da61627b9a334e22822d5c1cb359fe3ba6f25262af4532f63"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/data_files/compound-dtype-complex.h5": {
+      "bytes": 13792,
+      "SHA256": "ebcd9658096064f16e46a2d74b9532c9e6a6ad5b67a827f2fb4f6379f6b05380"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/tests/data_files/__init__.py": {
+      "bytes": 193,
+      "SHA256": "5a0c2f53c6551b4d1937610e3a767b4d8257fcdcc5fc909277b9d210326b6eb1"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_hl/selections.py": {
+      "bytes": 14686,
+      "SHA256": "31384acc1d41e0df71f53e42c1f42f4ea2c25cffc6c06acb3f51dab4d575c818"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_hl/datatype.py": {
+      "bytes": 1548,
+      "SHA256": "fa4221e476bd2b6d552ea22752667a4997576a0d72bf2a37d0ca60b0cdc7d0fd"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_hl/selections2.py": {
+      "bytes": 2723,
+      "SHA256": "3dc2b121b4826232ff42b6de087c3cf8c1d60c1c4e9440c6fd41ef3f8681b8a6"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_hl/vds.py": {
+      "bytes": 9468,
+      "SHA256": "42930bb6e988fee689d4276a317cb1806696debc40ced730488078ac48cb0b75"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_hl/files.py": {
+      "bytes": 25154,
+      "SHA256": "926856d56326dbbf8cd6a698169c05e8d6f54932d40dc9989351b308e0358d36"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_hl/base.py": {
+      "bytes": 15701,
+      "SHA256": "4c6127fb0f70dbdedb210cbef3ef837de31fe6485ecf26ba94ed5babb2612835"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_hl/compat.py": {
+      "bytes": 1523,
+      "SHA256": "517bede3653f3a25c070f72baf517054ffd2703e322fe38d3deadc8f2531e850"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_hl/group.py": {
+      "bytes": 34321,
+      "SHA256": "eaafd02c318e2c7817970d109abe7a5a543c424f6d6f25727800e016eec65fb7"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_hl/attrs.py": {
+      "bytes": 10209,
+      "SHA256": "bfdbfc7c9f406aa1915c10d50e6f3d3db9acffb7aa4505b84dae39954a29d40e"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_hl/dataset.py": {
+      "bytes": 45291,
+      "SHA256": "573abc414eec2c10e033ceaa3f33638f261b0191111ddae493ac91fbb74e6557"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_hl/dims.py": {
+      "bytes": 5109,
+      "SHA256": "adb8d86aff43edd146f939ecfd10ee3f6e01e9bc11f342ceff6776350622861f"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_hl/__init__.py": {
+      "bytes": 457,
+      "SHA256": "47ab22656040a51986ace9318bc90d2b16741dca7632278cfb41015b06e9eef7"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py/_hl/filters.py": {
+      "bytes": 14604,
+      "SHA256": "f1ed34b5a5961f8795f72d07abd08846c08d64ca89c8df71dac5232a46326be6"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/__init__.py": {
+      "bytes": 1572,
+      "SHA256": "f6640d6124aa3fdf496acb9b102d4f3892cc9a1924047e9c259c4f211e46da94"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/__main__.py": {
+      "bytes": 30,
+      "SHA256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/_dist_ver.py": {
+      "bytes": 23,
+      "SHA256": "9b901d608fa307ebfa3f4549ffbd22b07fe9db813348e192c15bee0199a498a6"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/_main.py": {
+      "bytes": 283,
+      "SHA256": "f724af8268bfd92c38080a395035b44367717d3af26e8116187a217c2273d2c0"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/_monitor.py": {
+      "bytes": 3699,
+      "SHA256": "524bbe0cf5a0cc9edd3b908ad3cc4a24af84fc5eaa43e241de4b2e5dccd2611d"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/_tqdm.py": {
+      "bytes": 283,
+      "SHA256": "2df2c2b89e9ba6c568f718a59ad057c849b5bc69d4085ae5896f398f727e9c3e"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/_tqdm_gui.py": {
+      "bytes": 287,
+      "SHA256": "d371dcf0a6b2c49bde89e239fb4fb6346883a4bbf0f6365e9287c9515ec20b09"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/_tqdm_notebook.py": {
+      "bytes": 307,
+      "SHA256": "06e1e22eec6eeae11f64568f256dd13e93dac5a55cb44400de47522520cbd61c"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/_tqdm_pandas.py": {
+      "bytes": 888,
+      "SHA256": "73d8e9b5482280de9ac510e145de1189ff7c4e6c5ea297359c5345848a5b1541"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/_utils.py": {
+      "bytes": 553,
+      "SHA256": "ff813bddb7c38f87f5b37b0ce3634b1cdad90ce9228d9a16abe9fac562e4759f"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/asyncio.py": {
+      "bytes": 2757,
+      "SHA256": "2a9dab4a43517fd291a9adddf58a6079943b2fb1197f62a2e1b49ced43c8ca8a"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/auto.py": {
+      "bytes": 871,
+      "SHA256": "9c365f963ea9db32a48c108d068babae14bcd7361f672d7f750bdb724add5bca"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/autonotebook.py": {
+      "bytes": 956,
+      "SHA256": "61bf45e6e6a204f85f6c30c5a5bb681bc236614c37b9027cf6b5032db7d1eb0b"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/cli.py": {
+      "bytes": 11010,
+      "SHA256": "49b2a537c432676a207a7aadfb04ffa7afecc7638e7428c2ca1a190459e59b22"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/completion.sh": {
+      "bytes": 946,
+      "SHA256": "8fbf4a6d29a9223fc4d758df4df057ac69d44f3297569435bc6550becc83465e"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/dask.py": {
+      "bytes": 1319,
+      "SHA256": "f448b9f1e56a4e8b2c44b8407d6c9414276e5d82a398b9b091a5c8cbe08761fb"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/gui.py": {
+      "bytes": 5479,
+      "SHA256": "493201dcaf220f30e090d52a588a6f708feed0e1ad6c6372e4dc2900b5e17d6b"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/keras.py": {
+      "bytes": 4373,
+      "SHA256": "a29f6c0646faaba73a770db0274483d99c293caef233555b838975422cb7308a"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/notebook.py": {
+      "bytes": 10895,
+      "SHA256": "1ad67721aa4b2f5bfc58d0da4d2bcfc346c9193c9fa7bd557f3e470e7033c753"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/rich.py": {
+      "bytes": 5021,
+      "SHA256": "63230f9041d5c98515511dda74929b557dba89398d2a934c7f70c4aa69be9bad"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/std.py": {
+      "bytes": 57461,
+      "SHA256": "b568f3ebe4026bdd9aa988f3ecf21d90b50201f8b2fa525985e06d672208c8ed"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/tk.py": {
+      "bytes": 6701,
+      "SHA256": "1aed2ec17c0b0863d1187391762dd6bc12c68ac794a7fc715ff87f829f55a4ad"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/tqdm.1": {
+      "bytes": 7889,
+      "SHA256": "6882f250f9364b838f7bfb96cb63f800c8d47f4a10e8f516d272d85c1f815b02"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/utils.py": {
+      "bytes": 11821,
+      "SHA256": "e84d01430dd283bb8658a04cfdc0e7dcfe36b57b30461ce48206e10602c38e5f"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/version.py": {
+      "bytes": 333,
+      "SHA256": "fb5c968dfbb73f47a0855b32b071f4edf6f376200335177346d60fa8e6aa4760"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/contrib/__init__.py": {
+      "bytes": 2494,
+      "SHA256": "3a04b05579bebe50c9fb68a6b6843dcfca9da26e2c9cc491ced1fbd8a300f360"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/contrib/bells.py": {
+      "bytes": 837,
+      "SHA256": "631d47a860a61eb1120803bbd348f9c04fff24295e34e0c9c5e761d628cf2c3d"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/contrib/concurrent.py": {
+      "bytes": 3986,
+      "SHA256": "2b5ca3968292e5644d1728cb46d8740e65393c09c36c5d00f860f6ecdf89e1af"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/contrib/discord.py": {
+      "bytes": 5243,
+      "SHA256": "32d5482f5b3f7711f6d46e2c2fc141810e167a2db7868f449394fe0289a6bcd7"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/contrib/itertools.py": {
+      "bytes": 774,
+      "SHA256": "59d28a414e5e4b3b2a1eedbd48dfe81f5da1b98668d098a1aa88bdfa7561c33e"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/contrib/logging.py": {
+      "bytes": 3760,
+      "SHA256": "36c62d9cab6d8f698cac69b9f2611da396bd0cfff6beff29672ae2992b96ba50"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/contrib/slack.py": {
+      "bytes": 4007,
+      "SHA256": "78ffccaf9b10a27627887c7140d1ae7b78e4d899083e63d6159a886319ceba2d"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/contrib/telegram.py": {
+      "bytes": 5008,
+      "SHA256": "be7ffd4804cc6dbc27d8f01bcd20f2397e9abf7781074d5006e835d4fe07f8e8"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm/contrib/utils_worker.py": {
+      "bytes": 1207,
+      "SHA256": "1c93f9333d52d71cb31247b625aa89dac60b1d7003628a367a94f9033437f1e0"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm-4.67.1.dist-info/LICENCE": {
+      "bytes": 1985,
+      "SHA256": "dc33252e829015e3b150086fb9b3a40f6ad6fb32c2f4610ce812fa677d35986a"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm-4.67.1.dist-info/METADATA": {
+      "bytes": 57675,
+      "SHA256": "688a1632df525a198fec52dcfefb1246d31eacee9c035aacac2d7eaf8d8ff669"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm-4.67.1.dist-info/WHEEL": {
+      "bytes": 91,
+      "SHA256": "3d9504c5d7fbd548bfb28ebb417a724ae1ed0a2dfe277c2f1783912ba93f4bc5"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm-4.67.1.dist-info/entry_points.txt": {
+      "bytes": 39,
+      "SHA256": "45e2421fb522dd9ca1e8cd7a1383a1b19d6853b5ad31709f6eda3206118edbd6"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm-4.67.1.dist-info/top_level.txt": {
+      "bytes": 5,
+      "SHA256": "34b89424d7e673d02dd79b3b254462c2fa8c123522f46e4f30646b98c6333523"
+    },
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm-4.67.1.dist-info/RECORD": {
+      "bytes": 2974,
+      "SHA256": "684170b150694d6a00ac6b8fed02ac10bb215fe97ab957b2bea4037e42550aa8"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy-2.4.6.dist-info/METADATA": {
+      "bytes": 6608,
+      "SHA256": "b082c52ccbe3b880bae177c35171b52ed6c947f3ad71e3762f2723f60a411de0"
+    },
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy-2.4.6.dist-info/RECORD": {
+      "bytes": 96821,
+      "SHA256": "d2fe8b35911cf50951fb75f2decc58ddf691de07743ddc72e87cad2ef7c357f2"
+    },
+    "/home/ubuntu/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/multiprocessing/synchronize.py": {
+      "bytes": 12285,
+      "SHA256": "9afc08f6d99deb0cefcbe2f0302dadf3942114aa5564afa0b41bc69f54d1ecaf"
+    },
+    "/home/ubuntu/virtual-human-cell/artifacts/lm_conformance_v1_saved/repeat_a.lm": {
+      "bytes": 28696,
+      "SHA256": "17905a5858ba5ef90e065a645f0453947d43c969a3d79b770fa199a8d3f81749"
+    }
+  },
+  "source_SHA256": {
+    "/run/user/1000/vhcell-lm-source-36y1d8px/src/pylm/pyLM/__init__.py": "7f71b41540f0bcc395337d7c12f7978e66b22827fb357306969385354add48e4",
+    "/run/user/1000/vhcell-lm-source-36y1d8px/src/pylm/pyLM/CME.py": "df2171b167e2e158e5ccf69999937af554f18145b65274b5fc249475e3936718",
+    "/run/user/1000/vhcell-lm-source-36y1d8px/src/pylm/pyLM/LMLogger.py": "a0121e0baba25e066d8cf6d2a0080467a703c62cc9535d8c3aa435472b5f8258",
+    "/run/user/1000/vhcell-lm-source-36y1d8px/src/pylm/pyLM/ipyInterface.py": "8ec319365f91ad490bcb1f8077d585e57d3bfec4720f5ed3705ab5e0a0cd13a2"
+  },
+  "source_module_imports": {
+    "/run/user/1000/vhcell-lm-source-36y1d8px/src/pylm/pyLM/__init__.py": [
+      "lm"
+    ],
+    "/run/user/1000/vhcell-lm-source-36y1d8px/src/pylm/pyLM/CME.py": [
+      "lm",
+      "math",
+      "os",
+      "h5py",
+      ".LMLogger",
+      ".ipyInterface",
+      "tqdm"
+    ],
+    "/run/user/1000/vhcell-lm-source-36y1d8px/src/pylm/pyLM/LMLogger.py": [
+      "logging"
+    ],
+    "/run/user/1000/vhcell-lm-source-36y1d8px/src/pylm/pyLM/ipyInterface.py": [
+      "lm",
+      "pyLM"
+    ]
+  },
+  "source_parent": "/run/user/1000/vhcell-lm-source-36y1d8px/src/pylm",
+  "orders": [
+    "lm_then_h5py",
+    "h5py_then_lm"
+  ],
+  "species": [
+    "Clock",
+    "Gate",
+    "Product",
+    "Scratch"
+  ],
+  "volume": null,
+  "stochastic_rates": [
+    10.0,
+    100.0
+  ],
+  "seed": 20261117,
+  "replicate": 1,
+  "max_time_s": 5.0,
+  "max_steps": 1000,
+  "write_interval_s": 0.05,
+  "hook_interval_s": 0.01,
+  "python": "/run/user/1000/vhcell-lm-build-m0nlr605/python/bin/python",
+  "reader_python": "/home/ubuntu/virtual-human-cell/.venv/bin/python",
+  "reader_import_path": "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages",
+  "tqdm_root": "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm",
+  "numpy_read_only_allowed_paths": [
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy",
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy-2.4.6.dist-info",
+    "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy.libs"
+  ],
+  "native_LD_LIBRARY_PATH": "/run/user/1000/vhcell-lm-build-m0nlr605/lib:/home/ubuntu/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib",
+  "binding_proxy": "/run/user/1000/vhcell-lm-build-m0nlr605/build/lm.py",
+  "binding_extension": "/run/user/1000/vhcell-lm-build-m0nlr605/build/_pythonlm.so",
+  "direct_native_reference": "/home/ubuntu/virtual-human-cell/artifacts/lm_conformance_v1_saved/repeat_a.lm",
+  "historical_test_pin_maps_are_not_active_dependencies": true,
+  "source_case_or_native_library_patches_allowed": false,
+  "gene_SRSF6_or_cell_biology_model_authorized": false,
+  "expected_source_SpeciesNames": {
+    "shape": [
+      4,
+      1
+    ],
+    "encoding": "utf-8",
+    "values": [
+      "Clock",
+      "Gate",
+      "Product",
+      "Scratch"
+    ],
+    "lowercase_speciesNames_parameter_written": false
+  },
+  "planned_case_chain": "Each fresh import-order process loads real lm+h5py then genuine pyLM.CME; source CMESimulation(volume=None) builder/save/runSolver(cudaDevices=[]). Separate validated reader checks names, exact model and reference bitwise count/time arrays.",
+  "metadata_preparation_v1_preserved": "models/isosplicer_lm_pylm_compat_preparation_v1.json",
+  "supersedes_failed_attempt": "models/isosplicer_lm_pylm_compat_protocol_v1.json",
+  "observation_revision": "Unknown/deleted ELF maps remain rejected. Only one exact live stdlib SemLock-handle-proven, non-executable shared /dev/shm semaphore page is separately recorded as unhashed IPC. Native completion evidence is checkpointed before post-model mapping observation.",
+  "unresolved_execution_gate": "Root+peer review of concrete workers/controller/wrapper and new freeze required. This DRAFT authorizes no import/model IO.",
+  "watched_private_prefixes": [
+    "/run/user/1000/vhcell-lm-source-36y1d8px",
+    "/run/user/1000/vhcell-lm-pythonmeta-26c4s63q",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb",
+    "/run/user/1000/vhcell-lm-build-m0nlr605",
+    "/run/user/1000/vhcell-lm-binding-yi_a6saq",
+    "/run/user/1000/vhcell-lm-conformance-qb0o4bw2",
+    "/run/user/1000/vhcell-lm-readback-cd8hh52n",
+    "/run/user/1000/vhcell-lm-pylm-1ta0xgyo",
+    "/run/user/1000/vhcell-tqdm-maps-7ckxlo66",
+    "/run/user/1000/vhcell-tqdm-maps-va4p6dgp"
+  ],
+  "proposed_bounds": {
+    "CPU_count": 1,
+    "aggregate_process_CPU_seconds": 30,
+    "whole_external_wall_seconds": 65,
+    "per_process_AS_bytes": 536870912,
+    "aggregate_owned_RSS_bytes": 536870912,
+    "new_private_file_bytes": 4194304,
+    "combined_candidate_file_bytes": 402653184,
+    "minimum_MemAvailable_bytes": 6442450944,
+    "minimum_root_tmpfs_free_bytes": 1073741824,
+    "maximum_durable_job_bytes": 131072
+  }
+}

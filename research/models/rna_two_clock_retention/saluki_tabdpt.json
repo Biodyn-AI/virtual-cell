@@ -1,0 +1,38 @@
+{
+  "checkpoint_revision": "a5ca6e01c0fa09ec68c73e958e5199d1932abb3a",
+  "donor_release": "a4c348a6481d7c0c2b8d443aead5ae531198d41ab69ae0858e791e40ecf673ff",
+  "files": {
+    "TabDPT-LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "donors_0.npz": "ca0a649acaa2428db39ce2dddff10670aea343d5c8a5e18e1b33a7c2f83185dc",
+    "donors_1.npz": "8c1acf3636c7ab1d36d70c3fd560583b7d0e57c1f9226c353032c5a21c63a922",
+    "sequence.npz": "a621228fac9c6c7401369e2ebad948b8c295bf7e7d3782b5f04f4b8f1c94a48a",
+    "tabdpt/__init__.py": "4305d3ac1e168f9c562a87f89cab5230e8bac3ee9d50444379f44ce48a6f762d",
+    "tabdpt/bar_distribution.py": "d7abbe7fed213ef003fd9c50684de712cce91348fc2da738c408902bae2f3669",
+    "tabdpt/classifier.py": "9504cda178899138434c73241f83454ea6e1cad1195073ecfb930e4ef86a831e",
+    "tabdpt/estimator.py": "f49aa82df041287e13e4660b54afc0f5e51eff6885ed284936e1e740a86750ff",
+    "tabdpt/explain.py": "88019f0189fb977a3cbafef2de0be6a1d7e4e8a662bbc4a456577199b43b8bf8",
+    "tabdpt/model.py": "f7059d9040d46d883bc9f4df1456c77c369f9b3d9d59c3bf31c7e077af0fb381",
+    "tabdpt/regressor.py": "86629167ca12ba1daf6d275e285051573e7d0484148fc1bb0237b9d6de7c1874",
+    "tabdpt/self_training.py": "28820febe630221e2565b299365eef533dc4f02d48f1828e083e84c1c4f959b8",
+    "tabdpt/utils.py": "2d576b6e1d6c95ab4926459e6cc91b4d5528aa0a850cd00269c2b93d1c3954cb",
+    "tabdpt1_3.safetensors": "97dc3b60bfad6b42ec1a07b7e121d86b0fc7c9fd67c8d2eaac3d815da197eacb"
+  },
+  "folds": {
+    "0": {
+      "exponent": 1.5,
+      "sha256": "ca0a649acaa2428db39ce2dddff10670aea343d5c8a5e18e1b33a7c2f83185dc",
+      "source_context_sha256": "57fa1519ac5af9f2552bbf83a2cc99c71e6982a16586844e7f9fed09ff5deb56",
+      "training_rows": 1024,
+      "training_sequence_median": 0.4576171875
+    },
+    "1": {
+      "exponent": 1.5,
+      "sha256": "8c1acf3636c7ab1d36d70c3fd560583b7d0e57c1f9226c353032c5a21c63a922",
+      "source_context_sha256": "0d273fa3e0971055228ea02856c6aa2b2988b52390fbd3d206438e11f5698981",
+      "training_rows": 1024,
+      "training_sequence_median": 0.5780029296875
+    }
+  },
+  "sequence_release": "3a194ce192c53912be54a829d4adbd8e3a2b8769e46a4a0fa65e1465da997640",
+  "source_commit": "3cef828a0bbfe8818bcdd6d855940e1949f2b4cd"
+}

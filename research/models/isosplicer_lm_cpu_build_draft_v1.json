@@ -1,0 +1,643 @@
+{
+  "schema": "vhcell.lm_cpu_build_plan.v1",
+  "status": "DRAFT_ROOT_PEER_REVIEW_REQUIRED",
+  "action": "configure_build_dynamic_and_direct_binding_import_only",
+  "candidate_commit": "bc58524c2d76c1b84313672b72b140f7f40b7819",
+  "input_SHA256": {
+    "results/isosplicer_lm_native_dependencies_v1.json": "022b6ef9cac84ce9bf3eecc1c1788f2761511a84937cdc660a1d9078fecf45c0",
+    "results/isosplicer_lm_python_dependencies_v1.json": "94ec00e59f7dc573f6b7ff18af5b75f504f256273aa43d623e2341cf38ae5c3c",
+    "results/isosplicer_lm_python_notice_amendment_v2.json": "366fa1f0bfc50058f1689013fe1b4cb7966f0813c070e74a7f74d1e704b4a2d2",
+    "results/isosplicer_lm_source_stage_v1.json": "d024e392bf52632c559662abcb1cc7ff1d9d3dc13d16ea32213aa05325a0ccd5",
+    "results/isosplicer_lm_selected_source_manifest_v1.json": "6eab8140b0d483d0018a394dd48bec44a111066e32829eeb1f5b576b3abcc37f",
+    "results/isosplicer_lm_selected_source_manifest_amendment_v2.json": "e9b6cafac23a1d6e17e203ea16db9bf2cbcd8499574f91579b5188926b742bd2",
+    "results/isosplicer_lm_cmake_source_audit_v1.json": "9d0a1df51f32085958e11181855a9ba4bf8be6e67ffa5d760a4188237ee0351a",
+    "results/resource_budget_phase_v4.json": "ae60cddd74f01eff9e15a57dfd382d2a8f022bece7686d2fcb6264020f2c1e73",
+    "scripts/stage_lm_payloads.py": "706fa8c483107fb6f45d8e0c50b9cd1b325b9ecc072f49d1413b608d60b1805d",
+    "tests/test_lm_payload_stage.py": "e4047fb8617bc7064aa2443315fc4b91943691533ba1de8ff212d8119c90f2e2",
+    "artifacts/tools/hdf5_reader_v1/installation_receipt.json": "b682e1648bd27b964c9e4139110068c0add63e00fcafce3660f05b4376c0b12c",
+    "artifacts/tools/hdf5_reader_v1/reader_validation.json": "f4be1bac40eb00d6b472024686e80c7c1a1d84bcede280d8a58f48e8b634f1f8",
+    "scripts/supervise_lm_payloads.py": "2aea1271da05b53ce41f650bdd119052041448466da5b7238a1488868e96009d",
+    "tests/test_lm_payload_supervisor.py": "af5095d109fb6869ab187e7065c2537f971dd517d663b6ebd45be5e6cf47c521",
+    "scripts/run_lm_payload_stage.sh": "42d7b946afce5aeba5ec9591eacf53b5d2f8ba15d4cd9f7f38dcbc703c976d16",
+    "models/isosplicer_lm_payload_supervisor_contract_v3.json": "22eb871a0c7c0377ff497563e59bc4560557d12a7184108f44acb2280196fb46",
+    "results/isosplicer_lm_payload_controller_independent_review_v2.json": "92198d68dedd348c1b0458e30b229c11733f4b8c15d89868c673fc83c167b7ec",
+    "results/isosplicer_lm_payload_outer_independent_review_v3.json": "1a22e16bedba071f6c7fa862e48447ba904cab82af280ab6bb2123bcdb438660",
+    "results/isosplicer_lm_payload_root_review_v1.json": "275490e3fe4b20a9795bd3b91da222f743fdf9b1b6586fa1e8f8834bbd972c91",
+    "models/isosplicer_lm_payload_stage_protocol_v1.json": "01aebcdb2f934ad91c3696013880b2a98837f3726dedc4c01f34f965346ee336",
+    "results/isosplicer_lm_payload_stage_v1.json": "c4ea795702157a38c07fd5e84544e45a2a25e583ff3106924616619a7fcaa00c",
+    "results/isosplicer_lm_payload_stage_v1_exit.json": "f09504e80dc9e575a122889daf0847d234856209890c7036d51d7df8e3f4c4e0",
+    "runs/lm_payload_stage_v1.log": "e928ff19e1f5fdfc2aff75ea06b36f898fc5b8960c891a93b5098fef45fbd127",
+    "results/isosplicer_lm_payload_saved_independent_review_v1.json": "de30f078792bd2d95055e56a09141e55617616a50ea18d89c1b063742afdbdfe",
+    "scripts/build_lm_cpu.py": "fdc1601bba6d7b4285f5b541ed22177424adb8014895b5686b55f7ecb8b19741",
+    "tests/test_lm_cpu_build.py": "475dbebf3486df1438d0daaf1e0c83c36f93be32378eb4eb410e0c645acd695e",
+    "scripts/run_lm_cpu_build.sh": "9cd43b2ffab272e477c420e0a7ac38b409a0c210c2f60a82bb256b3c8eda99e4"
+  },
+  "private_input_files": [
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_hdf5-helpers.deb",
+      "bytes": 15794,
+      "SHA256": "16d8734588fc77eb7432c604f2b47b4c832fadc18fe35545ecebb517f67c9a74"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_hdf5-helpers.json",
+      "bytes": 2520,
+      "SHA256": "e4942404358b4eb0a78fb59bd77a48812776b49b2044bdddb2bb5fea2cf4ffc8"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libaec-dev.deb",
+      "bytes": 19794,
+      "SHA256": "f37ed424fb11f0edd23f49a3904f6a8d9545b3314ce6f4c438da752b86bd3dae"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libaec-dev.json",
+      "bytes": 1957,
+      "SHA256": "14b6e97ef3afa28821e12a11866b8ce926265cb3ece6672c8a49cd1fe2916c48"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libaec0.deb",
+      "bytes": 22918,
+      "SHA256": "c045fd79f37e38e69520172137700cee2dd2be72fa2ce5698a3a835809bfd2e0"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libaec0.json",
+      "bytes": 2145,
+      "SHA256": "83112caa3666317d212d164c16a885e8293b7c55496e0c5ce4636b6f550f7998"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libcurl4-openssl-dev.deb",
+      "bytes": 446636,
+      "SHA256": "371ce08af1c08bf5757467b306a040ea1d40de4e9c4acf20cabc3dde3c18a9b6"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libcurl4-openssl-dev.json",
+      "bytes": 4995,
+      "SHA256": "bbf1ced864f87f758cbce017a5bdfc3363343a1d1fe4a1ce90a3b7bcbf7f5eb0"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libgfortran5.deb",
+      "bytes": 916316,
+      "SHA256": "2b05896c477275ad3473bb63a5ac5a5b8a7e4a6ad6ed7cb23c442ccd1abc28f5"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libgfortran5.json",
+      "bytes": 925,
+      "SHA256": "7c0b048d909adaf16ff9933357ed935b2b23ebcd6c06488279a9587e51957cc3"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libhdf5-103-1t64.deb",
+      "bytes": 1269972,
+      "SHA256": "875e7de8aff8e6af3df2ed8b4455f767c3e9b021652a1ee2bd924f76932d22d1"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libhdf5-103-1t64.json",
+      "bytes": 2005,
+      "SHA256": "43184f5c2666c56354a98eef0fa247d9e56bb2c216b116101218dd5b23eb27fa"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libhdf5-cpp-103-1t64.deb",
+      "bytes": 127786,
+      "SHA256": "70161b612a610439b1153cbf41747b935fb708a0b80410a71e63e7f66b74d4ad"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libhdf5-cpp-103-1t64.json",
+      "bytes": 1995,
+      "SHA256": "d4fc0afdd62e08d1482eee61a46f703b84d6ba60b1e84524c9b589a8d9a12ddf"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libhdf5-dev.deb",
+      "bytes": 2777090,
+      "SHA256": "9e69e98a4d31da10eeb29257c13e0d178e6cc317fb01eeeacb7df380690a3735"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libhdf5-dev.json",
+      "bytes": 28168,
+      "SHA256": "1235470aca04fd5380063e423cd9f04fd6863cda9faf9e3ad8e3cc48589dc6e1"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libhdf5-fortran-102t64.deb",
+      "bytes": 85178,
+      "SHA256": "5f5dc7f9c94741da282147925414198c626221e7f8f4997d9e0ed4591d91fc82"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libhdf5-fortran-102t64.json",
+      "bytes": 1848,
+      "SHA256": "9b119a0c828f37cf7f137589412575089aa22e02a8076a03d2f85e71af2b7eb6"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libhdf5-hl-100t64.deb",
+      "bytes": 56016,
+      "SHA256": "ff89c6606df070ab1e4adbd9c66c46820acaed39ab61bca5e3ca947feb05fd9d"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libhdf5-hl-100t64.json",
+      "bytes": 1808,
+      "SHA256": "216b6e745ac6c15485d5b2704807991cf7403d449cf997229c83d633e18f4de2"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libhdf5-hl-cpp-100t64.deb",
+      "bytes": 11158,
+      "SHA256": "6d3814d8973b36a4599a40b9c4b02657233cdb9a9f75aceca09c626b13bf5d98"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libhdf5-hl-cpp-100t64.json",
+      "bytes": 2014,
+      "SHA256": "0be0592403ee4a2722a7b0178ab4dbd20a574d053dfa2ebb62e88755eabc3782"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libhdf5-hl-fortran-100t64.deb",
+      "bytes": 31482,
+      "SHA256": "ac7f1cd84e0803547af990ce9500b85eb7d91cbd9e77c2260984f3363d206a1c"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libhdf5-hl-fortran-100t64.json",
+      "bytes": 1869,
+      "SHA256": "3a15d8b310cc6d26ab8531af1ed218f3a684d5b0dd94ddb3f8f9b4d1f7d5620f"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libjpeg-dev.deb",
+      "bytes": 1482,
+      "SHA256": "aaa7c65dd1a1712ffdebded6697c59d7de73107ef6fac88cb141363cbbbe72b4"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libjpeg-dev.json",
+      "bytes": 721,
+      "SHA256": "f18de166929a08ef040459ee596b5e8d35068f465504761633076b1c8e76a78b"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libjpeg-turbo8-dev.deb",
+      "bytes": 294776,
+      "SHA256": "839aec481a9f365c5f1a9e444975f4cc9e944843ff54a849b18161f5be9a963d"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libjpeg-turbo8-dev.json",
+      "bytes": 4291,
+      "SHA256": "56fe1b1435261e80bf13b56648d6cda1b29e450837f731ac539c72fe584666f5"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libjpeg8-dev.deb",
+      "bytes": 1484,
+      "SHA256": "6663658711ef110552dbd427041a1bad791a5064af1574c88e6e9d50b3dfe0b4"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libjpeg8-dev.json",
+      "bytes": 724,
+      "SHA256": "55a8a1c3d80cfc81affb9ef80ec5710da7c062b7244ad1a06cbc804397407cdc"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libprotobuf-dev.deb",
+      "bytes": 1413370,
+      "SHA256": "acc0ec3dee7e496451656170e0210c56efd49ffcff243df8ce9893aa55f44e24"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libprotobuf-dev.json",
+      "bytes": 22855,
+      "SHA256": "80560567a1e34c21204b3ff9d5370a1d625de8eb60520e9e2fcd351dc747542e"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libprotobuf-lite32t64.deb",
+      "bytes": 238890,
+      "SHA256": "231a7b9b99e58c1601cd82286f0ed7eb18eaeca24f71350cf4fb13c9d8031ecf"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libprotobuf-lite32t64.json",
+      "bytes": 1673,
+      "SHA256": "af9cc6e0686f75ead4984e4c47d559f19d4900d23982fb9ca7fcd1a8cae384f0"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libprotobuf32t64.deb",
+      "bytes": 922780,
+      "SHA256": "765aec7fc6c7c14aea8d10677c17617d71acc5103ad580f0e97bff903acccdaf"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libprotobuf32t64.json",
+      "bytes": 1639,
+      "SHA256": "4a7b9ffe18be5c281cdf1c84515630eb8123b7661120f5d35670f7c164320ba8"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libprotoc32t64.deb",
+      "bytes": 682946,
+      "SHA256": "a135645fed6c3c766cc0cf23f49e1fdf766a5611a3c80ac6f2e62f8ed6a17e45"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libprotoc32t64.json",
+      "bytes": 1612,
+      "SHA256": "5f6e278ea31cc609b0ec1c7d94709d5138ab31bae020d7ba0e191147ce5c4319"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libssl-dev.deb",
+      "bytes": 2408684,
+      "SHA256": "2b4734df0475e305ac03abb0a2cc5659651ed37ef02d967a1c4033a154cf714b"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libssl-dev.json",
+      "bytes": 27200,
+      "SHA256": "6af02bb08b22475bc77fd5f0797d8a1ac86182fe8ba00596aa0f109b8558b92a"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_libsz2.deb",
+      "bytes": 5476,
+      "SHA256": "d442719f0f7597886df1d87fb4978f15941c468a452bba7f85fd7b2d93f1400f"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_libsz2.json",
+      "bytes": 1201,
+      "SHA256": "baa928d6511740a651745b0f32c62acda4d3c7f45d045ce9c45418b73f518ab9"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_protobuf-compiler.deb",
+      "bytes": 28964,
+      "SHA256": "10dc45fcc354dcddb50f35b73ec11ed67f55053476ddc8d3f520e2bfcfbc8016"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_protobuf-compiler.json",
+      "bytes": 7199,
+      "SHA256": "93d1a0b9fffde2a047c1fa078a043fac0241291d93234c7ba4ff157fd9979826"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/native_swig.deb",
+      "bytes": 1186956,
+      "SHA256": "5925dc6e25348bdb350c44a9157da350ef608666b2a21f7057222e8b6aebd61d"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/native_swig.json",
+      "bytes": 159016,
+      "SHA256": "6fa0261d1aeb7caef1abbf84b9d668b00ef01d1c3ab5beb99f4450792e4d3221"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_cython.wheel",
+      "bytes": 1910527,
+      "SHA256": "ea6d208be1906c5df25b674777d5905c6d8e9ef0b201b830849e0729ba08caba"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/wheel_cython.json",
+      "bytes": 70838,
+      "SHA256": "f2586b8709f8a6e6d6da76d577102d4f3dc1e33fb5c0d27771c909bead9e58b3"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_setuptools.wheel",
+      "bytes": 894566,
+      "SHA256": "c636ac361bc47580504644275c9ad802c50415c7522212252c033bd15f301f32"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/wheel_setuptools.json",
+      "bytes": 61875,
+      "SHA256": "6e1be69368a1dfb2e052da7b55e79988627157d87370a975fc1fcc14f00f7596"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_matplotlib.wheel",
+      "bytes": 8322873,
+      "SHA256": "aca90ed222ac3565d2752b83dbb27627480d27662671e4d39da72e97f657a423"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/wheel_matplotlib.json",
+      "bytes": 135478,
+      "SHA256": "c43de378c1d18df5a1937141f1358044ec68b8b6adb371cd1992f644f409147a"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_openpyxl.wheel",
+      "bytes": 250910,
+      "SHA256": "5282c12b107bffeef825f4617dc029afaf41d0ea60823bbb665ef3079dc79de2"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/wheel_openpyxl.json",
+      "bytes": 43296,
+      "SHA256": "dd746da50db9a6fe470b501a4aaf2ce54f79b934158755ca62981f7f0762bdca"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_tqdm.wheel",
+      "bytes": 78540,
+      "SHA256": "26445eca388f82e72884e0d580d5464cd801a3ea01e63e5601bdff9ba6a48de2"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/wheel_tqdm.json",
+      "bytes": 8507,
+      "SHA256": "e59090f3880632c74ae2881899b5e41fe6185f2d94c097b620f64e0b26ef1ff7"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_contourpy.wheel",
+      "bytes": 355238,
+      "SHA256": "51e79c1f7470158e838808d4a996fa9bac72c498e93d8ebe5119bc1e6becb0db"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/wheel_contourpy.json",
+      "bytes": 5280,
+      "SHA256": "765be718dae1cd1349ffa395cc4915bc521ff46e4fd014e19e9812530b98f00b"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_cycler.wheel",
+      "bytes": 8321,
+      "SHA256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/wheel_cycler.json",
+      "bytes": 1542,
+      "SHA256": "5b592d7229755e305744bcc0cac1c8590412dd518151b57951d383ee6c0b6d1d"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_fonttools.wheel",
+      "bytes": 4978683,
+      "SHA256": "e6c58beb17380f7c2ea181ea11e7db8c0ceb474c9dd45f48e71e2cb577d146a1"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/wheel_fonttools.json",
+      "bytes": 79431,
+      "SHA256": "76f86c628a689bc12d10718c1c21df3c758ad46968088912426bd75dda3641ef"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_kiwisolver.wheel",
+      "bytes": 1435596,
+      "SHA256": "dc1ae486f9abcef254b5618dfb4113dd49f94c68e3e027d03cf0143f3f772b61"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/wheel_kiwisolver.json",
+      "bytes": 2252,
+      "SHA256": "51ff9d738b8d038b97d695c8f8a793970d12d339d50bf5c515881fcf0a154778"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_pillow.wheel",
+      "bytes": 7034756,
+      "SHA256": "bee2a6db3a7242ea309aa7ee8e2780726fed67ff4e5b40169f2c940e7eb09227"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/wheel_pillow.json",
+      "bytes": 30094,
+      "SHA256": "cb4a39d05a246ce1e7e9491b1e440d8802cacd16bc49eb0699de514e2b551b54"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_pyparsing.wheel",
+      "bytes": 113890,
+      "SHA256": "e38a4f02064cf41fe6593d328d0512495ad1f3d8a91c4f73fc401b3079a59a5e"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/wheel_pyparsing.json",
+      "bytes": 3947,
+      "SHA256": "f9e54dbffb340d4838fa3730cd9a3cf4f93d2670955345f6cf80fcb13f5846e1"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/archives/wheel_et-xmlfile.wheel",
+      "bytes": 18059,
+      "SHA256": "7a91720bc756843502c3b7504c77b8fe44217c85c537d85037f0f536151b2caa"
+    },
+    {
+      "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/inventories/wheel_et-xmlfile.json",
+      "bytes": 2262,
+      "SHA256": "a5f188a6b843763e2510b2bf99f0c8fcf3b3c3ba387047469515f7f83052fa5a"
+    }
+  ],
+  "host_tools": {
+    "cmake": {
+      "path": "/usr/bin/cmake",
+      "resolved_path": "/usr/bin/cmake",
+      "SHA256": "1c5227af4edd22d8d689def545e18ee458260c0fd579eba2187967f38817e638"
+    },
+    "make": {
+      "path": "/usr/bin/make",
+      "resolved_path": "/usr/bin/make",
+      "SHA256": "d78b8f1d099fbcfb6f2f49ab87223b9b68fb3956642f92d6ec6de812e8afa965"
+    },
+    "cc": {
+      "path": "/usr/bin/cc",
+      "resolved_path": "/usr/bin/x86_64-linux-gnu-gcc-13",
+      "SHA256": "1b99826121ae6682a634e5efe09bd3e3df58ce58e0b28f849114ab5b89139c26"
+    },
+    "cxx": {
+      "path": "/usr/bin/c++",
+      "resolved_path": "/usr/bin/x86_64-linux-gnu-g++-13",
+      "SHA256": "1353e9bdd29a7295c7226bf6c63abccce056d8cac31f112e5cdbecc3f28c2769"
+    },
+    "readelf": {
+      "path": "/usr/bin/readelf",
+      "resolved_path": "/usr/bin/x86_64-linux-gnu-readelf",
+      "SHA256": "64c58e15274bbbb5153f31078e455e9e77ee5f51489e709bba5bb788ce9df2b0"
+    },
+    "nm": {
+      "path": "/usr/bin/nm",
+      "resolved_path": "/usr/bin/x86_64-linux-gnu-nm",
+      "SHA256": "3708df3d7ce16e2c1dcdcd722784ae382d4d582276a71ab7bbe2d542f5621202"
+    },
+    "env": {
+      "path": "/usr/bin/env",
+      "resolved_path": "/usr/bin/env",
+      "SHA256": "886e5fa8be716b03eeda48856e0f04493f2969fc148fb7812594ffac647fa050"
+    },
+    "python": {
+      "path": "/home/ubuntu/virtual-human-cell/.venv/bin/python",
+      "resolved_path": "/home/ubuntu/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/bin/python3.11",
+      "SHA256": "6759dcc6aa5a3fe3377349092f92f6700f1f79017294c1d0085009eb8802cb1e"
+    }
+  },
+  "host_build_input_SHA256": {
+    "/usr/share/cmake-3.28/Modules/FindHDF5.cmake": "45a230afbc2a1d1e01f51d9ad6561fb796b9bf0ca04e05f03a17b84c69419fc5",
+    "/usr/share/cmake-3.28/Modules/FindProtobuf.cmake": "22dce00444f322cc07dbcb407ddfb4baa12ec26302730f2ecdcabcf284b418de",
+    "/usr/share/cmake-3.28/Modules/FindSWIG.cmake": "c19607a776e4222b49621ab9797f0c7291066af913a6dc09744a1606b7b9a107",
+    "/usr/share/cmake-3.28/Modules/UseSWIG.cmake": "72426ee5ae187de506c3c4630760be2c538a25ebc4e2120027fc05860f399fc1",
+    "/usr/share/cmake-3.28/Modules/FindPythonInterp.cmake": "092d2b160338605480758df5b98142245608378d0b4be5c805a3db5f649f7159",
+    "/usr/share/cmake-3.28/Modules/FindPythonLibs.cmake": "c838375b3e59b7c05766b1cb55458f0e1401d357428ff2a4a341ae6d79d21909",
+    "/usr/share/cmake-3.28/Modules/FindThreads.cmake": "e6612143863d6b726d5797095e1c8cc3216d111a29f9e4563f664413b08506a7",
+    "/usr/share/cmake-3.28/Modules/GNUInstallDirs.cmake": "8dad5f7372d5eaa8b4c2663773826767e44875e0923881e5beeed4e653d25540",
+    "/home/ubuntu/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/include/python3.11/Python.h": "0996602e0860a811d9a526c410e5acf04c1ec91c0a27bc5edef3ea077ad46a27",
+    "/home/ubuntu/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/libpython3.11.so": "bea802252a8bcaad63bc3a15c0606760dc26f52c6ad0f0bad059ce25c2c50aec"
+  },
+  "source_prefix": "/run/user/1000/vhcell-lm-source-36y1d8px",
+  "payload_prefix": "/run/user/1000/vhcell-lm-payloads-32884fxb",
+  "fixed_private_prefixes": [
+    "/run/user/1000/vhcell-lm-source-36y1d8px",
+    "/run/user/1000/vhcell-lm-pythonmeta-26c4s63q",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb"
+  ],
+  "native_prefix": "/run/user/1000/vhcell-lm-payloads-32884fxb/native",
+  "SONAME_aliases": {
+    "libaec.so.0": "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libaec.so.0.1.2",
+    "libgfortran.so.5": "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libgfortran.so.5.0.0",
+    "libhdf5_serial.so.103": "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libhdf5_serial.so.103.4.0",
+    "libhdf5_serial_cpp.so.103": "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libhdf5_serial_cpp.so.103.4.2",
+    "libhdf5_serial_fortran.so.102": "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libhdf5_serial_fortran.so.102.1.3",
+    "libhdf5_serial_hl.so.100": "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libhdf5_serial_hl.so.100.1.7",
+    "libhdf5_serial_hl_cpp.so.100": "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libhdf5_serial_hl_cpp.so.100.1.8",
+    "libhdf5_serialhl_fortran.so.100": "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libhdf5_serialhl_fortran.so.100.0.9",
+    "libprotobuf-lite.so.32": "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libprotobuf-lite.so.32.0.12",
+    "libprotobuf.so.32": "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libprotobuf.so.32.0.12",
+    "libprotoc.so.32": "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libprotoc.so.32.0.12",
+    "libsz.so.2": "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/lib/x86_64-linux-gnu/libsz.so.2.0.1"
+  },
+  "borrowed": [
+    {
+      "name": "numpy",
+      "version": "2.4.6",
+      "site_root": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages",
+      "metadata_path": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy-2.4.6.dist-info",
+      "METADATA_SHA256": "b082c52ccbe3b880bae177c35171b52ed6c947f3ad71e3762f2723f60a411de0",
+      "RECORD_SHA256": "d2fe8b35911cf50951fb75f2decc58ddf691de07743ddc72e87cad2ef7c357f2",
+      "allowed_paths": [
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy",
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy-2.4.6.dist-info",
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/numpy.libs"
+      ]
+    },
+    {
+      "name": "pandas",
+      "version": "2.3.3",
+      "site_root": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages",
+      "metadata_path": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/pandas-2.3.3.dist-info",
+      "METADATA_SHA256": "40ee953dc7ca155840b639a1881ff84578075187fce0ac20eeda55a7fa0d9a90",
+      "RECORD_SHA256": "06f5e4d612a04a2474bc8384cda5acbd470ac9c8d295363804fb6ff83be2c933",
+      "allowed_paths": [
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/pandas",
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/pandas-2.3.3.dist-info"
+      ]
+    },
+    {
+      "name": "scipy",
+      "version": "1.17.1",
+      "site_root": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages",
+      "metadata_path": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/scipy-1.17.1.dist-info",
+      "METADATA_SHA256": "7cdd5544eb610b86e000b6f0a21e86f84423faf0aacbb99990f3d41f25e1f314",
+      "RECORD_SHA256": "7b3d4ee75e870bd25c76123f62ece04658e23b89623fe4684f4ef4bfa245f7f7",
+      "allowed_paths": [
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/scipy",
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/scipy-1.17.1.dist-info",
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/scipy.libs"
+      ]
+    },
+    {
+      "name": "h5py",
+      "version": "3.16.0",
+      "site_root": "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages",
+      "metadata_path": "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info",
+      "METADATA_SHA256": "e461fcf7eb9fee6242205f9225cc178455a0212d1c0cb8f997f7eebf8cd9695e",
+      "RECORD_SHA256": "a14294411935e583bf570c02caad3222d8a053e3d03a009605fbae11f5f7f188",
+      "allowed_paths": [
+        "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py",
+        "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py-3.16.0.dist-info",
+        "/home/ubuntu/virtual-human-cell/artifacts/tools/hdf5_reader_v1/site-packages/h5py.libs"
+      ]
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "site_root": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages",
+      "metadata_path": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/python_dateutil-4.0.0.dist-info",
+      "METADATA_SHA256": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907",
+      "RECORD_SHA256": "8eb8af9b580133411716fcc5be769bb547e537bc127a4a6ebf2d92e182e80cfd",
+      "allowed_paths": [
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/dateutil",
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/python_dateutil-4.0.0.dist-info"
+      ]
+    },
+    {
+      "name": "pytz",
+      "version": "2026.6",
+      "site_root": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages",
+      "metadata_path": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/pytz-2026.6.dist-info",
+      "METADATA_SHA256": "25de974e5d389a44fdedb89074f9ce19de3c7ab685b682e9a945d1ab36fc60a5",
+      "RECORD_SHA256": "9ac9c5626ec6f64645358ca2677b23cccdc4b7b70d659b7e7cf39cce0b12bc28",
+      "allowed_paths": [
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/pytz",
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/pytz-2026.6.dist-info"
+      ]
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "site_root": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages",
+      "metadata_path": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/tzdata-2026.6.dist-info",
+      "METADATA_SHA256": "8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8",
+      "RECORD_SHA256": "7264b3a15cf0a62ca4fe8429e35ae78fe380d58878647cefc95c42f19210ad1e",
+      "allowed_paths": [
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/tzdata",
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/tzdata-2026.6.dist-info"
+      ]
+    },
+    {
+      "name": "packaging",
+      "version": "26.3",
+      "site_root": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages",
+      "metadata_path": "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/packaging-26.3.dist-info",
+      "METADATA_SHA256": "70fdb89fc4d4a9a043bf7372b8972bcc883fddff34ab55e9cf80d73875384763",
+      "RECORD_SHA256": "1b8655965b0d83e9a067fd7f84b977bd1e117e0fb9f2874b2572781bdc9e2147",
+      "allowed_paths": [
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/packaging",
+        "/home/ubuntu/virtual-human-cell/.venv/lib/python3.11/site-packages/packaging-26.3.dist-info"
+      ]
+    }
+  ],
+  "wheel_roots": [
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_cython",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_setuptools",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_matplotlib",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_openpyxl",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_contourpy",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_cycler",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_fonttools",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_kiwisolver",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_pillow",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_pyparsing",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_et-xmlfile"
+  ],
+  "preserved_notice_paths": [
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/hdf5-helpers/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libaec-dev/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libaec0/AUTHORS",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libaec0/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libcurl4-openssl-dev/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libhdf5-103-1t64/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libhdf5-cpp-103-1t64/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libhdf5-dev/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libhdf5-fortran-102t64/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libhdf5-hl-100t64/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libhdf5-hl-cpp-100t64/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libhdf5-hl-fortran-100t64/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libjpeg-dev/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libjpeg-turbo8-dev/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libjpeg8-dev/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libprotobuf-lite32t64/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libprotobuf32t64/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libprotoc32t64/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/libsz2/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/protobuf-compiler/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/share/doc/swig/copyright",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_cython/Cython-0.29.37.dist-info/LICENSE.txt",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_cython/Cython-0.29.37.dist-info/COPYING.txt",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_setuptools/setuptools-69.5.1.dist-info/LICENSE",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_matplotlib/matplotlib/mpl-data/fonts/ttf/LICENSE_STIX",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_matplotlib/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_matplotlib/matplotlib-3.9.4.dist-info/LICENSE",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_openpyxl/openpyxl-3.1.5.dist-info/LICENCE.rst",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_tqdm/tqdm-4.67.1.dist-info/LICENCE",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_contourpy/contourpy-1.3.3.dist-info/LICENSE",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_cycler/cycler-0.12.1.dist-info/LICENSE",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_fonttools/fonttools-4.60.1.dist-info/licenses/LICENSE",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_fonttools/fonttools-4.60.1.dist-info/licenses/LICENSE.external",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_kiwisolver/kiwisolver-1.4.9.dist-info/licenses/LICENSE",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_pillow/pillow-12.0.0.dist-info/licenses/LICENSE",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_pyparsing/pyparsing-3.2.5.dist-info/licenses/LICENSE",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_et-xmlfile/et_xmlfile-2.0.0.dist-info/AUTHORS.txt",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_et-xmlfile/et_xmlfile-2.0.0.dist-info/LICENCE.python",
+    "/run/user/1000/vhcell-lm-payloads-32884fxb/wheels/wheel_et-xmlfile/et_xmlfile-2.0.0.dist-info/LICENCE.rst"
+  ],
+  "HDF5_header_version": {
+    "path": "/run/user/1000/vhcell-lm-payloads-32884fxb/native/usr/include/hdf5/serial/H5pubconf.h",
+    "SHA256": "03f3b0d91d27915b2e0bd7314fc87314d756b2b240041f6d16d1c2d66ec0d0cf",
+    "version": "1.10.10"
+  },
+  "new_private_file_cap_bytes": 167772160,
+  "combined_private_file_cap_bytes": 402653184,
+  "minimum_MemAvailable_bytes": 6442450944,
+  "minimum_root_tmpfs_free_bytes": 1073741824,
+  "project_cap_bytes": 1073741824,
+  "other_durable_reserve_bytes": 3145728,
+  "aggregate_process_RSS_cap_bytes": 2147483648,
+  "process_address_space_bytes": 2147483648,
+  "command_log_cap_bytes": 2097152,
+  "work_wall_seconds": 880,
+  "outer_wall_seconds": 900,
+  "maximum_current_durable_output_bytes": 131072,
+  "durable_receipt": "results/isosplicer_lm_cpu_build_v1.json",
+  "durable_exit": "results/isosplicer_lm_cpu_build_v1_exit.json",
+  "network_payload_acquisition_allowed": false,
+  "install_default_all_static_jLM_pyLM_SSA_allowed": false,
+  "shared_environment_writes_allowed": false,
+  "automatic_source_compatibility_patches_allowed": false,
+  "HDF5_scope": "Direct lm binding probe excludes h5py. Unchanged pyLM.CME eagerly imports h5py; mixed-HDF5 compatibility remains a separate gate."
+}

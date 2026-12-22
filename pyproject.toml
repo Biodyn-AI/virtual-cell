@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "virtual-human-cell"
+version = "0.2.0"
+description = "Human cellular dynamics and paired evaluation tools"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "scipy>=1.16.3"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+models = ["cobra", "python-libsbml", "libroadrunner", "antimony", "pandas", "libcellml", "protobuf>=4.22"]
+analysis = ["scikit-learn>=1.5", "matplotlib>=3.8", "pandas>=2.2", "scikit-image>=0.21", "openpyxl>=3.1"]
+
+[project.scripts]
+vhcell = "vhcell.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Biodyn-AI/virtual-cell"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["research"]
+addopts = "--strict-markers"

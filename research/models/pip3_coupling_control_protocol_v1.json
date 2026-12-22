@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "scope": "In-model upstream intervention validating signaling control of the supported PTEN resource boundary; no drug-dose or independent experimental validation claim.",
+  "native_sbml_sha256": "b06c0bf5b36af735607a6841de0bd7cfd7a9767380d0d6fed31f33aa2ef8ef6c",
+  "candidate_sbml_sha256": "c2962a83c1a6141f57f1399d36927a1a76263c618e5a61e10445f19f11b9bcbb",
+  "base_coupling_summary_sha256": "6d353e5f3189fb898b8ed669ecce965a0e3ae687be736e6b834f4c2eaaefd858",
+  "base_coupling_manifest_sha256": "d7548e03caf3bbbed8715f24cbdfb26b685ba0be17de08207834e9d5f541046c",
+  "duration_seconds": 86400,
+  "recorded_times": 241,
+  "egf_nM": 1,
+  "other_ligands_nM": 0,
+  "intervention": "Zero k1507 through k1535 and k1811 only. These are the unique constants in all 30 net PIP3-generating source reactions. Retain initial states, complex redistribution and PIP3 removal.",
+  "conditions": [
+    {
+      "name": "PIP3_generation_off",
+      "birth_mode": "native",
+      "rtol": 1e-07
+    },
+    {
+      "name": "PIP3_generation_off_tight",
+      "birth_mode": "native",
+      "rtol": 1e-09
+    },
+    {
+      "name": "PIP3_generation_off_fixed_birth_gate",
+      "birth_mode": "fixed_initial_gate",
+      "rtol": 1e-07
+    }
+  ],
+  "comparison": "Native and fixed-gate EGF1nM controls are the already-executed v2 baseline; this extension is registered after inspecting that baseline and before simulating this intervention.",
+  "numerical_acceptance": {
+    "all_states_absolute_nM": 1e-06,
+    "all_states_relative": 0.005,
+    "counter_absolute_mol": 1e-26,
+    "counter_relative": 1e-05
+  },
+  "primary_readouts": [
+    "cumulative owned PTEN birth",
+    "EIF4E gate",
+    "m_PTEN",
+    "PTEN and bound pool",
+    "canonical and Long gross AA/ATP/GTP cost ratios"
+  ],
+  "mechanistic_controls": [
+    "All positive PIP3 moiety reactions exactly equal30reviewed creators; double-bound complex counts2",
+    "Only30constant parameters changed and each has one reaction owner",
+    "Native PTEN transcription/promoter/decay/translation reaction blocks unchanged",
+    "Fixed-gate birth integral unchanged against native fixed-gate baseline within declared numerical counter tolerance",
+    "All resource requests below inherited conditional continuous demand certificate"
+  ],
+  "prediction_policy": "Report direction and magnitude even if inconsistent with mechanistic expectation; no effect-size threshold is an experimental validation test.",
+  "source_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8384339/",
+  "source_use": "Qualitative PI3K-mTOR-4EBP mechanism was inspected previously. No figures or raw curves are scored or fitted. This is not an independent held-out paper prediction.",
+  "limit": "Metabolic network and conditional zero-growth supply assumptions are unchanged; source EIF4E gate is simpler than PTEN-specific 5primeUTR regulation. No finite metabolite pools or instantaneous nutrient feedback are inferred."
+}

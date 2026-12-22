@@ -1,0 +1,45 @@
+{
+  "schema": "vhcell.lm_payload_outer_contract.v1",
+  "status": "DRAFT_ROOT_PEER_REVIEW_REQUIRED",
+  "base_data_only_draft": "models/isosplicer_lm_payload_stage_draft_v2.json",
+  "base_data_only_draft_SHA256": "b04c7ac13e92daf640a98c315c3361761cbabb0291791e03ae61c8451d6bcbdd",
+  "software_SHA256": {
+    "scripts/stage_lm_payloads.py": "706fa8c483107fb6f45d8e0c50b9cd1b325b9ecc072f49d1413b608d60b1805d",
+    "tests/test_lm_payload_stage.py": "e4047fb8617bc7064aa2443315fc4b91943691533ba1de8ff212d8119c90f2e2",
+    "scripts/supervise_lm_payloads.py": "1772a60d8a260d0950d920fafb80d5f8fab9d0099fc8a1892396b09001557bd0",
+    "tests/test_lm_payload_supervisor.py": "be2764ca9307f7880e0bd2f2bca432f70c78e611133de62c1c95ce8b22072db5"
+  },
+  "required_frozen_protocol_overrides": {
+    "maximum_current_durable_receipt_bytes": 81920
+  },
+  "required_frozen_input_pins": [
+    "scripts/supervise_lm_payloads.py",
+    "tests/test_lm_payload_supervisor.py",
+    "models/isosplicer_lm_payload_supervisor_contract_v1.json"
+  ],
+  "controller_work_wall_seconds": 300,
+  "supervisor_TERM_grace_seconds": 5,
+  "supervisor_KILL_cleanup_seconds": 2,
+  "required_outer_timeout_seconds": 315,
+  "outer_timeout_TERM_KILL_seconds": 5,
+  "maximum_controller_log_bytes": 32768,
+  "maximum_supervisor_exit_bytes": 16384,
+  "aggregate_current_durable_output_cap_bytes": 131072,
+  "owned_cleanup": "Process-local Linux subreaper, own-child-tree traversal only, PID+starttime/UID checked libc pidfd signals, own descendants reaped even if leaders exit or create new sessions. No process-table-wide kill.",
+  "software_test_results": {
+    "controller_Linux_tests": 14,
+    "controller_seconds": 0.444,
+    "supervisor_Linux_tests": 3,
+    "supervisor_seconds": 0.406,
+    "conditions": [
+      "exited leader with descendant retaining stdout",
+      "new-session orphan cleanup",
+      "real blocked socket ignoring TERM requires KILL",
+      "resource-floor abort",
+      "bounded exact-prefix log"
+    ],
+    "upstream_package_payload_calls": 0
+  },
+  "capability_note": "The uv Python lacks os/signal pidfd wrappers. Existing glibc2.39 exports pidfd_open/pidfd_send_signal with verified sys/pidfd.h prototypes; actual Linux fixtures passed. No new library installed.",
+  "biological_model_or_build_execution": false
+}

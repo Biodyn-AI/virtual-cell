@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this software with its revision and the studies or datasets used."
+title: "Virtual Cell"
+type: software
+authors:
+  - name: "Biodyn-AI"
+version: 0.2.0
+repository-code: "https://github.com/Biodyn-AI/virtual-cell"
+abstract: "Human cell dynamics, perturbation models and paired prediction benchmarks."

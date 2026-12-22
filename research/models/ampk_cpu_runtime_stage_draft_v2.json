@@ -1,0 +1,169 @@
+{
+  "schema": "ampk_cpu_data_only_stage_v1",
+  "status": "DRAFT_ROOT_REVIEW_REQUIRED",
+  "action": "acquire_unpack_inventory_only",
+  "artifacts": [
+    {
+      "name": "diffrax",
+      "version": "0.7.2",
+      "kind": "wheel",
+      "url": "https://files.pythonhosted.org/packages/6c/48/c42f657f3d6b4d9d9674c9bc48e763d024511ea4cc1d6e0c68c7b4380c43/diffrax-0.7.2-py3-none-any.whl",
+      "bytes": 199673,
+      "SHA256": "1beee2f991cd049962fe3c89da28f933753aa66d80bef857533276c9f23301ed",
+      "expanded_bytes": 625017,
+      "expected_entries": 68
+    },
+    {
+      "name": "equinox",
+      "version": "0.12.2",
+      "kind": "wheel",
+      "url": "https://files.pythonhosted.org/packages/8e/a7/5961a7cad10df1e165a8b9c4ba0661aaec9497861e53682effa1787d97aa/equinox-0.12.2-py3-none-any.whl",
+      "bytes": 177247,
+      "SHA256": "0d9c09c077e7895a5334930ddb9ecd7d39840c3ad252cf8262aa8ddc6bb8ae97",
+      "expanded_bytes": 582983,
+      "expected_entries": 73
+    },
+    {
+      "name": "jax",
+      "version": "0.6.2",
+      "kind": "wheel",
+      "url": "https://files.pythonhosted.org/packages/31/a8/97ef0cbb7a17143ace2643d600a7b80d6705b2266fc31078229e406bdef2/jax-0.6.2-py3-none-any.whl",
+      "bytes": 2722396,
+      "SHA256": "bb24a82dc60ccf704dcaf6dbd07d04957f68a6c686db19630dd75260d1fb788c",
+      "expanded_bytes": 10392381,
+      "expected_entries": 572
+    },
+    {
+      "name": "jaxlib",
+      "version": "0.6.2",
+      "kind": "wheel",
+      "url": "https://files.pythonhosted.org/packages/80/02/49b05cbab519ffd3cb79586336451fbbf8b6523f67128a794acc9f179000/jaxlib-0.6.2-cp311-cp311-manylinux2014_x86_64.whl",
+      "bytes": 89920354,
+      "SHA256": "335d7e3515ce78b52a410136f46aa4a7ea14d0e7d640f34e1e137409554ad0ac",
+      "expanded_bytes": 330197811,
+      "expected_entries": 109
+    },
+    {
+      "name": "jaxtyping",
+      "version": "0.3.2",
+      "kind": "wheel",
+      "url": "https://files.pythonhosted.org/packages/c9/b9/281e10e2d967ea5e481683eaec99f55ac5a61085ee60551c36942ef32bef/jaxtyping-0.3.2-py3-none-any.whl",
+      "bytes": 55409,
+      "SHA256": "6a020fd276226ddb5ac4f5725323843dd65e3c7e85c64fd62431e5f738c74e04",
+      "expanded_bytes": 180154,
+      "expected_entries": 20
+    },
+    {
+      "name": "lineax",
+      "version": "0.0.8",
+      "kind": "wheel",
+      "url": "https://files.pythonhosted.org/packages/1b/a9/2d8d6002eb124e79f7c9ee2311b62f35289fc7e75ee0bbfbe5a4c7295bb9/lineax-0.0.8-py3-none-any.whl",
+      "bytes": 68045,
+      "SHA256": "1bd21d6c41afda233769d1c1096329ee75181825c9136be65c92b41f6daa1ddb",
+      "expanded_bytes": 222064,
+      "expected_entries": 25
+    },
+    {
+      "name": "ml-dtypes",
+      "version": "0.5.3",
+      "kind": "wheel",
+      "url": "https://files.pythonhosted.org/packages/db/dc/72992b68de367741bfab8df3b3fe7c29f982b7279d341aa5bf3e7ef737ea/ml_dtypes-0.5.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 4938435,
+      "SHA256": "c3f5ae0309d9f888fd825c2e9d0241102fadaca81d888f26f845bc8c13c1e4ee",
+      "expanded_bytes": 24629717,
+      "expected_entries": 14
+    },
+    {
+      "name": "opt-einsum",
+      "version": "3.4.0",
+      "kind": "wheel",
+      "url": "https://files.pythonhosted.org/packages/23/cd/066e86230ae37ed0be70aae89aabf03ca8d9f39c8aea0dec8029455b5540/opt_einsum-3.4.0-py3-none-any.whl",
+      "bytes": 71932,
+      "SHA256": "69bb92469f86a1565195ece4ac0323943e83477171b91d24c35afe028a90d7cd",
+      "expanded_bytes": 247764,
+      "expected_entries": 32
+    },
+    {
+      "name": "optimistix",
+      "version": "0.1.0",
+      "kind": "wheel",
+      "url": "https://files.pythonhosted.org/packages/63/53/6a81a6ebb1739f19c32002139719d4ee021a349d5bdbe066910feed327a1/optimistix-0.1.0-py3-none-any.whl",
+      "bytes": 101740,
+      "SHA256": "c8edda7bf7fe48839c93fcd72bce750c950ed9f7033158303150b7ab395add81",
+      "expanded_bytes": 318995,
+      "expected_entries": 39
+    },
+    {
+      "name": "wadler-lindig",
+      "version": "0.1.7",
+      "kind": "wheel",
+      "url": "https://files.pythonhosted.org/packages/8d/96/04e7b441807b26b794da5b11e59ed7f83b2cf8af202bd7eba8ad2fa6046e/wadler_lindig-0.1.7-py3-none-any.whl",
+      "bytes": 20516,
+      "SHA256": "e3ec83835570fd0a9509f969162aeb9c65618f998b1f42918cfc8d45122fe953",
+      "expanded_bytes": 59970,
+      "expected_entries": 8
+    }
+  ],
+  "source_pins": [
+    {
+      "path": "/run/user/1000/vhcell-ampk-source-71513-xzd7y72k/MM_nonessential.json",
+      "sha256": "8a08d4d0aa2cf43028e7b20c0d5e1f43d5719200bb63aaf0eacce6fa694c02b1"
+    },
+    {
+      "path": "/run/user/1000/vhcell-ampk-source-71513-xzd7y72k/MM_nonessential_diffrax.py",
+      "sha256": "10650c457a45027f4f5342d79567ea6293f8f655238bf2e62debdfa110a49ac0"
+    },
+    {
+      "path": "/run/user/1000/vhcell-ampk-source-71513-xzd7y72k/metabolism_diffrax.py",
+      "sha256": "fb303acc82a8fc3cb103b67db56d393bdc9bc73137116c550d6e9af95d1deded"
+    },
+    {
+      "path": "/run/user/1000/vhcell-ampk-source-71513-xzd7y72k/metabolism_params.json",
+      "sha256": "ea1fa9c002543afa785bd7edbd020c5c22e3becab124c094e2e80b4fb38f7592"
+    },
+    {
+      "path": "/run/user/1000/vhcell-ampk-source-71513-xzd7y72k/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "/run/user/1000/vhcell-ampk-source-71513-xzd7y72k/source_comparison_v1/71513c06_metabolism_params_Coccimiglio.json",
+      "sha256": "4fef4963e86d12f0ce49687bde60c4363f3131e51df5492d553ef67263bc0374"
+    },
+    {
+      "path": "/run/user/1000/vhcell-ampk-source-71513-xzd7y72k/source_readiness_v1/71513c06_utils.py",
+      "sha256": "b615f88f29b8d25e77d66edf1d92443923b978aa1a86099451bfec14aad0d7a3"
+    }
+  ],
+  "input_sha256": {
+    "results/ampk_cpu_runtime_metadata_v2.json": "f33af6b28dff43ad82930053eeed04459180a6ecd7216f9857a2f54ace176e67",
+    "results/ampk_cpu_runtime_solver_overlay_v1.json": "7863f5cbe721811bcbbf10f981acb7f3a2b774cc0f60de52529b75726208ff9c",
+    "results/ampk_cpu_runtime_metadata_v1.json": "dae36c91092600eff51e3f35c69c63d6ca6c65f000dc5bd9c71dfb14e376d86e",
+    "scripts/stage_ampk_cpu_runtime.py": "580008ceee61edd6954e5f8402567346f34091e335a395c1524177153140351b",
+    "tests/test_ampk_cpu_stage.py": "965ecabbbb838979373ea010b66bcca4dad9140138e387622a27f6677316bb2e",
+    "scripts/stage_lm_payloads.py": "706fa8c483107fb6f45d8e0c50b9cd1b325b9ecc072f49d1413b608d60b1805d",
+    "scripts/run_python.py": "a312ad7d1c7007674ed77b3566881ad4ece5d87fc52a43ceec45ea78bc037372",
+    "requirements.lock.txt": "094803b638d67ff6f87d61eaf86d5785fd2d35d2582f1fbd7aa300145a355f14",
+    "results/ampk_rev1_source_acquisition_v1.json": "0e186375c2579d0ec633c7953b4b2381e7dad79d11f66ef4243619f94d29272d",
+    "results/ampk_source_comparison_acquisition_v1.json": "5eed03c0eebc9eb4f891f349adff7ab5723a2a176572c7f3021b1370e34c4247",
+    "results/ampk_source_readiness_acquisition_v1.json": "c97f179216b650288b6c297232d86f11e37ca2cf261f7dc3bafcec51c0df6871",
+    "results/resource_budget_phase_v4.json": "ae60cddd74f01eff9e15a57dfd382d2a8f022bece7686d2fcb6264020f2c1e73"
+  },
+  "private_cap_bytes": 805306368,
+  "working_reserve_bytes": 134217728,
+  "metadata_cap_bytes": 8388608,
+  "archive_and_expanded_bytes": 465732603,
+  "payload_body_bytes": 98275747,
+  "durable_stage_allowance_bytes": 65536,
+  "wall_seconds": 300,
+  "kill_after_seconds": 5,
+  "CPU_count": 1,
+  "RSS_limit_bytes": 536870912,
+  "minimum_MemAvailable_bytes": 6442450944,
+  "minimum_filesystem_tmpfs_free_bytes": 1073741824,
+  "project_cap_bytes": 1073741824,
+  "other_durable_reserve_bytes": 3145728,
+  "run_directory": "runs/ampk_cpu_runtime_stage_v1",
+  "runtime_import_install_or_source_call": false,
+  "automatic_retries": 0,
+  "candidate_not_historical": true
+}

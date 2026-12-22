@@ -1,0 +1,57 @@
+{
+  "schema": "ampk_cpu_contract_launch_draft_v2",
+  "launched": false,
+  "candidate_imports_closed": true,
+  "command": [
+    "/bin/bash",
+    "scripts/run_ampk_cpu_contract.sh",
+    "--protocol",
+    "/home/ubuntu/virtual-human-cell/models/ampk_cpu_contract_v1.json",
+    "--sha256",
+    "0850f07d7da7f69d05eb0150a874e8b4787be420b716c8409932d5bddb99cc76",
+    "--review",
+    "ROOT_APPROVAL_RECEIPT",
+    "--review-sha256",
+    "ROOT_APPROVAL_SHA256",
+    "--durable-manifest",
+    "/home/ubuntu/virtual-human-cell/results/ampk_cpu_contract_durable_manifest_v1.json",
+    "--durable-manifest-sha256",
+    "FINAL_DURABLE_MANIFEST_SHA256"
+  ],
+  "shell_sha256": "404e2c0407a848b07dc5f98456805ec4dac3a7d936dc3491e31bfe1a868bd325",
+  "wrapper_sha256": "24228ad99e37589947ee47ba1ab5a7bd460858b06ea45fb6cbdde4d6969ab4bf",
+  "watchdog_sha256": "2aea1271da05b53ce41f650bdd119052041448466da5b7238a1488868e96009d",
+  "candidate_draft_sha256": "42a236d79627f69ace89db930fc4520a5d9a7c770cf6306f6c2d3bbbe4b69d83",
+  "future_status_only_frozen_sha256": "0850f07d7da7f69d05eb0150a874e8b4787be420b716c8409932d5bddb99cc76",
+  "future_status_only_frozen_bytes": 8311,
+  "durable_scope_draft_sha256": "7f8eff0fd89ac2fad2d84d865bd0ce2c780e8c12ff1d82bf727319ec5e99b1a1",
+  "time_scopes": {
+    "child_timeout_watchdog_seconds": 120,
+    "whole_wrapper_timeout_seconds": 150,
+    "kill_after_seconds": 5,
+    "post_whole_exit_writer_seconds": 5,
+    "post_writer_kill_after_seconds": 2
+  },
+  "startup": "env-i clean environment;-S-B-Xfreshpycacheprefix before each bootstrap and again before exec target",
+  "limits": {
+    "CPU": 1,
+    "wall_seconds": 120,
+    "kill_after_seconds": 5,
+    "RSS_bytes": 2147483648,
+    "minimum_MemAvailable": 6442450944,
+    "minimum_root_tmpfs_free": 1073741824,
+    "private_bytes": 16777216,
+    "durable_phase_bytes": 262144,
+    "core_limits": [
+      0,
+      0
+    ]
+  },
+  "requires": [
+    "finalroot+peerPASS",
+    "exactcompletedmanifest+hash inclreviewproducers",
+    "budgetPASS",
+    "serializedoneattempt"
+  ],
+  "no_human_model_RHS_class_parameters_targets_or_network": true
+}

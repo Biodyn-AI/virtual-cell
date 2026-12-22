@@ -1,0 +1,39 @@
+{
+  "schema": "vhcell.exact_lp_synthetic_microvalidation.v1",
+  "scope": "Software/numerical fixtures only; no humanME or biological source-model LP",
+  "input_SHA256": {
+    "src/vhcell/exact_lp.py": "17fcbfe4fe7e7bd0614b7a1df1fa2948e04ecc8c4b3cf2b30e72e4b033fc028f",
+    "tests/test_exact_lp.py": "ce02f9394ed0f010e13329176940f4b3c82729490b47d626a3d8189c9a92df4c",
+    "scripts/acquire_qsopt_ex_tool.py": "95a3fa94786ca2f1a3ea9561c2f7e70b4852bc62e90278d46b90df0fee1f7314",
+    "results/resource_budget_phase_v2.json": "a38b961b281bb385a0068466a349eba325d4b57352c8a166dc0368af71e6ef15",
+    "artifacts/tools/qsopt_ex_v1/installation_receipt.json": "1fcf52ef10c55c0b57907345b16cd1007393be2d3866203632edfca063dcc2ee"
+  },
+  "output_directory": "runs/exact_lp_micro_v1",
+  "unit_test_count": 7,
+  "native_test_count": 7,
+  "expected_total_tests": 14,
+  "expected_skips": 0,
+  "native_cases": [
+    "equality",
+    "tiny_demand",
+    "binary64",
+    "infeasible",
+    "unbounded",
+    "free_variable",
+    "negative_bounds"
+  ],
+  "core_acceptance": "All unittest assertions pass; optimal cases independently satisfy exact Fraction primal feasibility and matching MAX dual upper bound. Infeasible/unbounded fixtures checked against known synthetic construction but no general exported Farkas/ray certificate claimed.",
+  "tiny_demand": "1/10^27 with integer108306, inactive variable fixed exactly0",
+  "binary64_rule": "as_integer_ratio exactly, never decimal repr rounding",
+  "system_or_shared_venv_changes": false,
+  "actual_source_model_solved": false,
+  "qMINOS_equivalence_claim": false,
+  "maximum_output_bytes": 102400,
+  "reserved_current_phase_bytes": 4194304,
+  "maximum_project_path_visible_bytes": 1073741824,
+  "minimum_filesystem_free_bytes": 1073741824,
+  "external_timeout_seconds": 60,
+  "CPU_count": 1,
+  "tool_physical_bytes_cap": 3145728,
+  "failure_behavior": "Preserve logs/raw problem and solution; no tolerances or expected answers relaxed. API/parser corrections require a separately versioned retry."
+}

@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_FOR_REVIEW",
+  "registered_utc": "2026-11-17T10:44:19.093640+00:00",
+  "scope": "Four separate native PTEN/DUSP6 RNA/protein owners; conditional joint resource admission only, no allocation feedback or kinetic fit.",
+  "expression_plan": "models/dusp6_expression_protocol_v2.json",
+  "expression_summary": "runs/dusp6_expression_v2/summary.json",
+  "expression_manifest": "runs/dusp6_expression_v2/manifest.json",
+  "pool_review": "results/dusp6_pool_audit_v1.json",
+  "input_sha256": {
+    "data/sparced/jupyter_notebooks/SPARCEDo4a_v1.xml": "b06c0bf5b36af735607a6841de0bd7cfd7a9767380d0d6fed31f33aa2ef8ef6c",
+    "src/vhcell/expression_events.py": "d40389528283d59fc6b26e97e68577e3de348a4f795bd0169f42598454ee9807",
+    "tests/test_expression_events.py": "9825fcc3b809044cd4d03d8d2e74f1999ab280b5f0fce8c519b13a01491a0952",
+    "src/vhcell/expression_amounts.py": "b6d22752d3faaf66cfcef2baeadf5ce5fcc8bc22c6493c1ce65d5a27b9205847",
+    "src/vhcell/signaling_sparse.py": "260ad71a71a8a694dbffaa8b360ccac2cdc8de40fb1c0f1c8f3bac9b777c4162",
+    "src/vhcell/signaling.py": "7f0345adc19c93223b70a754b1ad32b6a11ae94d2dd5f8c2f0a7459d71fb7710",
+    "scripts/run_python.py": "a312ad7d1c7007674ed77b3566881ad4ece5d87fc52a43ceec45ea78bc037372",
+    "scripts/audit_pten_transcription.py": "398f05ee8544f4c3334e2a71f43036b736d215fca9be11475c94521ed1947f4e",
+    "requirements.lock.txt": "094803b638d67ff6f87d61eaf86d5785fd2d35d2582f1fbd7aa300145a355f14",
+    "results/signal_dependent_expression_candidates_v2.json": "dcee2f626306216193f484ae99648632c358cc84b7386d84ae5f46d041695f94",
+    "results/dusp6_reference_encoding.json": "2006e01256ee9b5a13bcce5c40439a7f1a791eb42ac697cdab125a4901c2dd5d",
+    "artifacts/dusp6_reference_v1/NM_001946.4.gb": "bde2d71d9314123176e75e367f0184a7e3a4d833e102f9cd72677c49918d141e",
+    "results/pten_continuous_demand_bound.json": "feb19c63c5d1445eab0d5b7480479991182501521f8e9e11a11788a7bd948360",
+    "results/pten_transcription_feasibility.json": "4f460ac92a44999bec6916eca1fe98f7e7944f9489220c85283a31070b98cbaf",
+    "results/pten_sequence_compatibility_v2.json": "93b5fdddd1fe3791e899fb2497816f3fb71d2ec9bc513597b8d08c2cbb0d98bd",
+    "results/pten_isoforms.json": "808d1db8377b1683b386f2e85c1779829d6ab4baa7f98cf5afa418d42251e187",
+    "runs/pten_coupling_v2/manifest.json": "d7548e03caf3bbbed8715f24cbdfb26b685ba0be17de08207834e9d5f541046c",
+    "runs/pten_coupling_v2/summary.json": "6d353e5f3189fb898b8ed669ecce965a0e3ae687be736e6b834f4c2eaaefd858",
+    "runs/pten_coupling_v2/no_EGF.npz": "5b8d0b315910f4b3d783515173111976af649ef9c6e4e28c7d6e2259f84e2eff",
+    "runs/pten_coupling_v2/EGF_1nM.npz": "34fadb38ef7be6bfacac4f0f4131675243118f082acd967399945d78a002ca68",
+    "runs/pten_coupling_v2/EGF_1nM_tight.npz": "fd8866d26b5e5691dacdbc6b291fff56e8b0b43a096e27023a4260926446bf2f",
+    "tests/test_dusp6_expression_run.py": "c652be59c37d9a9d8efea7f7f9734ee790ffd5c03f4bf49a5a16bddd092e27f7",
+    "models/dusp6_expression_protocol_v2.json": "1e85dc04c93d2c5b6a660a55123143c17bec6ef8e9479de9343edaed42ba6e43",
+    "scripts/run_dusp6_expression.py": "8650b5d2dc14be31c8a53d80991897d07ec13aa88319280975edfce9c9d0f866",
+    "runs/dusp6_expression_v2/SPARCED_DUSP6_induced_component_off.xml": "bb71301528cefa35185c92eacb02f1f493c081a74c31ba688b9db4ac23a7362a",
+    "runs/dusp6_expression_v2/summary.json": "aeb48c9d39a3c064bbf5bb54a19a786e6c6328ac1519d60c3d0d40aaa1bef717",
+    "runs/dusp6_expression_v2/manifest.json": "812de535c87e65347b3578f1c0d191d3a708f4aae759924d0e1ac766770b4011",
+    "scripts/audit_dusp6_pool.py": "1a1542645fbe001c78a20e00e72b5b918980d16d5768edeee693e11662ea2c4b",
+    "scripts/audit_pten_pool.py": "fef84f6097d04f531bfe9ed5f6f7a84de8d1987f43d75d67cc6f43fa36ebee03",
+    "runs/dusp6_expression_v2/no_EGF.npz": "69a83c5a810519affdf7ce0b579f3b5c63f7ad78c5d3aadd171a0bd5851c40a6",
+    "runs/dusp6_expression_v2/EGF_1nM.npz": "e5c050afe3d794a0f5684f189b83f1548d062cd10b3eb8f5cb17e5959b0ff385",
+    "runs/dusp6_expression_v2/EGF_1nM_tight.npz": "995e3fca7b82dc7609c68c67d08b9b3de55fbc8f236e3e01548ec495a97897db",
+    "runs/dusp6_expression_v2/EGF_1nM_DUSP6_induced_off.npz": "6834b6cd5bce56746aa186ebd24c2411b902bc303d513e3d839061a4146d8f8d",
+    "results/dusp6_pool_audit_v1.json": "d849f2efe906324812311dab11a8e53ee1f44bb9ba00fdeaa37634935fde979a",
+    "scripts/run_pten_dusp6_resources.py": "efccdd16514d220e62543d9e6f2d8269f1f5932fb52664d88109e7a178b5dc49",
+    "tests/test_pten_dusp6_resources.py": "6058150f65fcda9f18e27de887db73e5d353ad7def58fbf5442250d4148eb893",
+    "scripts/run_pten_coupling.py": "815341b3b184ba35f18165cf6d4a7c94e00000c0734b8a05fa187c55b83190a6",
+    "scripts/reproduce_metabolism.py": "0f7939a10aed27c0f78a5160f5ea1ea8c94857b055117f1e218c8fec18544b52",
+    "src/vhcell/__init__.py": "93c4b2327038a02172fa979c295876e569b4768899f899f4a4c99a8db99b8c6e",
+    "src/vhcell/biosynthesis.py": "b2b2b0fb1cab21fd2621cb0aec9994aea62a806641e6b97ac891ed49e3363664",
+    "src/vhcell/linear_bounds.py": "e37285f517bd463734a32e880b995d65afc9e6ec235dc77bc1503adf45881a53",
+    "src/vhcell/rna_biosynthesis.py": "925927da784feb66cdf36765e1135e5da36dc3e9cb684e52415b4ae2181c8adf",
+    "src/vhcell/joint_resources.py": "c978a907b78b8a408d4e5ec6b3e563d157b05bf5ad1154d98fa6ebc125aa01eb",
+    "src/vhcell/metabolism.py": "e18b4e62adfae40167b9e12b8034dbde263d926a2c328e99b774edc9a7e9806b",
+    "src/vhcell/signaling_demand.py": "9519906ac558aecf73bb9218b1cb06a808cd63c6e1e5839a35aad0e3fd0fc87a",
+    "artifacts/metabolism/human2.xml": "dc0efd8009a8b680bde7040440f2e3592027dd118833445092ebd8d7bc425ddf",
+    "artifacts/metabolism/human2_tasks.txt": "d0c58503fc44d1eb49ea1b89f4cc90930a06bcd2c3972083c0986cfb126a0f18",
+    "artifacts/metabolism/mcf10a_regp20.mat": "308b9acab0fe921be614d65a88aeba3cd15a71e799c45ca36592727ec6e5587b"
+  },
+  "events": [
+    {
+      "name": "PTEN_RNA",
+      "reaction": "vTC102",
+      "product": "m_PTEN"
+    },
+    {
+      "name": "PTEN_protein",
+      "reaction": "vTL102",
+      "product": "PTEN"
+    },
+    {
+      "name": "DUSP6_RNA",
+      "reaction": "vTC92",
+      "product": "m_DUSP6"
+    },
+    {
+      "name": "DUSP6_protein",
+      "reaction": "vTL92",
+      "product": "MKP3"
+    }
+  ],
+  "references": [
+    {
+      "event": "PTEN_RNA",
+      "kind": "RNA",
+      "reference": "NM_000314.8",
+      "length": 8515,
+      "counts": {
+        "A": 2562,
+        "C": 1489,
+        "G": 1638,
+        "U": 2826
+      },
+      "sequence_sha256": "ac961a82ad8b8e4df97077e83feff6a86d8d192f248e2486301c719067702989"
+    },
+    {
+      "event": "PTEN_protein",
+      "kind": "protein",
+      "reference": "NP_000305.3",
+      "length": 403,
+      "counts": {
+        "A": 17,
+        "C": 10,
+        "D": 33,
+        "E": 29,
+        "F": 25,
+        "G": 15,
+        "H": 13,
+        "I": 20,
+        "K": 34,
+        "L": 27,
+        "M": 9,
+        "N": 23,
+        "P": 23,
+        "Q": 13,
+        "R": 20,
+        "S": 22,
+        "T": 21,
+        "V": 24,
+        "W": 2,
+        "Y": 23
+      },
+      "sequence_sha256": "2675a6cc946076d70342977845afe793269c5987a998382100bede64d1e61b42"
+    },
+    {
+      "event": "DUSP6_RNA",
+      "kind": "RNA",
+      "reference": "NM_001946.4",
+      "length": 3627,
+      "counts": {
+        "A": 938,
+        "C": 816,
+        "G": 870,
+        "U": 1003
+      },
+      "sequence_sha256": "f2c84dd99ee12eff7dee8e9b9be3dbb03948bcb357e1ab238c6cad97c73cd8d4"
+    },
+    {
+      "event": "DUSP6_protein",
+      "kind": "protein",
+      "reference": "NP_001937.2",
+      "length": 381,
+      "counts": {
+        "A": 17,
+        "C": 9,
+        "D": 25,
+        "E": 24,
+        "F": 19,
+        "G": 24,
+        "H": 4,
+        "I": 18,
+        "K": 15,
+        "L": 47,
+        "M": 8,
+        "N": 24,
+        "P": 21,
+        "Q": 15,
+        "R": 18,
+        "S": 43,
+        "T": 17,
+        "V": 20,
+        "W": 3,
+        "Y": 10
+      },
+      "sequence_sha256": "a3c4d3b475ea0a5398eb20373665b8dca4241551e22af0208ad07803377fc514"
+    }
+  ],
+  "traces": [
+    {
+      "name": "no_EGF",
+      "path": "runs/dusp6_expression_v2/no_EGF.npz"
+    },
+    {
+      "name": "EGF_1nM",
+      "path": "runs/dusp6_expression_v2/EGF_1nM.npz"
+    },
+    {
+      "name": "EGF_1nM_tight",
+      "path": "runs/dusp6_expression_v2/EGF_1nM_tight.npz"
+    },
+    {
+      "name": "EGF_1nM_DUSP6_induced_off",
+      "path": "runs/dusp6_expression_v2/EGF_1nM_DUSP6_induced_off.npz"
+    }
+  ],
+  "contexts": [
+    "Human2_Ham_QC",
+    "MCF10A_REGP"
+  ],
+  "dry_mass_pg": 100,
+  "birth_rate_ceiling_mol_s": {
+    "PTEN_RNA": 6.82514996960874e-27,
+    "DUSP6_RNA": 3.2336843458848396e-26,
+    "DUSP6_protein": 1.9672538924531965e-26,
+    "PTEN_protein": 2.771042906883228e-25
+  },
+  "RNA_resource_compartment": "n",
+  "protein_resource_compartment": "c",
+  "objective_policy": "RNA=reference base count L; protein=explicit scale1. Physical task/delivery flux units stay mmol-event/gDW/h.",
+  "admission_policy": "One common4-task operator and first feasible zero baseline/context; sum(q_i/achieved_endpoint_i)<=1 plus native full-primal and per-owner incremental checks. No componentwise-minimum background or independent per-gene admission.",
+  "boundary_policy": "Only accepted task builders fix MAR13082 biomass and MAR10062 generic protein production0. Other native chemistry/bounds unchanged; broad unmeasured supplies retain their documented limits.",
+  "cost_scope": "Exact full reference RNA bodies as uncapped5PPP cost hypotheses and full reference ORF incorporation with native charging+elongation. No processing, cap/polyA/splicing/export/scanning/folding/recycling costs, physiological isoform assignment or new state owner.",
+  "continuous_scope": "Simultaneous source physical-domain ceiling vector at100pg, not a fit to241samples; inherited expression ceilings require their own nonnegative-pool/source assumptions.",
+  "maximum_output_bytes": 5242880,
+  "maximum_project_bytes": 1073741824,
+  "minimum_free_disk_bytes": 1073741824,
+  "external_timeout_seconds": 900,
+  "experimental_validation": false,
+  "metabolic_feedback": false,
+  "source_cell_isoform_assigned": false
+}

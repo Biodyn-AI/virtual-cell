@@ -1,0 +1,54 @@
+{
+  "schema": "vhcell.lm_payload_outer_contract.v1",
+  "status": "DRAFT_ROOT_PEER_REVIEW_REQUIRED",
+  "base_data_only_draft": "models/isosplicer_lm_payload_stage_draft_v2.json",
+  "base_data_only_draft_SHA256": "b04c7ac13e92daf640a98c315c3361761cbabb0291791e03ae61c8451d6bcbdd",
+  "software_SHA256": {
+    "scripts/stage_lm_payloads.py": "706fa8c483107fb6f45d8e0c50b9cd1b325b9ecc072f49d1413b608d60b1805d",
+    "tests/test_lm_payload_stage.py": "e4047fb8617bc7064aa2443315fc4b91943691533ba1de8ff212d8119c90f2e2",
+    "scripts/supervise_lm_payloads.py": "2aea1271da05b53ce41f650bdd119052041448466da5b7238a1488868e96009d",
+    "tests/test_lm_payload_supervisor.py": "af5095d109fb6869ab187e7065c2537f971dd517d663b6ebd45be5e6cf47c521",
+    "scripts/run_lm_payload_stage.sh": "42d7b946afce5aeba5ec9591eacf53b5d2f8ba15d4cd9f7f38dcbc703c976d16"
+  },
+  "required_frozen_protocol_overrides": {
+    "maximum_current_durable_receipt_bytes": 81920
+  },
+  "required_frozen_input_pins": [
+    "scripts/supervise_lm_payloads.py",
+    "tests/test_lm_payload_supervisor.py",
+    "scripts/run_lm_payload_stage.sh",
+    "models/isosplicer_lm_payload_supervisor_contract_v3.json",
+    "results/isosplicer_lm_payload_controller_independent_review_v2.json"
+  ],
+  "controller_work_wall_seconds": 300,
+  "supervisor_TERM_grace_seconds": 5,
+  "supervisor_KILL_cleanup_seconds": 2,
+  "required_outer_timeout_seconds": 315,
+  "outer_timeout_TERM_KILL_seconds": 5,
+  "maximum_controller_log_bytes": 32768,
+  "maximum_supervisor_exit_bytes": 16384,
+  "aggregate_current_durable_output_cap_bytes": 131072,
+  "owned_cleanup": "Process-local Linux subreaper, own-child-tree traversal only, PID+starttime/UID checked libc pidfd signals, own descendants reaped even if leaders exit or create new sessions. No process-table-wide kill.",
+  "software_test_results": {
+    "controller_Linux_tests": 14,
+    "controller_seconds": 0.444,
+    "supervisor_Linux_tests": 5,
+    "supervisor_seconds": 0.55,
+    "conditions": [
+      "exited leader with descendant retaining stdout",
+      "new-session orphan cleanup",
+      "real blocked socket ignoring TERM requires KILL",
+      "resource-floor abort",
+      "bounded exact-prefix log",
+      "deterministic stale snapshot while controller exits before poll",
+      "supervisor/controller same single CPU and parent fixture affinity restored"
+    ],
+    "upstream_package_payload_calls": 0
+  },
+  "capability_note": "The uv Python lacks os/signal pidfd wrappers. Existing glibc2.39 exports pidfd_open/pidfd_send_signal with verified sys/pidfd.h prototypes; actual Linux fixtures passed. No new library installed.",
+  "biological_model_or_build_execution": false,
+  "revision": 3,
+  "supersedes_unexecuted_contract": "models/isosplicer_lm_payload_supervisor_contract_v2.json",
+  "superseded_contract_SHA256": "c1b9cc66b69885451e700995765ab67ce538a67fa884fe09837836c745beb88b",
+  "revision_reason": "Final outer diff from first1772 packet is limited to stale-controller snapshot handling and supervisor/controller one-CPU affinity. Unrequested preexisting-child assertion removed before conditional freeze; intermediate bytes preserved. No source/artifact/borrowed/budget/URL changes."
+}
